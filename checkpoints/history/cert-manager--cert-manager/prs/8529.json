@@ -1,8 +1,8 @@
 {
-  "generation": 4,
-  "observed_at": "2026-11-06T11:32:32Z",
+  "generation": 5,
+  "observed_at": "2026-11-25T01:16:40Z",
   "pr": {
-    "updated_at": "2026-11-06T01:44:07Z",
+    "updated_at": "2026-11-20T19:29:24Z",
     "id": 3303277315,
     "number": 8529,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-02-19T14:10:58Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-11-20T19:29:24Z"
   },
   "state": {
     "tracked_prs": {
       "8529": {
         "id": 3303277315,
-        "updated_at": "2026-11-06T01:44:07Z",
-        "checked_at": "2026-11-06T11:32:32Z",
-        "state": "open"
+        "updated_at": "2026-11-20T19:29:24Z",
+        "checked_at": "2026-11-25T01:16:40Z",
+        "state": "closed"
       }
     },
     "repository_id": 92313258,
@@ -31,7 +31,7 @@
     "repository": "cert-manager/cert-manager",
     "pages": {
       "/repositories/92313258/issues/8529/comments?per_page=100": {
-        "etag": "W/\"b968681162634a0448fd600d424d3e483a522817f4dc528a3cdd58cdb1d4aee3\"",
+        "etag": "W/\"710d9d2b3e6595ece2f98be92be82e9c00c94b708b1bb154837f39f412f9e8ab\"",
         "next": "",
         "value": [
           {
@@ -254,15 +254,6 @@
             "created_at": "2026-09-08T02:56:13Z"
           },
           {
-            "id": 5578410722,
-            "user": {
-              "id": 167124277,
-              "login": "cert-manager-prow[bot]",
-              "type": "Bot"
-            },
-            "created_at": "2026-09-08T02:56:21Z"
-          },
-          {
             "id": 6316473921,
             "user": {
               "id": 2912732,
@@ -288,11 +279,42 @@
               "type": "User"
             },
             "created_at": "2026-11-05T20:31:09Z"
+          },
+          {
+            "id": 6778155727,
+            "user": {
+              "id": 56945243,
+              "login": "rohansood10",
+              "type": "User"
+            },
+            "created_at": "2026-11-10T20:14:23Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 7047476583,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "created_at": "2026-11-20T18:29:59Z"
+          },
+          {
+            "id": 7047478554,
+            "user": {
+              "id": 167124277,
+              "login": "cert-manager-prow[bot]",
+              "type": "Bot"
+            },
+            "created_at": "2026-11-20T18:30:05Z"
           }
         ]
       },
       "/repositories/92313258/pulls/8529/comments?per_page=100": {
-        "etag": "W/\"c1a6a4810dfc95c3d16ae256d806870ebd3ad46cad7c2aeb9526c5c9c17073fd\"",
+        "etag": "W/\"21935c08e28115c5c46c8daf5bc9d1ced40207fb17257cbcdbedd21770eac054\"",
         "next": "",
         "value": [
           {
@@ -645,11 +667,29 @@
               "type": "User"
             },
             "created_at": "2026-11-06T01:43:42Z"
+          },
+          {
+            "id": 4529984156,
+            "user": {
+              "id": 56945243,
+              "login": "rohansood10",
+              "type": "User"
+            },
+            "created_at": "2026-11-10T20:14:00Z"
+          },
+          {
+            "id": 4529984607,
+            "user": {
+              "id": 56945243,
+              "login": "rohansood10",
+              "type": "User"
+            },
+            "created_at": "2026-11-10T20:14:02Z"
           }
         ]
       },
       "/repositories/92313258/pulls/8529/reviews?per_page=100": {
-        "etag": "W/\"33c12e8fa605b4ff50e6d2ff49d6342074d6ac80a4932a610f3b7fb8cac9e2d2\"",
+        "etag": "W/\"5261e6e48e8a31ccce39b49df4b1e3cc96772c284d074c733520f6e4e661b30e\"",
         "next": "",
         "value": [
           {
@@ -670,7 +710,7 @@
               "type": "User"
             },
             "submitted_at": "2026-03-05T06:25:39Z",
-            "state": "CHANGES_REQUESTED"
+            "state": "DISMISSED"
           },
           {
             "id": 3977665726,
@@ -981,6 +1021,36 @@
             },
             "submitted_at": "2026-11-06T01:44:07Z",
             "state": "COMMENTED"
+          },
+          {
+            "id": 5848660788,
+            "user": {
+              "id": 56945243,
+              "login": "rohansood10",
+              "type": "User"
+            },
+            "submitted_at": "2026-11-10T20:14:00Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 5848661326,
+            "user": {
+              "id": 56945243,
+              "login": "rohansood10",
+              "type": "User"
+            },
+            "submitted_at": "2026-11-10T20:14:02Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 5854658009,
+            "user": {
+              "id": 57584831,
+              "login": "lunarwhite",
+              "type": "User"
+            },
+            "submitted_at": "2026-11-11T06:18:47Z",
+            "state": "APPROVED"
           }
         ]
       }
@@ -995,7 +1065,7 @@
     },
     "created_at": "2026-02-19T14:10:58Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
@@ -1020,7 +1090,7 @@
           "type": "User"
         },
         "occurred_at": "2026-03-05T06:25:39Z",
-        "state": "CHANGES_REQUESTED"
+        "state": "DISMISSED"
       },
       {
         "id": "3977665726",
@@ -1331,6 +1401,36 @@
         },
         "occurred_at": "2026-11-06T01:44:07Z",
         "state": "COMMENTED"
+      },
+      {
+        "id": "5848660788",
+        "actor": {
+          "id": 56945243,
+          "login": "rohansood10",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-10T20:14:00Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "5848661326",
+        "actor": {
+          "id": 56945243,
+          "login": "rohansood10",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-10T20:14:02Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "5854658009",
+        "actor": {
+          "id": 57584831,
+          "login": "lunarwhite",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-11T06:18:47Z",
+        "state": "APPROVED"
       }
     ],
     "issue_comments": [
@@ -1554,15 +1654,6 @@
         "occurred_at": "2026-09-08T02:56:13Z"
       },
       {
-        "id": "5578410722",
-        "actor": {
-          "id": 167124277,
-          "login": "cert-manager-prow[bot]",
-          "type": "Bot"
-        },
-        "occurred_at": "2026-09-08T02:56:21Z"
-      },
-      {
         "id": "6316473921",
         "actor": {
           "id": 2912732,
@@ -1588,6 +1679,37 @@
           "type": "User"
         },
         "occurred_at": "2026-11-05T20:31:09Z"
+      },
+      {
+        "id": "6778155727",
+        "actor": {
+          "id": 56945243,
+          "login": "rohansood10",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-10T20:14:23Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "7047476583",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-20T18:29:59Z"
+      },
+      {
+        "id": "7047478554",
+        "actor": {
+          "id": 167124277,
+          "login": "cert-manager-prow[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-11-20T18:30:05Z"
       }
     ],
     "review_comments": [
@@ -1941,6 +2063,24 @@
           "type": "User"
         },
         "occurred_at": "2026-11-06T01:43:42Z"
+      },
+      {
+        "id": "4529984156",
+        "actor": {
+          "id": 56945243,
+          "login": "rohansood10",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-10T20:14:00Z"
+      },
+      {
+        "id": "4529984607",
+        "actor": {
+          "id": 56945243,
+          "login": "rohansood10",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-10T20:14:02Z"
       }
     ]
   }
