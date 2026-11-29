@@ -1,0 +1,199 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2023-07-06T12:11:51Z",
+    "id": 1421250309,
+    "number": 119107,
+    "user": {
+      "id": 576341,
+      "login": "soltysh",
+      "type": "User"
+    },
+    "created_at": "2023-07-05T14:45:56Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2023-07-05T19:01:04Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "119107": {
+        "id": 1421250309,
+        "updated_at": "2023-07-06T12:11:51Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/119107/comments?per_page=100": {
+        "etag": "W/\"4ca062a6463e24d598ddb34228a02436e7f1c7e09db5da09c6ff4e3a2ffb7c6d\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1621913103,
+            "user": {
+              "id": 576341,
+              "login": "soltysh",
+              "type": "User"
+            },
+            "created_at": "2023-07-05T14:46:37Z"
+          },
+          {
+            "id": 1621925495,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-07-05T14:51:43Z"
+          },
+          {
+            "id": 1621939628,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-07-05T14:58:34Z"
+          },
+          {
+            "id": 1622187554,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2023-07-05T17:27:34Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/119107/comments?per_page=100": {
+        "etag": "\"3d66775b24b40f8e1cc71c181bda7b378c0f56c8f00f9bf0618ff465856de947\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/119107/reviews?per_page=100": {
+        "etag": "W/\"f3465a23f6cf635ce02e616c77f402558ffaf3ea7d3785e58ac3a26a41160d76\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 1514721798,
+            "user": {
+              "id": 1839101,
+              "login": "damemi",
+              "type": "User"
+            },
+            "submitted_at": "2023-07-05T14:51:35Z",
+            "state": "COMMENTED"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1514736783,
+            "user": {
+              "id": 1299064,
+              "login": "alculquicondor",
+              "type": "User"
+            },
+            "submitted_at": "2023-07-05T14:58:11Z",
+            "state": "COMMENTED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 1421250309,
+    "author": {
+      "id": 576341,
+      "login": "soltysh",
+      "type": "User"
+    },
+    "created_at": "2023-07-05T14:45:56Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1514721798",
+        "actor": {
+          "id": 1839101,
+          "login": "damemi",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-05T14:51:35Z",
+        "state": "COMMENTED"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1514736783",
+        "actor": {
+          "id": 1299064,
+          "login": "alculquicondor",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-05T14:58:11Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1621913103",
+        "actor": {
+          "id": 576341,
+          "login": "soltysh",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-05T14:46:37Z"
+      },
+      {
+        "id": "1621925495",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-05T14:51:43Z"
+      },
+      {
+        "id": "1621939628",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-05T14:58:34Z"
+      },
+      {
+        "id": "1622187554",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-05T17:27:34Z"
+      }
+    ],
+    "review_comments": []
+  }
+}

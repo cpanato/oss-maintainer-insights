@@ -16,26 +16,284 @@
     "merged_at": "2023-08-02T11:10:44Z"
   },
   "state": {
+    "tracked_prs": {
+      "119114": {
+        "id": 1421815211,
+        "updated_at": "2023-08-02T11:10:44Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
-    "pages": {}
+    "pages": {
+      "/repositories/20580498/issues/119114/comments?per_page=100": {
+        "etag": "W/\"06575a6ce64cc2e9bc5ec7239edbcc402f5cd5cb3f94054cc245537a06765b66\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1622527823,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-07-05T21:20:09Z"
+          },
+          {
+            "id": 1622766431,
+            "user": {
+              "id": 3536755,
+              "login": "champtar",
+              "type": "User"
+            },
+            "created_at": "2023-07-06T01:09:16Z"
+          },
+          {
+            "id": 1622791336,
+            "user": {
+              "id": 3536755,
+              "login": "champtar",
+              "type": "User"
+            },
+            "created_at": "2023-07-06T01:41:27Z"
+          },
+          {
+            "id": 1622963147,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-07-06T04:36:26Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1638248246,
+            "user": {
+              "id": 8225098,
+              "login": "deads2k",
+              "type": "User"
+            },
+            "created_at": "2023-07-17T14:19:01Z"
+          },
+          {
+            "id": 1638945786,
+            "user": {
+              "id": 3536755,
+              "login": "champtar",
+              "type": "User"
+            },
+            "created_at": "2023-07-17T22:01:14Z"
+          },
+          {
+            "id": 1661907912,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-08-02T09:53:35Z"
+          },
+          {
+            "id": 1661908517,
+            "user": {
+              "id": 18719127,
+              "login": "xmudrii",
+              "type": "User"
+            },
+            "created_at": "2023-08-02T09:53:59Z"
+          },
+          {
+            "id": 1661962794,
+            "user": {
+              "id": 18719127,
+              "login": "xmudrii",
+              "type": "User"
+            },
+            "created_at": "2023-08-02T10:31:27Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/119114/comments?per_page=100": {
+        "etag": "\"3d66775b24b40f8e1cc71c181bda7b378c0f56c8f00f9bf0618ff465856de947\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/119114/reviews?per_page=100": {
+        "etag": "W/\"80dd94c0041e622768a3da501cf66fd972c6176428e3a446868229c7fb697235\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1515732621,
+            "user": {
+              "id": 331852,
+              "login": "neolit123",
+              "type": "User"
+            },
+            "submitted_at": "2023-07-06T04:36:16Z",
+            "state": "COMMENTED"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1558641011,
+            "user": {
+              "id": 18719127,
+              "login": "xmudrii",
+              "type": "User"
+            },
+            "submitted_at": "2023-08-02T09:53:01Z",
+            "state": "APPROVED"
+          }
+        ]
+      }
+    }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1421815211,
+    "author": {
+      "id": 3536755,
+      "login": "champtar",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-07-05T21:20:00Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1515732621",
+        "actor": {
+          "id": 331852,
+          "login": "neolit123",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-06T04:36:16Z",
+        "state": "COMMENTED"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1558641011",
+        "actor": {
+          "id": 18719127,
+          "login": "xmudrii",
+          "type": "User"
+        },
+        "occurred_at": "2023-08-02T09:53:01Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1622527823",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-05T21:20:09Z"
+      },
+      {
+        "id": "1622766431",
+        "actor": {
+          "id": 3536755,
+          "login": "champtar",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-06T01:09:16Z"
+      },
+      {
+        "id": "1622791336",
+        "actor": {
+          "id": 3536755,
+          "login": "champtar",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-06T01:41:27Z"
+      },
+      {
+        "id": "1622963147",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-06T04:36:26Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1638248246",
+        "actor": {
+          "id": 8225098,
+          "login": "deads2k",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-17T14:19:01Z"
+      },
+      {
+        "id": "1638945786",
+        "actor": {
+          "id": 3536755,
+          "login": "champtar",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-17T22:01:14Z"
+      },
+      {
+        "id": "1661907912",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-08-02T09:53:35Z"
+      },
+      {
+        "id": "1661908517",
+        "actor": {
+          "id": 18719127,
+          "login": "xmudrii",
+          "type": "User"
+        },
+        "occurred_at": "2023-08-02T09:53:59Z"
+      },
+      {
+        "id": "1661962794",
+        "actor": {
+          "id": 18719127,
+          "login": "xmudrii",
+          "type": "User"
+        },
+        "occurred_at": "2023-08-02T10:31:27Z"
+      }
+    ],
+    "review_comments": []
   }
 }

@@ -1,31 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-11-28T21:52:56Z",
+  "attempted_at": "2026-11-29T03:15:55Z",
   "entries": [
-    {
-      "repository": "kubernetes/kubernetes",
-      "status": "updated",
-      "requests": 635,
-      "progress": {
-        "population": {
-          "inspected_prs": 2400,
-          "human_authored_prs": 2214,
-          "bot_authored_prs": 0,
-          "draft_prs": 89,
-          "missing_author_prs": 0,
-          "outside_window_prs": 97,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-08-30T04:57:57.000Z",
-          "end": "2026-11-28T04:57:57.000Z"
-        },
-        "enumerated_prs": 2400,
-        "eligible_prs": 2214,
-        "covered_prs": 2214,
-        "enumeration_complete": true
-      }
-    },
     {
       "repository": "prometheus/prometheus",
       "status": "fresh",
@@ -43,27 +19,8 @@
     },
     {
       "repository": "argoproj/argo-cd",
-      "status": "updated",
-      "requests": 92,
-      "progress": {
-        "population": {
-          "inspected_prs": 1500,
-          "human_authored_prs": 834,
-          "bot_authored_prs": 596,
-          "draft_prs": 35,
-          "missing_author_prs": 0,
-          "outside_window_prs": 35,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-08-30T14:34:42.000Z",
-          "end": "2026-11-28T14:34:42.000Z"
-        },
-        "enumerated_prs": 1500,
-        "eligible_prs": 1430,
-        "covered_prs": 1430,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "argoproj/argo-helm",
@@ -87,6 +44,11 @@
     },
     {
       "repository": "sigstore/cosign",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "kubernetes/kubernetes",
       "status": "fresh",
       "requests": 0
     }
