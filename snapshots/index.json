@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-11-29T20:53:04Z",
+  "attempted_at": "2026-11-30T02:56:43Z",
   "entries": [
-    {
-      "repository": "cert-manager/cert-manager",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "argoproj/argo-cd",
       "status": "pending",
@@ -28,7 +23,7 @@
         },
         "enumerated_prs": 1500,
         "eligible_prs": 1418,
-        "covered_prs": 675,
+        "covered_prs": 975,
         "enumeration_complete": true
       }
     },
@@ -78,15 +73,14 @@
         },
         "enumerated_prs": 2300,
         "eligible_prs": 2203,
-        "covered_prs": 1417,
+        "covered_prs": 1717,
         "enumeration_complete": true
       }
     },
     {
       "repository": "prometheus/prometheus",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 209,
       "progress": {
         "population": {
           "inspected_prs": 1000,
@@ -103,33 +97,19 @@
         },
         "enumerated_prs": 1000,
         "eligible_prs": 865,
-        "covered_prs": 795,
+        "covered_prs": 865,
         "enumeration_complete": true
       }
     },
     {
       "repository": "helm/helm",
-      "status": "updated",
-      "requests": 12,
-      "progress": {
-        "population": {
-          "inspected_prs": 400,
-          "human_authored_prs": 211,
-          "bot_authored_prs": 100,
-          "draft_prs": 8,
-          "missing_author_prs": 0,
-          "outside_window_prs": 81,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-08-31T12:33:49.000Z",
-          "end": "2026-11-29T12:33:49.000Z"
-        },
-        "enumerated_prs": 400,
-        "eligible_prs": 311,
-        "covered_prs": 311,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "cert-manager/cert-manager",
+      "status": "fresh",
+      "requests": 0
     }
   ]
 }

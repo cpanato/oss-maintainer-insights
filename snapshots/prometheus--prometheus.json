@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 1000,
-    "human_authored_prs": 663,
-    "bot_authored_prs": 195,
+    "human_authored_prs": 668,
+    "bot_authored_prs": 197,
     "draft_prs": 43,
     "missing_author_prs": 0,
-    "outside_window_prs": 99,
+    "outside_window_prs": 92,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 344,
-    "reused_prs": 514,
-    "events_checked_since": "2026-11-21T08:49:33Z",
+    "refreshed_prs": 636,
+    "reused_prs": 229,
+    "events_checked_since": "2026-11-23T20:39:00Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-08-30T11:17:17Z",
-    "newest_created_at": "2026-11-28T02:47:16Z"
+    "oldest_created_at": "2026-09-02T03:28:44Z",
+    "newest_created_at": "2026-11-29T11:05:20Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,10 +28,10 @@
       "full_name": "prometheus/prometheus"
     },
     "mode": "live_sample",
-    "collected_at": "2026-11-28T05:01:37.000Z",
+    "collected_at": "2026-11-29T12:50:04.000Z",
     "window": {
-      "start": "2026-08-30T05:01:37.000Z",
-      "end": "2026-11-28T05:01:37.000Z"
+      "start": "2026-08-31T12:50:04.000Z",
+      "end": "2026-11-29T12:50:04.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
@@ -39,15 +39,15 @@
       "missing_authors": 0,
       "bot_events": 548,
       "missing_event_actors": 0,
-      "self_events": 1057
+      "self_events": 1051
     },
     "creation_cohort": {
-      "eligible_prs": 858,
+      "eligible_prs": 865,
       "coverage": "complete_for_sample",
-      "authors": 224,
+      "authors": 228,
       "outcomes": {
-        "open": 334,
-        "closed_unmerged": 102,
+        "open": 338,
+        "closed_unmerged": 105,
         "merged": 422
       }
     },
@@ -56,11 +56,11 @@
         "github_review_units": 743,
         "prow_command_units": 0
       },
-      "eligible_prs": 858,
-      "covered_prs": 858,
+      "eligible_prs": 865,
+      "covered_prs": 865,
       "coverage": "complete_for_sample",
       "review_units": 743,
-      "participants": 61,
+      "participants": 62,
       "distribution": [
         {
           "sources": {
@@ -76,7 +76,7 @@
         },
         {
           "sources": {
-            "github_review_units": 121,
+            "github_review_units": 120,
             "prow_command_units": 0
           },
           "actor": {
@@ -84,7 +84,7 @@
             "login": "bwplotka",
             "type": "User"
           },
-          "review_units": 121
+          "review_units": 120
         },
         {
           "sources": {
@@ -716,6 +716,18 @@
             "prow_command_units": 0
           },
           "actor": {
+            "id": 102885555,
+            "login": "y0rence",
+            "type": "User"
+          },
+          "review_units": 1
+        },
+        {
+          "sources": {
+            "github_review_units": 1,
+            "prow_command_units": 0
+          },
+          "actor": {
             "id": 103511359,
             "login": "stuartjturner",
             "type": "User"
@@ -805,11 +817,11 @@
       }
     },
     "first_response": {
-      "eligible_prs": 858,
-      "covered_prs": 858,
+      "eligible_prs": 865,
+      "covered_prs": 865,
       "coverage": "complete_for_sample",
       "responded_prs": 642,
-      "unanswered_prs": 216,
+      "unanswered_prs": 223,
       "median_ms": {
         "value": 66162000,
         "status": "available"
@@ -818,16 +830,16 @@
   },
   "selection": {
     "listed": 1000,
-    "selected": 858,
-    "eligible_on_page": 858,
+    "selected": 865,
+    "eligible_on_page": 865,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 144,
+  "requests": 209,
   "rate": {
-    "remaining": 3956,
+    "remaining": 2991,
     "limit": 5000,
-    "resetAt": 1795879813000
+    "resetAt": 1796011003000
   },
   "failures": [],
   "complete": true
