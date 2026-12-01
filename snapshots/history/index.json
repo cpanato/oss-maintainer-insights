@@ -1,32 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-01T05:08:01Z",
+  "attempted_at": "2026-12-01T10:44:10Z",
   "entries": [
-    {
-      "repository": "cert-manager/cert-manager",
-      "status": "pending",
-      "reason": "budget",
-      "requests": 300,
-      "progress": {
-        "population": {
-          "inspected_prs": 1509,
-          "human_authored_prs": 758,
-          "bot_authored_prs": 733,
-          "draft_prs": 18,
-          "missing_author_prs": 0,
-          "outside_window_prs": 0,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-08-27T01:16:40Z",
-          "end": "2026-11-25T01:16:40Z"
-        },
-        "enumerated_prs": 1509,
-        "eligible_prs": 1491,
-        "covered_prs": 1491,
-        "enumeration_complete": false
-      }
-    },
     {
       "repository": "argoproj/argo-cd",
       "status": "unavailable",
@@ -55,8 +30,8 @@
     {
       "repository": "argoproj/argo-helm",
       "status": "pending",
-      "reason": "budget",
-      "requests": 300,
+      "reason": "rate_limit",
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 1460,
@@ -80,8 +55,8 @@
     {
       "repository": "sigstore/rekor",
       "status": "pending",
-      "reason": "budget",
-      "requests": 300,
+      "reason": "rate_limit",
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 1879,
@@ -105,8 +80,8 @@
     {
       "repository": "ossf/scorecard",
       "status": "pending",
-      "reason": "budget",
-      "requests": 300,
+      "reason": "rate_limit",
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 1564,
@@ -129,33 +104,14 @@
     },
     {
       "repository": "ossf/allstar",
-      "status": "updated",
-      "requests": 39,
-      "progress": {
-        "population": {
-          "inspected_prs": 745,
-          "human_authored_prs": 264,
-          "bot_authored_prs": 466,
-          "draft_prs": 1,
-          "missing_author_prs": 14,
-          "outside_window_prs": 0,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-02T05:08:01Z",
-          "end": "2026-12-01T05:08:01Z"
-        },
-        "enumerated_prs": 745,
-        "eligible_prs": 730,
-        "covered_prs": 730,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "sigstore/cosign",
       "status": "pending",
-      "reason": "budget",
-      "requests": 300,
+      "reason": "rate_limit",
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 1429,
@@ -179,8 +135,8 @@
     {
       "repository": "kubernetes/kubernetes",
       "status": "pending",
-      "reason": "budget",
-      "requests": 300,
+      "reason": "rate_limit",
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 17364,
@@ -228,9 +184,9 @@
     },
     {
       "repository": "helm/helm",
-      "status": "unavailable",
-      "reason": "invalid_response",
-      "requests": 2,
+      "status": "pending",
+      "reason": "rate_limit",
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 4316,
@@ -248,6 +204,31 @@
         "enumerated_prs": 4316,
         "eligible_prs": 4233,
         "covered_prs": 4233,
+        "enumeration_complete": false
+      }
+    },
+    {
+      "repository": "cert-manager/cert-manager",
+      "status": "pending",
+      "reason": "rate_limit",
+      "requests": 1,
+      "progress": {
+        "population": {
+          "inspected_prs": 1509,
+          "human_authored_prs": 758,
+          "bot_authored_prs": 733,
+          "draft_prs": 18,
+          "missing_author_prs": 0,
+          "outside_window_prs": 0,
+          "after_observation_prs": 0
+        },
+        "window": {
+          "start": "2026-08-27T01:16:40Z",
+          "end": "2026-11-25T01:16:40Z"
+        },
+        "enumerated_prs": 1509,
+        "eligible_prs": 1491,
+        "covered_prs": 1491,
         "enumeration_complete": false
       }
     }
