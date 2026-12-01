@@ -16,6 +16,14 @@
     "merged_at": "2023-06-29T10:03:48Z"
   },
   "state": {
+    "tracked_prs": {
+      "118664": {
+        "id": 1392580049,
+        "updated_at": "2023-06-29T10:03:50Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -94,6 +102,11 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/118664/comments?per_page=100": {
+        "etag": "\"e714ec06f91b0df14bbfaf53bbcf36f5592d30961749089ebd6b62abee57ab3c\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/118664/reviews?per_page=100": {
         "etag": "W/\"ee4d11268b0fd5ffca95cf4b88f2fae1fa4e7a3ff5a3fca5270b9d516e53d121\"",
         "next": "",
@@ -113,18 +126,100 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1392580049,
+    "author": {
+      "id": 22076,
+      "login": "pohly",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-06-14T14:47:59Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1504876580",
+        "actor": {
+          "id": 695473,
+          "login": "saschagrunert",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-29T09:05:09Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1591378234",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-14T14:48:11Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1591506393",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-14T15:41:38Z"
+      },
+      {
+        "id": "1591506590",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-14T15:41:46Z"
+      },
+      {
+        "id": "1591506840",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-14T15:41:56Z"
+      },
+      {
+        "id": "1591507234",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-14T15:42:11Z"
+      },
+      {
+        "id": "1612646815",
+        "actor": {
+          "id": 22076,
+          "login": "pohly",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-29T08:45:37Z"
+      },
+      {
+        "id": "1612673812",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-29T09:05:32Z"
+      }
+    ],
+    "review_comments": []
   }
 }
