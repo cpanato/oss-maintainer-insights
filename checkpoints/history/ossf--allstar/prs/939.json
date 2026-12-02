@@ -1,8 +1,8 @@
 {
-  "generation": 42,
-  "observed_at": "2026-12-01T05:08:01Z",
+  "generation": 43,
+  "observed_at": "2026-12-02T22:09:16Z",
   "pr": {
-    "updated_at": "2026-11-30T13:32:47Z",
+    "updated_at": "2026-12-01T16:58:12Z",
     "id": 5566280584,
     "number": 939,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-11-30T13:32:42Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-12-01T16:58:09Z"
   },
   "state": {
     "tracked_prs": {
       "939": {
         "id": 5566280584,
-        "updated_at": "2026-11-30T13:32:47Z",
-        "checked_at": "2026-12-01T05:08:01Z",
-        "state": "open"
+        "updated_at": "2026-12-01T16:58:12Z",
+        "checked_at": "2026-12-02T22:09:16Z",
+        "state": "closed"
       }
     },
     "repository_id": 370773729,
@@ -31,19 +31,30 @@
     "repository": "ossf/allstar",
     "pages": {
       "/repositories/370773729/issues/939/comments?per_page=100": {
-        "etag": "\"e714ec06f91b0df14bbfaf53bbcf36f5592d30961749089ebd6b62abee57ab3c\"",
+        "etag": "\"5865c6b3d6bcfdc9236d6c7ca97bb61f3d4fdc7d3370439e193c6df62f1650cf\"",
         "next": "",
         "value": []
       },
       "/repositories/370773729/pulls/939/comments?per_page=100": {
-        "etag": "\"e714ec06f91b0df14bbfaf53bbcf36f5592d30961749089ebd6b62abee57ab3c\"",
+        "etag": "\"5865c6b3d6bcfdc9236d6c7ca97bb61f3d4fdc7d3370439e193c6df62f1650cf\"",
         "next": "",
         "value": []
       },
       "/repositories/370773729/pulls/939/reviews?per_page=100": {
-        "etag": "\"e714ec06f91b0df14bbfaf53bbcf36f5592d30961749089ebd6b62abee57ab3c\"",
+        "etag": "W/\"512b296ffee31924662973acc561a8b03de77be33261bef33440533681f60b03\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "id": 6135974066,
+            "user": {
+              "id": 771387,
+              "login": "jeffmendoza",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-01T16:58:00Z",
+            "state": "APPROVED"
+          }
+        ]
       }
     }
   },
@@ -56,13 +67,24 @@
     },
     "created_at": "2026-11-30T13:32:42Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
       "review_comments": true
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "id": "6135974066",
+        "actor": {
+          "id": 771387,
+          "login": "jeffmendoza",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-01T16:58:00Z",
+        "state": "APPROVED"
+      }
+    ],
     "issue_comments": [],
     "review_comments": []
   }

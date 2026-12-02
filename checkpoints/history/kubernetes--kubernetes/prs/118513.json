@@ -16,6 +16,14 @@
     "merged_at": "2023-06-09T00:30:13Z"
   },
   "state": {
+    "tracked_prs": {
+      "118513": {
+        "id": 1381142575,
+        "updated_at": "2023-06-09T13:22:42Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -112,6 +120,75 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/118513/comments?per_page=100": {
+        "etag": "W/\"e5c0e0a4769c6d8aae9f3e5fdab4f1cd1653b3d45e3f1cd36856a942e705c91e\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1220269044,
+            "user": {
+              "id": 6450081,
+              "login": "aojea",
+              "type": "User"
+            },
+            "created_at": "2023-06-06T20:13:35Z"
+          },
+          {
+            "id": 1220271036,
+            "user": {
+              "id": 6450081,
+              "login": "aojea",
+              "type": "User"
+            },
+            "created_at": "2023-06-06T20:15:15Z"
+          },
+          {
+            "id": 1220274889,
+            "user": {
+              "id": 6450081,
+              "login": "aojea",
+              "type": "User"
+            },
+            "created_at": "2023-06-06T20:18:17Z"
+          },
+          {
+            "id": 1220506543,
+            "user": {
+              "id": 96040,
+              "login": "danwinship",
+              "type": "User"
+            },
+            "created_at": "2023-06-06T22:58:02Z"
+          },
+          {
+            "id": 1220508722,
+            "user": {
+              "id": 96040,
+              "login": "danwinship",
+              "type": "User"
+            },
+            "created_at": "2023-06-06T23:00:35Z"
+          },
+          {
+            "id": 1220510274,
+            "user": {
+              "id": 96040,
+              "login": "danwinship",
+              "type": "User"
+            },
+            "created_at": "2023-06-06T23:02:22Z"
+          },
+          {
+            "id": 1221254348,
+            "user": {
+              "id": 6450081,
+              "login": "aojea",
+              "type": "User"
+            },
+            "created_at": "2023-06-07T09:27:19Z"
+          }
+        ]
+      },
       "/repositories/20580498/pulls/118513/reviews?per_page=100": {
         "etag": "W/\"59c974dc0b78658ab58d2aab5f5b4d83d6e0e3b8db6ed0e65ece4da5780a21d4\"",
         "next": "",
@@ -191,18 +268,242 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1381142575,
+    "author": {
+      "id": 96040,
+      "login": "danwinship",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-06-06T16:13:41Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1466004940",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T20:13:35Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1466007204",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T20:15:15Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1466011610",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T20:18:17Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1466267523",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T22:58:02Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1466270070",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T23:00:35Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1466272018",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T23:02:22Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1467131554",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-07T09:27:20Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1579064338",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T16:13:49Z"
+      },
+      {
+        "id": "1579065225",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T16:14:16Z"
+      },
+      {
+        "id": "1579088827",
+        "actor": {
+          "id": 23304,
+          "login": "dims",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T16:27:45Z"
+      },
+      {
+        "id": "1579390101",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T20:19:40Z"
+      },
+      {
+        "id": "1579574567",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T23:03:44Z"
+      },
+      {
+        "id": "1580296315",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-07T09:28:24Z"
+      },
+      {
+        "id": "1580742388",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-07T12:45:34Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1583519872",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-08T22:41:33Z"
+      },
+      {
+        "id": "1583520373",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-08T22:41:40Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "1220269044",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T20:13:35Z"
+      },
+      {
+        "id": "1220271036",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T20:15:15Z"
+      },
+      {
+        "id": "1220274889",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T20:18:17Z"
+      },
+      {
+        "id": "1220506543",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T22:58:02Z"
+      },
+      {
+        "id": "1220508722",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T23:00:35Z"
+      },
+      {
+        "id": "1220510274",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-06T23:02:22Z"
+      },
+      {
+        "id": "1221254348",
+        "actor": {
+          "id": 6450081,
+          "login": "aojea",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-07T09:27:19Z"
+      }
+    ]
   }
 }
