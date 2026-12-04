@@ -1,31 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-04T11:15:51Z",
+  "attempted_at": "2026-12-04T19:54:09Z",
   "entries": [
-    {
-      "repository": "prometheus/prometheus",
-      "status": "updated",
-      "requests": 453,
-      "progress": {
-        "population": {
-          "inspected_prs": 1000,
-          "human_authored_prs": 703,
-          "bot_authored_prs": 197,
-          "draft_prs": 45,
-          "missing_author_prs": 0,
-          "outside_window_prs": 55,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-04T21:52:05.000Z",
-          "end": "2026-12-03T21:52:05.000Z"
-        },
-        "enumerated_prs": 1000,
-        "eligible_prs": 900,
-        "covered_prs": 900,
-        "enumeration_complete": true
-      }
-    },
     {
       "repository": "helm/helm",
       "status": "fresh",
@@ -38,27 +14,8 @@
     },
     {
       "repository": "argoproj/argo-cd",
-      "status": "updated",
-      "requests": 716,
-      "progress": {
-        "population": {
-          "inspected_prs": 1500,
-          "human_authored_prs": 855,
-          "bot_authored_prs": 607,
-          "draft_prs": 36,
-          "missing_author_prs": 0,
-          "outside_window_prs": 2,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-04T22:00:21.000Z",
-          "end": "2026-12-03T22:00:21.000Z"
-        },
-        "enumerated_prs": 1500,
-        "eligible_prs": 1462,
-        "covered_prs": 1462,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "argoproj/argo-helm",
@@ -106,9 +63,14 @@
         },
         "enumerated_prs": 2300,
         "eligible_prs": 2154,
-        "covered_prs": 1792,
+        "covered_prs": 2092,
         "enumeration_complete": true
       }
+    },
+    {
+      "repository": "prometheus/prometheus",
+      "status": "fresh",
+      "requests": 0
     }
   ]
 }
