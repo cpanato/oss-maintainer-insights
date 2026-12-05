@@ -2,22 +2,22 @@
   "population": {
     "inspected_prs": 200,
     "human_authored_prs": 81,
-    "bot_authored_prs": 73,
+    "bot_authored_prs": 72,
     "draft_prs": 28,
     "missing_author_prs": 0,
-    "outside_window_prs": 18,
+    "outside_window_prs": 19,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 36,
-    "reused_prs": 118,
-    "events_checked_since": "2026-11-27T04:31:23Z",
+    "refreshed_prs": 14,
+    "reused_prs": 139,
+    "events_checked_since": "2026-11-28T05:07:29Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-04T22:10:35Z",
-    "newest_created_at": "2026-12-02T21:10:01Z"
+    "oldest_created_at": "2026-09-06T03:29:16Z",
+    "newest_created_at": "2026-12-04T13:18:44Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,10 +28,10 @@
       "full_name": "argoproj/argo-helm"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-03T22:05:23.000Z",
+    "collected_at": "2026-12-05T02:45:49.000Z",
     "window": {
-      "start": "2026-09-04T22:05:23.000Z",
-      "end": "2026-12-03T22:05:23.000Z"
+      "start": "2026-09-06T02:45:49.000Z",
+      "end": "2026-12-05T02:45:49.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
@@ -39,32 +39,32 @@
       "missing_authors": 0,
       "bot_events": 7,
       "missing_event_actors": 0,
-      "self_events": 90
+      "self_events": 89
     },
     "creation_cohort": {
-      "eligible_prs": 154,
+      "eligible_prs": 153,
       "coverage": "complete_for_sample",
-      "authors": 34,
+      "authors": 35,
       "outcomes": {
         "open": 10,
-        "closed_unmerged": 5,
-        "merged": 139
+        "closed_unmerged": 6,
+        "merged": 137
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 305,
+        "github_review_units": 302,
         "prow_command_units": 0
       },
-      "eligible_prs": 154,
-      "covered_prs": 154,
+      "eligible_prs": 153,
+      "covered_prs": 153,
       "coverage": "complete_for_sample",
-      "review_units": 305,
-      "participants": 10,
+      "review_units": 302,
+      "participants": 11,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 117,
+            "github_review_units": 116,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,11 +72,11 @@
             "login": "tico24",
             "type": "User"
           },
-          "review_units": 117
+          "review_units": 116
         },
         {
           "sources": {
-            "github_review_units": 73,
+            "github_review_units": 72,
             "prow_command_units": 0
           },
           "actor": {
@@ -84,7 +84,7 @@
             "login": "jmeridth",
             "type": "User"
           },
-          "review_units": 73
+          "review_units": 72
         },
         {
           "sources": {
@@ -112,7 +112,7 @@
         },
         {
           "sources": {
-            "github_review_units": 26,
+            "github_review_units": 24,
             "prow_command_units": 0
           },
           "actor": {
@@ -120,7 +120,7 @@
             "login": "yu-croco",
             "type": "User"
           },
-          "review_units": 26
+          "review_units": 24
         },
         {
           "sources": {
@@ -176,6 +176,18 @@
             "prow_command_units": 0
           },
           "actor": {
+            "id": 30810249,
+            "login": "atiasadir",
+            "type": "User"
+          },
+          "review_units": 1
+        },
+        {
+          "sources": {
+            "github_review_units": 1,
+            "prow_command_units": 0
+          },
+          "actor": {
             "id": 98128873,
             "login": "EugeneAffluent",
             "type": "User"
@@ -188,34 +200,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.3836065573770492,
+        "value": 0.3841059602649007,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 154,
-      "covered_prs": 154,
+      "eligible_prs": 153,
+      "covered_prs": 153,
       "coverage": "complete_for_sample",
-      "responded_prs": 153,
+      "responded_prs": 152,
       "unanswered_prs": 1,
       "median_ms": {
-        "value": 35628000,
+        "value": 34171000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 200,
-    "selected": 154,
-    "eligible_on_page": 154,
+    "selected": 153,
+    "eligible_on_page": 153,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 111,
+  "requests": 45,
   "rate": {
-    "remaining": 1325,
+    "remaining": 3817,
     "limit": 5000,
-    "resetAt": 1796338010000
+    "resetAt": 1796441951000
   },
   "failures": [],
   "complete": true

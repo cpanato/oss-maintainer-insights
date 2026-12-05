@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 400,
-    "human_authored_prs": 153,
-    "bot_authored_prs": 173,
-    "draft_prs": 7,
+    "human_authored_prs": 157,
+    "bot_authored_prs": 172,
+    "draft_prs": 5,
     "missing_author_prs": 0,
-    "outside_window_prs": 67,
+    "outside_window_prs": 66,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 109,
-    "reused_prs": 217,
-    "events_checked_since": "2026-11-27T04:42:31Z",
+    "refreshed_prs": 77,
+    "reused_prs": 252,
+    "events_checked_since": "2026-11-28T05:06:51Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-05T00:41:03Z",
-    "newest_created_at": "2026-12-03T21:48:41Z"
+    "oldest_created_at": "2026-09-06T16:01:48Z",
+    "newest_created_at": "2026-12-05T01:50:58Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,38 +28,38 @@
       "full_name": "cert-manager/cert-manager"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-03T21:58:46.000Z",
+    "collected_at": "2026-12-05T02:39:46.000Z",
     "window": {
-      "start": "2026-09-04T21:58:46.000Z",
-      "end": "2026-12-03T21:58:46.000Z"
+      "start": "2026-09-06T02:39:46.000Z",
+      "end": "2026-12-05T02:39:46.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 788,
+      "bot_events": 796,
       "missing_event_actors": 0,
-      "self_events": 500
+      "self_events": 507
     },
     "creation_cohort": {
-      "eligible_prs": 326,
+      "eligible_prs": 329,
       "coverage": "complete_for_sample",
-      "authors": 68,
+      "authors": 72,
       "outcomes": {
-        "open": 48,
+        "open": 50,
         "closed_unmerged": 30,
-        "merged": 248
+        "merged": 249
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 165,
-        "prow_command_units": 185
+        "github_review_units": 163,
+        "prow_command_units": 184
       },
-      "eligible_prs": 326,
-      "covered_prs": 326,
+      "eligible_prs": 329,
+      "covered_prs": 329,
       "coverage": "complete_for_sample",
-      "review_units": 216,
+      "review_units": 214,
       "participants": 11,
       "distribution": [
         {
@@ -76,20 +76,20 @@
         },
         {
           "sources": {
-            "github_review_units": 46,
-            "prow_command_units": 50
+            "github_review_units": 44,
+            "prow_command_units": 48
           },
           "actor": {
             "id": 1142578,
             "login": "erikgb",
             "type": "User"
           },
-          "review_units": 51
+          "review_units": 49
         },
         {
           "sources": {
             "github_review_units": 22,
-            "prow_command_units": 9
+            "prow_command_units": 10
           },
           "actor": {
             "id": 57584831,
@@ -200,34 +200,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.5,
+        "value": 0.5046728971962616,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 326,
-      "covered_prs": 326,
+      "eligible_prs": 329,
+      "covered_prs": 329,
       "coverage": "complete_for_sample",
-      "responded_prs": 217,
-      "unanswered_prs": 109,
+      "responded_prs": 215,
+      "unanswered_prs": 114,
       "median_ms": {
-        "value": 68720000,
+        "value": 69370000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 400,
-    "selected": 326,
-    "eligible_on_page": 326,
+    "selected": 329,
+    "eligible_on_page": 329,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 332,
+  "requests": 236,
   "rate": {
-    "remaining": 2336,
+    "remaining": 4762,
     "limit": 5000,
-    "resetAt": 1796338010000
+    "resetAt": 1796441951000
   },
   "failures": [],
   "complete": true
