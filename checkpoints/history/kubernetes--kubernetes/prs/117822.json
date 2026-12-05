@@ -16,6 +16,14 @@
     "merged_at": null
   },
   "state": {
+    "tracked_prs": {
+      "117822": {
+        "id": 1340400105,
+        "updated_at": "2024-11-18T19:31:09Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -190,6 +198,11 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/117822/comments?per_page=100": {
+        "etag": "\"fb6d639a54d4629964bb40aac856dc9a669b6addfd75fbb0bf0f3483aae15f69\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/117822/reviews?per_page=100": {
         "etag": "\"1113bea36d52ffb2d448d5602df311e40453ddc5a113ea7557b6f34e600ee4a0\"",
         "next": "",
@@ -198,18 +211,185 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1340400105,
+    "author": {
+      "id": 43191,
+      "login": "mikekap",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-05-05T21:05:08Z",
+    "draft": false,
+    "outcome": "closed_unmerged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1536780087",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-05-05T21:05:17Z"
+      },
+      {
+        "id": "1541759517",
+        "actor": {
+          "id": 13677519,
+          "login": "bart0sh",
+          "type": "User"
+        },
+        "occurred_at": "2023-05-10T09:27:59Z"
+      },
+      {
+        "id": "1605232348",
+        "actor": {
+          "id": 9950081,
+          "login": "SergeyKanzhelev",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-24T02:02:25Z"
+      },
+      {
+        "id": "1620601072",
+        "actor": {
+          "id": 43191,
+          "login": "mikekap",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-04T18:18:45Z"
+      },
+      {
+        "id": "1633133219",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-12T20:03:13Z"
+      },
+      {
+        "id": "1764267900",
+        "actor": {
+          "id": 25349329,
+          "login": "ffromani",
+          "type": "User"
+        },
+        "occurred_at": "2023-10-16T11:28:30Z"
+      },
+      {
+        "id": "1903807557",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2024-01-22T11:28:52Z"
+      },
+      {
+        "id": "1956481939",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2024-02-21T11:49:32Z"
+      },
+      {
+        "id": "1968382374",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2024-02-28T07:26:44Z"
+      },
+      {
+        "id": "2045299785",
+        "actor": {
+          "id": 8684541,
+          "login": "payall4u",
+          "type": "User"
+        },
+        "occurred_at": "2024-04-09T14:20:07Z"
+      },
+      {
+        "id": "2045304848",
+        "actor": {
+          "id": 8684541,
+          "login": "payall4u",
+          "type": "User"
+        },
+        "occurred_at": "2024-04-09T14:22:00Z"
+      },
+      {
+        "id": "2045317705",
+        "actor": {
+          "id": 8684541,
+          "login": "payall4u",
+          "type": "User"
+        },
+        "occurred_at": "2024-04-09T14:27:10Z"
+      },
+      {
+        "id": "2174430295",
+        "actor": {
+          "id": 1163175,
+          "login": "smarterclayton",
+          "type": "User"
+        },
+        "occurred_at": "2024-06-17T21:10:26Z"
+      },
+      {
+        "id": "2351793003",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2024-09-15T21:11:36Z"
+      },
+      {
+        "id": "2362005721",
+        "actor": {
+          "id": 9950081,
+          "login": "SergeyKanzhelev",
+          "type": "User"
+        },
+        "occurred_at": "2024-09-19T19:20:48Z"
+      },
+      {
+        "id": "2424162738",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2024-10-19T19:28:53Z"
+      },
+      {
+        "id": "2483928748",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2024-11-18T19:31:00Z"
+      },
+      {
+        "id": "2483928950",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2024-11-18T19:31:07Z"
+      }
+    ],
+    "review_comments": []
   }
 }
