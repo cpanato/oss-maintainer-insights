@@ -1,8 +1,8 @@
 {
-  "generation": 12,
-  "observed_at": "2026-11-23T08:20:52Z",
+  "generation": 13,
+  "observed_at": "2026-12-06T18:15:50Z",
   "pr": {
-    "updated_at": "2026-11-21T13:48:17Z",
+    "updated_at": "2026-12-02T17:21:31Z",
     "id": 5428334904,
     "number": 3092,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-11-21T13:32:01Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-12-02T17:21:31Z"
   },
   "state": {
     "tracked_prs": {
       "3092": {
         "id": 5428334904,
-        "updated_at": "2026-11-21T13:48:17Z",
-        "checked_at": "2026-11-23T08:20:52Z",
-        "state": "open"
+        "updated_at": "2026-12-02T17:21:31Z",
+        "checked_at": "2026-12-06T18:15:50Z",
+        "state": "closed"
       }
     },
     "repository_id": 272963353,
@@ -31,7 +31,7 @@
     "repository": "sigstore/rekor",
     "pages": {
       "/repositories/272963353/issues/3092/comments?per_page=100": {
-        "etag": "W/\"69d41e42d07274b7966b16428509dfb1b0017cdd04a9b5dc7c046e1a0219b0ee\"",
+        "etag": "W/\"a9f3c4f9f8d239da86e434a5ee89a2b104b84e78cb15a0e4bbab3d18145be330\"",
         "next": "",
         "value": [
           {
@@ -46,14 +46,25 @@
         ]
       },
       "/repositories/272963353/pulls/3092/comments?per_page=100": {
-        "etag": "\"5a2a4b7a3b763f099e315c6987fb0c65b1ee3b9d8c3310558b35da55435109f2\"",
+        "etag": "\"5a13360b8b184d898c2b9dcdf1df891f6d084932b6cb90a626e6b1990d3294b7\"",
         "next": "",
         "value": []
       },
       "/repositories/272963353/pulls/3092/reviews?per_page=100": {
-        "etag": "\"5a2a4b7a3b763f099e315c6987fb0c65b1ee3b9d8c3310558b35da55435109f2\"",
+        "etag": "W/\"9f6d37941f75db57aebf01371c13a805dfe89c5563cdfbabdad773c760e58b5f\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "id": 6155721421,
+            "user": {
+              "id": 8418760,
+              "login": "Hayden-IO",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-02T17:21:28Z",
+            "state": "APPROVED"
+          }
+        ]
       }
     }
   },
@@ -66,13 +77,24 @@
     },
     "created_at": "2026-11-21T13:32:01Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
       "review_comments": true
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "id": "6155721421",
+        "actor": {
+          "id": 8418760,
+          "login": "Hayden-IO",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-02T17:21:28Z",
+        "state": "APPROVED"
+      }
+    ],
     "issue_comments": [
       {
         "id": "7063440469",
