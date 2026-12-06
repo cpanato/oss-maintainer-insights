@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 400,
-    "human_authored_prs": 157,
+    "human_authored_prs": 155,
     "bot_authored_prs": 172,
     "draft_prs": 5,
     "missing_author_prs": 0,
-    "outside_window_prs": 66,
+    "outside_window_prs": 68,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 77,
-    "reused_prs": 252,
-    "events_checked_since": "2026-11-28T05:06:51Z",
+    "refreshed_prs": 55,
+    "reused_prs": 272,
+    "events_checked_since": "2026-11-29T12:37:25Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-06T16:01:48Z",
-    "newest_created_at": "2026-12-05T01:50:58Z"
+    "oldest_created_at": "2026-09-07T10:12:29Z",
+    "newest_created_at": "2026-12-06T04:03:44Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,63 +28,63 @@
       "full_name": "cert-manager/cert-manager"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-05T02:39:46.000Z",
+    "collected_at": "2026-12-06T09:39:16.000Z",
     "window": {
-      "start": "2026-09-06T02:39:46.000Z",
-      "end": "2026-12-05T02:39:46.000Z"
+      "start": "2026-09-07T09:39:16.000Z",
+      "end": "2026-12-06T09:39:16.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 796,
+      "bot_events": 794,
       "missing_event_actors": 0,
-      "self_events": 507
+      "self_events": 497
     },
     "creation_cohort": {
-      "eligible_prs": 329,
+      "eligible_prs": 327,
       "coverage": "complete_for_sample",
       "authors": 72,
       "outcomes": {
-        "open": 50,
+        "open": 52,
         "closed_unmerged": 30,
-        "merged": 249
+        "merged": 245
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 163,
-        "prow_command_units": 184
+        "github_review_units": 160,
+        "prow_command_units": 180
       },
-      "eligible_prs": 329,
-      "covered_prs": 329,
+      "eligible_prs": 327,
+      "covered_prs": 327,
       "coverage": "complete_for_sample",
-      "review_units": 214,
+      "review_units": 210,
       "participants": 11,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 82,
-            "prow_command_units": 100
+            "github_review_units": 81,
+            "prow_command_units": 99
           },
           "actor": {
             "id": 978965,
             "login": "wallrj",
             "type": "User"
           },
-          "review_units": 108
+          "review_units": 107
         },
         {
           "sources": {
-            "github_review_units": 44,
-            "prow_command_units": 48
+            "github_review_units": 42,
+            "prow_command_units": 46
           },
           "actor": {
             "id": 1142578,
             "login": "erikgb",
             "type": "User"
           },
-          "review_units": 49
+          "review_units": 47
         },
         {
           "sources": {
@@ -101,14 +101,14 @@
         {
           "sources": {
             "github_review_units": 5,
-            "prow_command_units": 16
+            "prow_command_units": 15
           },
           "actor": {
             "id": 11522166,
             "login": "hjoshi123",
             "type": "User"
           },
-          "review_units": 18
+          "review_units": 17
         },
         {
           "sources": {
@@ -200,34 +200,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.5046728971962616,
+        "value": 0.5095238095238095,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 329,
-      "covered_prs": 329,
+      "eligible_prs": 327,
+      "covered_prs": 327,
       "coverage": "complete_for_sample",
-      "responded_prs": 215,
-      "unanswered_prs": 114,
+      "responded_prs": 212,
+      "unanswered_prs": 115,
       "median_ms": {
-        "value": 69370000,
+        "value": 69045000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 400,
-    "selected": 329,
-    "eligible_on_page": 329,
+    "selected": 327,
+    "eligible_on_page": 327,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 236,
+  "requests": 170,
   "rate": {
-    "remaining": 4762,
+    "remaining": 2045,
     "limit": 5000,
-    "resetAt": 1796441951000
+    "resetAt": 1796552833000
   },
   "failures": [],
   "complete": true

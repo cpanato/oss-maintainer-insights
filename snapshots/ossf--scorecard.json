@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 300,
-    "human_authored_prs": 146,
-    "bot_authored_prs": 81,
+    "human_authored_prs": 149,
+    "bot_authored_prs": 77,
     "draft_prs": 19,
     "missing_author_prs": 0,
-    "outside_window_prs": 54,
+    "outside_window_prs": 55,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 83,
-    "reused_prs": 144,
-    "events_checked_since": "2026-11-28T05:07:42Z",
+    "refreshed_prs": 86,
+    "reused_prs": 140,
+    "events_checked_since": "2026-11-29T12:43:32Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-07T06:39:22Z",
-    "newest_created_at": "2026-12-04T08:24:26Z"
+    "oldest_created_at": "2026-09-07T22:15:07Z",
+    "newest_created_at": "2026-12-06T09:10:46Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,26 +28,26 @@
       "full_name": "ossf/scorecard"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-05T02:46:07.000Z",
+    "collected_at": "2026-12-06T09:27:48.000Z",
     "window": {
-      "start": "2026-09-06T02:46:07.000Z",
-      "end": "2026-12-05T02:46:07.000Z"
+      "start": "2026-09-07T09:27:48.000Z",
+      "end": "2026-12-06T09:27:48.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 262,
+      "bot_events": 261,
       "missing_event_actors": 0,
-      "self_events": 122
+      "self_events": 125
     },
     "creation_cohort": {
-      "eligible_prs": 227,
+      "eligible_prs": 226,
       "coverage": "complete_for_sample",
-      "authors": 62,
+      "authors": 65,
       "outcomes": {
-        "open": 79,
-        "closed_unmerged": 53,
+        "open": 83,
+        "closed_unmerged": 48,
         "merged": 95
       }
     },
@@ -56,8 +56,8 @@
         "github_review_units": 81,
         "prow_command_units": 0
       },
-      "eligible_prs": 227,
-      "covered_prs": 227,
+      "eligible_prs": 226,
+      "covered_prs": 226,
       "coverage": "complete_for_sample",
       "review_units": 81,
       "participants": 11,
@@ -76,7 +76,7 @@
         },
         {
           "sources": {
-            "github_review_units": 13,
+            "github_review_units": 14,
             "prow_command_units": 0
           },
           "actor": {
@@ -84,7 +84,7 @@
             "login": "Jean-Regis-M",
             "type": "User"
           },
-          "review_units": 13
+          "review_units": 14
         },
         {
           "sources": {
@@ -94,18 +94,6 @@
           "actor": {
             "id": 1358764,
             "login": "JamieMagee",
-            "type": "User"
-          },
-          "review_units": 3
-        },
-        {
-          "sources": {
-            "github_review_units": 3,
-            "prow_command_units": 0
-          },
-          "actor": {
-            "id": 119035493,
-            "login": "bilaldeveloper4312",
             "type": "User"
           },
           "review_units": 3
@@ -130,6 +118,18 @@
           "actor": {
             "id": 6064089,
             "login": "spencerschrock",
+            "type": "User"
+          },
+          "review_units": 2
+        },
+        {
+          "sources": {
+            "github_review_units": 2,
+            "prow_command_units": 0
+          },
+          "actor": {
+            "id": 119035493,
+            "login": "bilaldeveloper4312",
             "type": "User"
           },
           "review_units": 2
@@ -205,29 +205,29 @@
       }
     },
     "first_response": {
-      "eligible_prs": 227,
-      "covered_prs": 227,
+      "eligible_prs": 226,
+      "covered_prs": 226,
       "coverage": "complete_for_sample",
-      "responded_prs": 93,
+      "responded_prs": 92,
       "unanswered_prs": 134,
       "median_ms": {
-        "value": 124976000,
+        "value": 125542500,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 300,
-    "selected": 227,
-    "eligible_on_page": 227,
+    "selected": 226,
+    "eligible_on_page": 226,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 253,
+  "requests": 262,
   "rate": {
-    "remaining": 3549,
+    "remaining": 4736,
     "limit": 5000,
-    "resetAt": 1796441951000
+    "resetAt": 1796552833000
   },
   "failures": [],
   "complete": true
