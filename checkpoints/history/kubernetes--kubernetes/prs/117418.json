@@ -16,6 +16,14 @@
     "merged_at": "2023-09-18T08:20:31Z"
   },
   "state": {
+    "tracked_prs": {
+      "117418": {
+        "id": 1317410802,
+        "updated_at": "2023-09-18T08:20:31Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -77,6 +85,11 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/117418/comments?per_page=100": {
+        "etag": "\"2299616361ac3c49be49cfd83532fffeb0aff182e92f18fedf67171b6d3a91eb\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/117418/reviews?per_page=100": {
         "etag": "W/\"79b96efe60c325a0e798fb6079062563e3e0e5e516bfb4b8f49318f9d952031d\"",
         "next": "",
@@ -96,18 +109,83 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1317410802,
+    "author": {
+      "id": 351783,
+      "login": "alexzielenski",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-04-17T22:19:53Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1630411996",
+        "actor": {
+          "id": 695473,
+          "login": "saschagrunert",
+          "type": "User"
+        },
+        "occurred_at": "2023-09-18T07:23:08Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1513757962",
+        "actor": {
+          "id": 3780986,
+          "login": "fedebongio",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-18T20:29:47Z"
+      },
+      {
+        "id": "1638863894",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-07-17T20:51:36Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1721401013",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-09-15T14:45:41Z"
+      },
+      {
+        "id": "1721401207",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-09-15T14:45:49Z"
+      },
+      {
+        "id": "1722874751",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-09-18T07:23:34Z"
+      }
+    ],
+    "review_comments": []
   }
 }

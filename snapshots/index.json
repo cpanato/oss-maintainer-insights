@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-06T18:13:48Z",
+  "attempted_at": "2026-12-07T00:38:18Z",
   "entries": [
-    {
-      "repository": "ossf/allstar",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "sigstore/cosign",
       "status": "fresh",
@@ -14,51 +9,33 @@
     },
     {
       "repository": "kubernetes/kubernetes",
-      "status": "updated",
-      "requests": 157,
+      "status": "pending",
+      "reason": "partial",
+      "requests": 900,
       "progress": {
         "population": {
           "inspected_prs": 2300,
-          "human_authored_prs": 2159,
+          "human_authored_prs": 2169,
           "bot_authored_prs": 0,
           "draft_prs": 101,
           "missing_author_prs": 0,
-          "outside_window_prs": 40,
+          "outside_window_prs": 30,
           "after_observation_prs": 0
         },
         "window": {
-          "start": "2026-09-06T11:11:43.000Z",
-          "end": "2026-12-05T11:11:43.000Z"
+          "start": "2026-09-08T00:38:18.000Z",
+          "end": "2026-12-07T00:38:18.000Z"
         },
         "enumerated_prs": 2300,
-        "eligible_prs": 2159,
-        "covered_prs": 2159,
+        "eligible_prs": 2169,
+        "covered_prs": 1138,
         "enumeration_complete": true
       }
     },
     {
       "repository": "prometheus/prometheus",
-      "status": "updated",
-      "requests": 147,
-      "progress": {
-        "population": {
-          "inspected_prs": 1000,
-          "human_authored_prs": 719,
-          "bot_authored_prs": 162,
-          "draft_prs": 46,
-          "missing_author_prs": 0,
-          "outside_window_prs": 73,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-07T09:33:39.000Z",
-          "end": "2026-12-06T09:33:39.000Z"
-        },
-        "enumerated_prs": 1000,
-        "eligible_prs": 881,
-        "covered_prs": 881,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "helm/helm",
@@ -72,27 +49,8 @@
     },
     {
       "repository": "argoproj/argo-cd",
-      "status": "updated",
-      "requests": 120,
-      "progress": {
-        "population": {
-          "inspected_prs": 1600,
-          "human_authored_prs": 861,
-          "bot_authored_prs": 604,
-          "draft_prs": 39,
-          "missing_author_prs": 0,
-          "outside_window_prs": 96,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-07T09:39:59.000Z",
-          "end": "2026-12-06T09:39:59.000Z"
-        },
-        "enumerated_prs": 1600,
-        "eligible_prs": 1465,
-        "covered_prs": 1465,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "argoproj/argo-helm",
@@ -106,6 +64,11 @@
     },
     {
       "repository": "ossf/scorecard",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "ossf/allstar",
       "status": "fresh",
       "requests": 0
     }
