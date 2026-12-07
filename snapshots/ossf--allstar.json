@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 100,
-    "human_authored_prs": 26,
+    "human_authored_prs": 27,
     "bot_authored_prs": 29,
     "draft_prs": 0,
     "missing_author_prs": 0,
-    "outside_window_prs": 45,
+    "outside_window_prs": 44,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 10,
-    "reused_prs": 45,
-    "events_checked_since": "2026-11-30T14:26:48Z",
+    "refreshed_prs": 30,
+    "reused_prs": 26,
+    "events_checked_since": "2026-12-02T00:20:11Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-07T13:33:40Z",
-    "newest_created_at": "2026-11-30T13:33:20Z"
+    "oldest_created_at": "2026-09-10T02:13:00Z",
+    "newest_created_at": "2026-12-07T13:32:53Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,43 +28,43 @@
       "full_name": "ossf/allstar"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-06T09:28:49.000Z",
+    "collected_at": "2026-12-07T23:41:48.000Z",
     "window": {
-      "start": "2026-09-07T09:28:49.000Z",
-      "end": "2026-12-06T09:28:49.000Z"
+      "start": "2026-09-08T23:41:48.000Z",
+      "end": "2026-12-07T23:41:48.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 83,
+      "bot_events": 90,
       "missing_event_actors": 0,
       "self_events": 22
     },
     "creation_cohort": {
-      "eligible_prs": 55,
+      "eligible_prs": 56,
       "coverage": "complete_for_sample",
       "authors": 7,
       "outcomes": {
-        "open": 4,
-        "closed_unmerged": 12,
-        "merged": 39
+        "open": 5,
+        "closed_unmerged": 13,
+        "merged": 38
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 40,
+        "github_review_units": 39,
         "prow_command_units": 0
       },
-      "eligible_prs": 55,
-      "covered_prs": 55,
+      "eligible_prs": 56,
+      "covered_prs": 56,
       "coverage": "complete_for_sample",
-      "review_units": 40,
+      "review_units": 39,
       "participants": 3,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 33,
+            "github_review_units": 34,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,11 +72,11 @@
             "login": "jeffmendoza",
             "type": "User"
           },
-          "review_units": 33
+          "review_units": 34
         },
         {
           "sources": {
-            "github_review_units": 5,
+            "github_review_units": 3,
             "prow_command_units": 0
           },
           "actor": {
@@ -84,7 +84,7 @@
             "login": "justaugustus",
             "type": "User"
           },
-          "review_units": 5
+          "review_units": 3
         },
         {
           "sources": {
@@ -104,34 +104,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.825,
+        "value": 0.8717948717948718,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 55,
-      "covered_prs": 55,
+      "eligible_prs": 56,
+      "covered_prs": 56,
       "coverage": "complete_for_sample",
-      "responded_prs": 39,
-      "unanswered_prs": 16,
+      "responded_prs": 38,
+      "unanswered_prs": 18,
       "median_ms": {
-        "value": 119265000,
+        "value": 123286500,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 100,
-    "selected": 55,
-    "eligible_on_page": 55,
+    "selected": 56,
+    "eligible_on_page": 56,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 32,
+  "requests": 92,
   "rate": {
-    "remaining": 4704,
+    "remaining": 364,
     "limit": 5000,
-    "resetAt": 1796552833000
+    "resetAt": 1796688976000
   },
   "failures": [],
   "complete": true
