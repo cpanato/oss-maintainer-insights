@@ -16,26 +16,236 @@
     "merged_at": null
   },
   "state": {
+    "tracked_prs": {
+      "117151": {
+        "id": 1305360833,
+        "updated_at": "2023-10-24T19:44:11Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
-    "pages": {}
+    "pages": {
+      "/repositories/20580498/issues/117151/comments?per_page=100": {
+        "etag": "W/\"1f5bdab193cf47a862a42dc039457da9610d6f03ff4d45c2f093180578402e61\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1499723099,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-04-06T22:51:52Z"
+          },
+          {
+            "id": 1499723128,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-04-06T22:51:54Z"
+          },
+          {
+            "id": 1499723144,
+            "user": {
+              "id": 43480880,
+              "login": "linux-foundation-easycla[bot]",
+              "type": "Bot"
+            },
+            "created_at": "2023-04-06T22:51:55Z"
+          },
+          {
+            "id": 1499723175,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-04-06T22:51:58Z"
+          },
+          {
+            "id": 1499723177,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-04-06T22:51:58Z"
+          },
+          {
+            "id": 1499723184,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-04-06T22:51:59Z"
+          },
+          {
+            "id": 1499726092,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-04-06T22:57:06Z"
+          },
+          {
+            "id": 1499728623,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-04-06T23:00:49Z"
+          },
+          {
+            "id": 1595645579,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-06-17T06:36:13Z"
+          },
+          {
+            "id": 1777917080,
+            "user": {
+              "id": 23304,
+              "login": "dims",
+              "type": "User"
+            },
+            "created_at": "2023-10-24T19:44:11Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/117151/comments?per_page=100": {
+        "etag": "\"8d7f19d4b4c8d08340101b8d70ac138d57936c219aa22c96cd2fbfc2ce6da71c\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/117151/reviews?per_page=100": {
+        "etag": "\"8d7f19d4b4c8d08340101b8d70ac138d57936c219aa22c96cd2fbfc2ce6da71c\"",
+        "next": "",
+        "value": []
+      }
+    }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1305360833,
+    "author": {
+      "id": 43214931,
+      "login": "Ant0wan",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-04-06T22:51:50Z",
+    "draft": false,
+    "outcome": "closed_unmerged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1499723099",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-06T22:51:52Z"
+      },
+      {
+        "id": "1499723128",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-06T22:51:54Z"
+      },
+      {
+        "id": "1499723144",
+        "actor": {
+          "id": 43480880,
+          "login": "linux-foundation-easycla[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2023-04-06T22:51:55Z"
+      },
+      {
+        "id": "1499723175",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-06T22:51:58Z"
+      },
+      {
+        "id": "1499723177",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-06T22:51:58Z"
+      },
+      {
+        "id": "1499723184",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-06T22:51:59Z"
+      },
+      {
+        "id": "1499726092",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-06T22:57:06Z"
+      },
+      {
+        "id": "1499728623",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-06T23:00:49Z"
+      },
+      {
+        "id": "1595645579",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-06-17T06:36:13Z"
+      },
+      {
+        "id": "1777917080",
+        "actor": {
+          "id": 23304,
+          "login": "dims",
+          "type": "User"
+        },
+        "occurred_at": "2023-10-24T19:44:11Z"
+      }
+    ],
+    "review_comments": []
   }
 }
