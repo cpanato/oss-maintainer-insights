@@ -1,17 +1,11 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-08T13:13:42Z",
+  "attempted_at": "2026-12-08T20:51:34Z",
   "entries": [
     {
-      "repository": "cert-manager/cert-manager",
-      "status": "fresh",
-      "requests": 0
-    },
-    {
       "repository": "argoproj/argo-cd",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 224,
       "progress": {
         "population": {
           "inspected_prs": 1600,
@@ -28,7 +22,7 @@
         },
         "enumerated_prs": 1600,
         "eligible_prs": 1480,
-        "covered_prs": 1405,
+        "covered_prs": 1480,
         "enumeration_complete": true
       }
     },
@@ -61,7 +55,7 @@
       "repository": "kubernetes/kubernetes",
       "status": "pending",
       "reason": "partial",
-      "requests": 129,
+      "requests": 900,
       "progress": {
         "population": {
           "inspected_prs": 2300,
@@ -78,15 +72,14 @@
         },
         "enumerated_prs": 2300,
         "eligible_prs": 2169,
-        "covered_prs": 1780,
+        "covered_prs": 2079,
         "enumeration_complete": true
       }
     },
     {
       "repository": "prometheus/prometheus",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 1,
+      "status": "updated",
+      "requests": 22,
       "progress": {
         "population": {
           "inspected_prs": 1000,
@@ -103,12 +96,17 @@
         },
         "enumerated_prs": 1000,
         "eligible_prs": 882,
-        "covered_prs": 875,
+        "covered_prs": 882,
         "enumeration_complete": true
       }
     },
     {
       "repository": "helm/helm",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "cert-manager/cert-manager",
       "status": "fresh",
       "requests": 0
     }
