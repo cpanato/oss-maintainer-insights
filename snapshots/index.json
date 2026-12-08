@@ -1,31 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-08T08:34:56Z",
+  "attempted_at": "2026-12-08T13:13:42Z",
   "entries": [
-    {
-      "repository": "helm/helm",
-      "status": "updated",
-      "requests": 9,
-      "progress": {
-        "population": {
-          "inspected_prs": 400,
-          "human_authored_prs": 221,
-          "bot_authored_prs": 92,
-          "draft_prs": 8,
-          "missing_author_prs": 0,
-          "outside_window_prs": 79,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-08T23:21:45.000Z",
-          "end": "2026-12-07T23:21:45.000Z"
-        },
-        "enumerated_prs": 400,
-        "eligible_prs": 313,
-        "covered_prs": 313,
-        "enumeration_complete": true
-      }
-    },
     {
       "repository": "cert-manager/cert-manager",
       "status": "fresh",
@@ -52,7 +28,7 @@
         },
         "enumerated_prs": 1600,
         "eligible_prs": 1480,
-        "covered_prs": 1106,
+        "covered_prs": 1405,
         "enumeration_complete": true
       }
     },
@@ -78,33 +54,14 @@
     },
     {
       "repository": "sigstore/cosign",
-      "status": "updated",
-      "requests": 49,
-      "progress": {
-        "population": {
-          "inspected_prs": 200,
-          "human_authored_prs": 68,
-          "bot_authored_prs": 70,
-          "draft_prs": 3,
-          "missing_author_prs": 0,
-          "outside_window_prs": 59,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-08T23:42:20.000Z",
-          "end": "2026-12-07T23:42:20.000Z"
-        },
-        "enumerated_prs": 200,
-        "eligible_prs": 138,
-        "covered_prs": 138,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "kubernetes/kubernetes",
       "status": "pending",
       "reason": "partial",
-      "requests": 900,
+      "requests": 129,
       "progress": {
         "population": {
           "inspected_prs": 2300,
@@ -121,7 +78,7 @@
         },
         "enumerated_prs": 2300,
         "eligible_prs": 2169,
-        "covered_prs": 1737,
+        "covered_prs": 1780,
         "enumeration_complete": true
       }
     },
@@ -129,7 +86,7 @@
       "repository": "prometheus/prometheus",
       "status": "pending",
       "reason": "partial",
-      "requests": 900,
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 1000,
@@ -149,6 +106,11 @@
         "covered_prs": 875,
         "enumeration_complete": true
       }
+    },
+    {
+      "repository": "helm/helm",
+      "status": "fresh",
+      "requests": 0
     }
   ]
 }
