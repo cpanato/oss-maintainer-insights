@@ -1,8 +1,8 @@
 {
   "population": {
     "inspected_prs": 300,
-    "human_authored_prs": 147,
-    "bot_authored_prs": 74,
+    "human_authored_prs": 148,
+    "bot_authored_prs": 73,
     "draft_prs": 19,
     "missing_author_prs": 0,
     "outside_window_prs": 60,
@@ -10,14 +10,14 @@
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 194,
-    "reused_prs": 27,
-    "events_checked_since": "2026-12-02T00:37:49Z",
+    "refreshed_prs": 94,
+    "reused_prs": 127,
+    "events_checked_since": "2026-12-03T22:06:25Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-09T13:58:41Z",
-    "newest_created_at": "2026-12-06T23:29:17Z"
+    "oldest_created_at": "2026-09-10T12:18:03Z",
+    "newest_created_at": "2026-12-09T01:10:44Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,43 +28,43 @@
       "full_name": "ossf/scorecard"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-07T23:38:45.000Z",
+    "collected_at": "2026-12-09T06:08:13.000Z",
     "window": {
-      "start": "2026-09-08T23:38:45.000Z",
-      "end": "2026-12-07T23:38:45.000Z"
+      "start": "2026-09-10T06:08:13.000Z",
+      "end": "2026-12-09T06:08:13.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 251,
+      "bot_events": 248,
       "missing_event_actors": 0,
-      "self_events": 121
+      "self_events": 124
     },
     "creation_cohort": {
       "eligible_prs": 221,
       "coverage": "complete_for_sample",
-      "authors": 64,
+      "authors": 65,
       "outcomes": {
-        "open": 83,
+        "open": 82,
         "closed_unmerged": 45,
-        "merged": 93
+        "merged": 94
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 80,
+        "github_review_units": 85,
         "prow_command_units": 0
       },
       "eligible_prs": 221,
       "covered_prs": 221,
       "coverage": "complete_for_sample",
-      "review_units": 80,
-      "participants": 11,
+      "review_units": 85,
+      "participants": 12,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 52,
+            "github_review_units": 54,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,11 +72,11 @@
             "login": "justaugustus",
             "type": "User"
           },
-          "review_units": 52
+          "review_units": 54
         },
         {
           "sources": {
-            "github_review_units": 16,
+            "github_review_units": 17,
             "prow_command_units": 0
           },
           "actor": {
@@ -84,7 +84,7 @@
             "login": "Jean-Regis-M",
             "type": "User"
           },
-          "review_units": 16
+          "review_units": 17
         },
         {
           "sources": {
@@ -106,6 +106,18 @@
           "actor": {
             "id": 4115580,
             "login": "cpanato",
+            "type": "User"
+          },
+          "review_units": 2
+        },
+        {
+          "sources": {
+            "github_review_units": 2,
+            "prow_command_units": 0
+          },
+          "actor": {
+            "id": 29629584,
+            "login": "jsibitoye",
             "type": "User"
           },
           "review_units": 2
@@ -200,7 +212,7 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.65,
+        "value": 0.6352941176470588,
         "status": "available"
       }
     },
@@ -208,10 +220,10 @@
       "eligible_prs": 221,
       "covered_prs": 221,
       "coverage": "complete_for_sample",
-      "responded_prs": 90,
-      "unanswered_prs": 131,
+      "responded_prs": 94,
+      "unanswered_prs": 127,
       "median_ms": {
-        "value": 134697500,
+        "value": 146696000,
         "status": "available"
       }
     }
@@ -223,11 +235,11 @@
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 586,
+  "requests": 286,
   "rate": {
-    "remaining": 456,
+    "remaining": 4622,
     "limit": 5000,
-    "resetAt": 1796688976000
+    "resetAt": 1796800031000
   },
   "failures": [],
   "complete": true
