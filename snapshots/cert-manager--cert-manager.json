@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 400,
-    "human_authored_prs": 146,
-    "bot_authored_prs": 162,
-    "draft_prs": 6,
+    "human_authored_prs": 145,
+    "bot_authored_prs": 174,
+    "draft_prs": 5,
     "missing_author_prs": 0,
-    "outside_window_prs": 86,
+    "outside_window_prs": 76,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 76,
-    "reused_prs": 232,
+    "refreshed_prs": 72,
+    "reused_prs": 247,
     "events_checked_since": "2026-12-03T21:58:46Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-10T12:05:03Z",
-    "newest_created_at": "2026-12-08T15:45:35Z"
+    "oldest_created_at": "2026-09-11T13:29:15Z",
+    "newest_created_at": "2026-12-10T08:27:29Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,55 +28,55 @@
       "full_name": "cert-manager/cert-manager"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-09T06:18:53.000Z",
+    "collected_at": "2026-12-10T10:12:36.000Z",
     "window": {
-      "start": "2026-09-10T06:18:53.000Z",
-      "end": "2026-12-09T06:18:53.000Z"
+      "start": "2026-09-11T10:12:36.000Z",
+      "end": "2026-12-10T10:12:36.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 752,
+      "bot_events": 759,
       "missing_event_actors": 0,
-      "self_events": 491
+      "self_events": 459
     },
     "creation_cohort": {
-      "eligible_prs": 308,
+      "eligible_prs": 319,
       "coverage": "complete_for_sample",
       "authors": 76,
       "outcomes": {
         "open": 55,
-        "closed_unmerged": 28,
-        "merged": 225
+        "closed_unmerged": 31,
+        "merged": 233
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 149,
-        "prow_command_units": 163
+        "github_review_units": 160,
+        "prow_command_units": 176
       },
-      "eligible_prs": 308,
-      "covered_prs": 308,
+      "eligible_prs": 319,
+      "covered_prs": 319,
       "coverage": "complete_for_sample",
-      "review_units": 194,
+      "review_units": 206,
       "participants": 13,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 73,
-            "prow_command_units": 88
+            "github_review_units": 82,
+            "prow_command_units": 99
           },
           "actor": {
             "id": 978965,
             "login": "wallrj",
             "type": "User"
           },
-          "review_units": 96
+          "review_units": 106
         },
         {
           "sources": {
-            "github_review_units": 39,
+            "github_review_units": 38,
             "prow_command_units": 43
           },
           "actor": {
@@ -84,11 +84,11 @@
             "login": "erikgb",
             "type": "User"
           },
-          "review_units": 44
+          "review_units": 43
         },
         {
           "sources": {
-            "github_review_units": 21,
+            "github_review_units": 22,
             "prow_command_units": 10
           },
           "actor": {
@@ -96,31 +96,31 @@
             "login": "lunarwhite",
             "type": "User"
           },
-          "review_units": 24
+          "review_units": 25
         },
         {
           "sources": {
-            "github_review_units": 5,
-            "prow_command_units": 13
+            "github_review_units": 6,
+            "prow_command_units": 14
           },
           "actor": {
             "id": 11522166,
             "login": "hjoshi123",
             "type": "User"
           },
-          "review_units": 15
+          "review_units": 16
         },
         {
           "sources": {
-            "github_review_units": 4,
-            "prow_command_units": 4
+            "github_review_units": 5,
+            "prow_command_units": 5
           },
           "actor": {
             "id": 1972547,
             "login": "SgtCoDFish",
             "type": "User"
           },
-          "review_units": 4
+          "review_units": 5
         },
         {
           "sources": {
@@ -224,34 +224,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.4948453608247423,
+        "value": 0.5145631067961165,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 308,
-      "covered_prs": 308,
+      "eligible_prs": 319,
+      "covered_prs": 319,
       "coverage": "complete_for_sample",
-      "responded_prs": 193,
+      "responded_prs": 204,
       "unanswered_prs": 115,
       "median_ms": {
-        "value": 78990000,
+        "value": 77263500,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 400,
-    "selected": 308,
-    "eligible_on_page": 308,
+    "selected": 319,
+    "eligible_on_page": 319,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 233,
+  "requests": 221,
   "rate": {
-    "remaining": 2580,
+    "remaining": 2090,
     "limit": 5000,
-    "resetAt": 1796800031000
+    "resetAt": 1796900250000
   },
   "failures": [],
   "complete": true
