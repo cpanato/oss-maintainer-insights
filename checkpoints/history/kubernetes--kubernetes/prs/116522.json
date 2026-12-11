@@ -1,0 +1,923 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2023-03-14T21:12:51Z",
+    "id": 1272718608,
+    "number": 116522,
+    "user": {
+      "id": 419322,
+      "login": "robscott",
+      "type": "User"
+    },
+    "created_at": "2023-03-13T06:32:34Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2023-03-14T21:12:48Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "116522": {
+        "id": 1272718608,
+        "updated_at": "2023-03-14T21:12:51Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/116522/comments?per_page=100": {
+        "etag": "W/\"69fa2f6201a1a6381a3c9e05e0dfff900f4eff15f57626fdba30f9807c3545fb\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1465586064,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T06:32:42Z"
+          },
+          {
+            "id": 1465594437,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T06:44:29Z"
+          },
+          {
+            "id": 1466611083,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T17:42:10Z"
+          },
+          {
+            "id": 1466860655,
+            "user": {
+              "id": 5332524,
+              "login": "shaneutt",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T19:50:56Z"
+          },
+          {
+            "id": 1467212686,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T01:37:44Z"
+          },
+          {
+            "id": 1467256367,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T02:28:17Z"
+          },
+          {
+            "id": 1468489275,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T17:04:39Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1468505307,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T17:13:30Z"
+          },
+          {
+            "id": 1468505494,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T17:13:37Z"
+          },
+          {
+            "id": 1468505977,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T17:13:56Z"
+          },
+          {
+            "id": 1468766238,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T20:13:04Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/116522/comments?per_page=100": {
+        "etag": "W/\"c3c570464f2533d5154ec7dd5269b20706d779b21482eb4c6eabe100273f6467\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1133909728,
+            "user": {
+              "id": 96040,
+              "login": "danwinship",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T13:04:33Z"
+          },
+          {
+            "id": 1134390114,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T17:41:59Z"
+          },
+          {
+            "id": 1134391792,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T17:43:15Z"
+          },
+          {
+            "id": 1134648070,
+            "user": {
+              "id": 5332524,
+              "login": "shaneutt",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T21:45:05Z"
+          },
+          {
+            "id": 1134696483,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T22:54:21Z"
+          },
+          {
+            "id": 1134697034,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T22:55:17Z"
+          },
+          {
+            "id": 1134703403,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T23:06:41Z"
+          },
+          {
+            "id": 1134705059,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T23:09:27Z"
+          },
+          {
+            "id": 1134706408,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-13T23:11:53Z"
+          },
+          {
+            "id": 1134754053,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T00:43:14Z"
+          },
+          {
+            "id": 1134829757,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T02:24:14Z"
+          },
+          {
+            "id": 1134829982,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T02:24:33Z"
+          },
+          {
+            "id": 1134830688,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T02:25:13Z"
+          },
+          {
+            "id": 1135622587,
+            "user": {
+              "id": 96040,
+              "login": "danwinship",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T14:18:16Z"
+          },
+          {
+            "id": 1135737168,
+            "user": {
+              "id": 144616,
+              "login": "s1061123",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T15:27:29Z"
+          },
+          {
+            "id": 1135918606,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T17:07:20Z"
+          },
+          {
+            "id": 1135927526,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T17:10:53Z"
+          },
+          {
+            "id": 1135927871,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T17:11:11Z"
+          },
+          {
+            "id": 1135978154,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T17:48:26Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/116522/reviews?per_page=100": {
+        "etag": "W/\"01552a600f9239ba8578be1070361f003672391a3b785fd66e062181e2c77d0d\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1337008202,
+            "user": {
+              "id": 96040,
+              "login": "danwinship",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-13T13:04:34Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1337628787,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-13T17:41:59Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1337630736,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-13T17:43:15Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1337999866,
+            "user": {
+              "id": 5332524,
+              "login": "shaneutt",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-13T21:46:51Z",
+            "state": "APPROVED"
+          },
+          {
+            "id": 1338074265,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-13T23:12:08Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1338241303,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T00:43:15Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1338327117,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T02:24:15Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1338327327,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T02:24:33Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1338328155,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T02:25:13Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1339402779,
+            "user": {
+              "id": 96040,
+              "login": "danwinship",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T14:18:16Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1339574847,
+            "user": {
+              "id": 144616,
+              "login": "s1061123",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T15:27:29Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1339823728,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T17:07:20Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1339836543,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T17:11:11Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1339835847,
+            "user": {
+              "id": 5595220,
+              "login": "thockin",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T17:12:01Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1339939676,
+            "user": {
+              "id": 419322,
+              "login": "robscott",
+              "type": "User"
+            },
+            "submitted_at": "2023-03-14T17:48:26Z",
+            "state": "COMMENTED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 1272718608,
+    "author": {
+      "id": 419322,
+      "login": "robscott",
+      "type": "User"
+    },
+    "created_at": "2023-03-13T06:32:34Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1337008202",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T13:04:34Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1337628787",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T17:41:59Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1337630736",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T17:43:15Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1337999866",
+        "actor": {
+          "id": 5332524,
+          "login": "shaneutt",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T21:46:51Z",
+        "state": "APPROVED"
+      },
+      {
+        "id": "1338074265",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T23:12:08Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1338241303",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T00:43:15Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1338327117",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T02:24:15Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1338327327",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T02:24:33Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1338328155",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T02:25:13Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1339402779",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T14:18:16Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1339574847",
+        "actor": {
+          "id": 144616,
+          "login": "s1061123",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T15:27:29Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1339823728",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:07:20Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1339836543",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:11:11Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1339835847",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:12:01Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1339939676",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:48:26Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1465586064",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T06:32:42Z"
+      },
+      {
+        "id": "1465594437",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T06:44:29Z"
+      },
+      {
+        "id": "1466611083",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T17:42:10Z"
+      },
+      {
+        "id": "1466860655",
+        "actor": {
+          "id": 5332524,
+          "login": "shaneutt",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T19:50:56Z"
+      },
+      {
+        "id": "1467212686",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T01:37:44Z"
+      },
+      {
+        "id": "1467256367",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T02:28:17Z"
+      },
+      {
+        "id": "1468489275",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:04:39Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1468505307",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:13:30Z"
+      },
+      {
+        "id": "1468505494",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:13:37Z"
+      },
+      {
+        "id": "1468505977",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:13:56Z"
+      },
+      {
+        "id": "1468766238",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T20:13:04Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "1133909728",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T13:04:33Z"
+      },
+      {
+        "id": "1134390114",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T17:41:59Z"
+      },
+      {
+        "id": "1134391792",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T17:43:15Z"
+      },
+      {
+        "id": "1134648070",
+        "actor": {
+          "id": 5332524,
+          "login": "shaneutt",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T21:45:05Z"
+      },
+      {
+        "id": "1134696483",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T22:54:21Z"
+      },
+      {
+        "id": "1134697034",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T22:55:17Z"
+      },
+      {
+        "id": "1134703403",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T23:06:41Z"
+      },
+      {
+        "id": "1134705059",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T23:09:27Z"
+      },
+      {
+        "id": "1134706408",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-13T23:11:53Z"
+      },
+      {
+        "id": "1134754053",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T00:43:14Z"
+      },
+      {
+        "id": "1134829757",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T02:24:14Z"
+      },
+      {
+        "id": "1134829982",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T02:24:33Z"
+      },
+      {
+        "id": "1134830688",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T02:25:13Z"
+      },
+      {
+        "id": "1135622587",
+        "actor": {
+          "id": 96040,
+          "login": "danwinship",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T14:18:16Z"
+      },
+      {
+        "id": "1135737168",
+        "actor": {
+          "id": 144616,
+          "login": "s1061123",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T15:27:29Z"
+      },
+      {
+        "id": "1135918606",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:07:20Z"
+      },
+      {
+        "id": "1135927526",
+        "actor": {
+          "id": 5595220,
+          "login": "thockin",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:10:53Z"
+      },
+      {
+        "id": "1135927871",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:11:11Z"
+      },
+      {
+        "id": "1135978154",
+        "actor": {
+          "id": 419322,
+          "login": "robscott",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T17:48:26Z"
+      }
+    ]
+  }
+}

@@ -16,12 +16,83 @@
     "merged_at": "2023-03-14T22:14:50Z"
   },
   "state": {
+    "tracked_prs": {
+      "116606": {
+        "id": 1275587186,
+        "updated_at": "2024-06-11T17:11:38Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
     "pages": {
+      "/repositories/20580498/issues/116606/comments?per_page=100": {
+        "etag": "W/\"99cfbfb9d48a86b507a69b9415c3801706a40d9c36f2c3f5083e3034ea4db78e\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1468807787,
+            "user": {
+              "id": 29742491,
+              "login": "tallclair",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T20:39:22Z"
+          },
+          {
+            "id": 1468807893,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T20:39:29Z"
+          },
+          {
+            "id": 1468808115,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T20:39:43Z"
+          },
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 1468833669,
+            "user": {
+              "id": 13677519,
+              "login": "bart0sh",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T20:56:08Z"
+          },
+          {
+            "id": 1468834653,
+            "user": {
+              "id": 13677519,
+              "login": "bart0sh",
+              "type": "User"
+            },
+            "created_at": "2023-03-14T20:57:02Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/116606/comments?per_page=100": {
+        "etag": "\"cf391a05de414ac937ee800b4a5c1dc696877f8ed7ffd4d2dc5754d5b48156b4\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/116606/reviews?per_page=100": {
         "etag": "\"de33713953dad07492e50a0b70e57dbd64863f8380d66668f2a155bb62531d78\"",
         "next": "",
@@ -30,18 +101,75 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1275587186,
+    "author": {
+      "id": 9950081,
+      "login": "SergeyKanzhelev",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-03-14T18:36:35Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1468807787",
+        "actor": {
+          "id": 29742491,
+          "login": "tallclair",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T20:39:22Z"
+      },
+      {
+        "id": "1468807893",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T20:39:29Z"
+      },
+      {
+        "id": "1468808115",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T20:39:43Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1468833669",
+        "actor": {
+          "id": 13677519,
+          "login": "bart0sh",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T20:56:08Z"
+      },
+      {
+        "id": "1468834653",
+        "actor": {
+          "id": 13677519,
+          "login": "bart0sh",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-14T20:57:02Z"
+      }
+    ],
+    "review_comments": []
   }
 }
