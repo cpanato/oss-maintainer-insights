@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 200,
-    "human_authored_prs": 76,
-    "bot_authored_prs": 70,
+    "human_authored_prs": 77,
+    "bot_authored_prs": 60,
     "draft_prs": 3,
     "missing_author_prs": 0,
-    "outside_window_prs": 51,
+    "outside_window_prs": 60,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 24,
-    "reused_prs": 122,
-    "events_checked_since": "2026-12-06T09:28:58Z",
+    "refreshed_prs": 52,
+    "reused_prs": 85,
+    "events_checked_since": "2026-12-07T23:42:20Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-14T16:27:17Z",
-    "newest_created_at": "2026-12-11T20:30:31Z"
+    "oldest_created_at": "2026-09-15T23:13:47Z",
+    "newest_created_at": "2026-12-14T03:04:37Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,26 +28,26 @@
       "full_name": "sigstore/cosign"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-13T03:30:45.000Z",
+    "collected_at": "2026-12-14T08:23:25.000Z",
     "window": {
-      "start": "2026-09-14T03:30:45.000Z",
-      "end": "2026-12-13T03:30:45.000Z"
+      "start": "2026-09-15T08:23:25.000Z",
+      "end": "2026-12-14T08:23:25.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 81,
+      "bot_events": 70,
       "missing_event_actors": 0,
-      "self_events": 42
+      "self_events": 43
     },
     "creation_cohort": {
-      "eligible_prs": 146,
+      "eligible_prs": 137,
       "coverage": "complete_for_sample",
-      "authors": 31,
+      "authors": 32,
       "outcomes": {
-        "open": 16,
-        "closed_unmerged": 38,
+        "open": 17,
+        "closed_unmerged": 28,
         "merged": 92
       }
     },
@@ -56,8 +56,8 @@
         "github_review_units": 116,
         "prow_command_units": 0
       },
-      "eligible_prs": 146,
-      "covered_prs": 146,
+      "eligible_prs": 137,
+      "covered_prs": 137,
       "coverage": "complete_for_sample",
       "review_units": 116,
       "participants": 8,
@@ -169,29 +169,29 @@
       }
     },
     "first_response": {
-      "eligible_prs": 146,
-      "covered_prs": 146,
+      "eligible_prs": 137,
+      "covered_prs": 137,
       "coverage": "complete_for_sample",
-      "responded_prs": 116,
-      "unanswered_prs": 30,
+      "responded_prs": 115,
+      "unanswered_prs": 22,
       "median_ms": {
-        "value": 97338500,
+        "value": 97001000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 200,
-    "selected": 146,
-    "eligible_on_page": 146,
+    "selected": 137,
+    "eligible_on_page": 137,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 75,
+  "requests": 159,
   "rate": {
-    "remaining": 1930,
+    "remaining": 3417,
     "limit": 5000,
-    "resetAt": 1797135468000
+    "resetAt": 1797239803000
   },
   "failures": [],
   "complete": true

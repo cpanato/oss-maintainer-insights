@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 400,
-    "human_authored_prs": 148,
+    "human_authored_prs": 147,
     "bot_authored_prs": 172,
     "draft_prs": 5,
     "missing_author_prs": 0,
-    "outside_window_prs": 75,
+    "outside_window_prs": 76,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 70,
-    "reused_prs": 250,
-    "events_checked_since": "2026-12-06T09:39:16Z",
+    "refreshed_prs": 52,
+    "reused_prs": 267,
+    "events_checked_since": "2026-12-07T23:26:25Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-14T06:10:36Z",
-    "newest_created_at": "2026-12-12T19:03:37Z"
+    "oldest_created_at": "2026-09-15T11:38:27Z",
+    "newest_created_at": "2026-12-13T06:29:36Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,38 +28,38 @@
       "full_name": "cert-manager/cert-manager"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-13T03:23:51.000Z",
+    "collected_at": "2026-12-14T08:16:43.000Z",
     "window": {
-      "start": "2026-09-14T03:23:51.000Z",
-      "end": "2026-12-13T03:23:51.000Z"
+      "start": "2026-09-15T08:16:43.000Z",
+      "end": "2026-12-14T08:16:43.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 769,
+      "bot_events": 763,
       "missing_event_actors": 0,
-      "self_events": 510
+      "self_events": 472
     },
     "creation_cohort": {
-      "eligible_prs": 320,
+      "eligible_prs": 319,
       "coverage": "complete_for_sample",
-      "authors": 75,
+      "authors": 74,
       "outcomes": {
-        "open": 47,
-        "closed_unmerged": 31,
-        "merged": 242
+        "open": 46,
+        "closed_unmerged": 30,
+        "merged": 243
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 161,
-        "prow_command_units": 181
+        "github_review_units": 160,
+        "prow_command_units": 182
       },
-      "eligible_prs": 320,
-      "covered_prs": 320,
+      "eligible_prs": 319,
+      "covered_prs": 319,
       "coverage": "complete_for_sample",
-      "review_units": 208,
+      "review_units": 207,
       "participants": 13,
       "distribution": [
         {
@@ -76,19 +76,19 @@
         },
         {
           "sources": {
-            "github_review_units": 38,
-            "prow_command_units": 43
+            "github_review_units": 39,
+            "prow_command_units": 44
           },
           "actor": {
             "id": 1142578,
             "login": "erikgb",
             "type": "User"
           },
-          "review_units": 43
+          "review_units": 44
         },
         {
           "sources": {
-            "github_review_units": 19,
+            "github_review_units": 17,
             "prow_command_units": 10
           },
           "actor": {
@@ -96,7 +96,7 @@
             "login": "lunarwhite",
             "type": "User"
           },
-          "review_units": 22
+          "review_units": 20
         },
         {
           "sources": {
@@ -224,34 +224,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.5240384615384616,
+        "value": 0.5265700483091788,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 320,
-      "covered_prs": 320,
+      "eligible_prs": 319,
+      "covered_prs": 319,
       "coverage": "complete_for_sample",
       "responded_prs": 202,
-      "unanswered_prs": 118,
+      "unanswered_prs": 117,
       "median_ms": {
-        "value": 70330500,
+        "value": 69045000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 400,
-    "selected": 320,
-    "eligible_on_page": 320,
+    "selected": 319,
+    "eligible_on_page": 319,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 215,
+  "requests": 161,
   "rate": {
-    "remaining": 3295,
+    "remaining": 4839,
     "limit": 5000,
-    "resetAt": 1797135468000
+    "resetAt": 1797239803000
   },
   "failures": [],
   "complete": true
