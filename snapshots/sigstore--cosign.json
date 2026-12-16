@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 200,
-    "human_authored_prs": 77,
-    "bot_authored_prs": 60,
-    "draft_prs": 3,
+    "human_authored_prs": 80,
+    "bot_authored_prs": 68,
+    "draft_prs": 4,
     "missing_author_prs": 0,
-    "outside_window_prs": 60,
+    "outside_window_prs": 48,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 52,
-    "reused_prs": 85,
-    "events_checked_since": "2026-12-07T23:42:20Z",
+    "refreshed_prs": 59,
+    "reused_prs": 89,
+    "events_checked_since": "2026-12-09T06:09:46Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-15T23:13:47Z",
-    "newest_created_at": "2026-12-14T03:04:37Z"
+    "oldest_created_at": "2026-09-17T15:18:41Z",
+    "newest_created_at": "2026-12-15T19:53:52Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,43 +28,43 @@
       "full_name": "sigstore/cosign"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-14T08:23:25.000Z",
+    "collected_at": "2026-12-16T01:38:18.000Z",
     "window": {
-      "start": "2026-09-15T08:23:25.000Z",
-      "end": "2026-12-14T08:23:25.000Z"
+      "start": "2026-09-17T01:38:18.000Z",
+      "end": "2026-12-16T01:38:18.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 70,
+      "bot_events": 71,
       "missing_event_actors": 0,
-      "self_events": 43
+      "self_events": 44
     },
     "creation_cohort": {
-      "eligible_prs": 137,
+      "eligible_prs": 148,
       "coverage": "complete_for_sample",
-      "authors": 32,
+      "authors": 33,
       "outcomes": {
-        "open": 17,
-        "closed_unmerged": 28,
-        "merged": 92
+        "open": 19,
+        "closed_unmerged": 29,
+        "merged": 100
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 116,
+        "github_review_units": 129,
         "prow_command_units": 0
       },
-      "eligible_prs": 137,
-      "covered_prs": 137,
+      "eligible_prs": 148,
+      "covered_prs": 148,
       "coverage": "complete_for_sample",
-      "review_units": 116,
+      "review_units": 129,
       "participants": 8,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 39,
+            "github_review_units": 50,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,7 +72,7 @@
             "login": "cmurphy",
             "type": "User"
           },
-          "review_units": 39
+          "review_units": 50
         },
         {
           "sources": {
@@ -100,7 +100,7 @@
         },
         {
           "sources": {
-            "github_review_units": 12,
+            "github_review_units": 14,
             "prow_command_units": 0
           },
           "actor": {
@@ -108,7 +108,7 @@
             "login": "steiza",
             "type": "User"
           },
-          "review_units": 12
+          "review_units": 14
         },
         {
           "sources": {
@@ -164,34 +164,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.33620689655172414,
+        "value": 0.3875968992248062,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 137,
-      "covered_prs": 137,
+      "eligible_prs": 148,
+      "covered_prs": 148,
       "coverage": "complete_for_sample",
-      "responded_prs": 115,
-      "unanswered_prs": 22,
+      "responded_prs": 125,
+      "unanswered_prs": 23,
       "median_ms": {
-        "value": 97001000,
+        "value": 95228000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 200,
-    "selected": 137,
-    "eligible_on_page": 137,
+    "selected": 148,
+    "eligible_on_page": 148,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 159,
+  "requests": 180,
   "rate": {
-    "remaining": 3417,
+    "remaining": 3570,
     "limit": 5000,
-    "resetAt": 1797239803000
+    "resetAt": 1797388342000
   },
   "failures": [],
   "complete": true
