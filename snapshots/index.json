@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-16T12:53:02Z",
+  "attempted_at": "2026-12-16T21:55:43Z",
   "entries": [
-    {
-      "repository": "sigstore/rekor",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "ossf/scorecard",
       "status": "fresh",
@@ -43,15 +38,14 @@
         },
         "enumerated_prs": 2300,
         "eligible_prs": 2167,
-        "covered_prs": 1142,
+        "covered_prs": 1441,
         "enumeration_complete": true
       }
     },
     {
       "repository": "prometheus/prometheus",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 79,
       "progress": {
         "population": {
           "inspected_prs": 1000,
@@ -68,33 +62,14 @@
         },
         "enumerated_prs": 1000,
         "eligible_prs": 936,
-        "covered_prs": 910,
+        "covered_prs": 936,
         "enumeration_complete": true
       }
     },
     {
       "repository": "helm/helm",
-      "status": "updated",
-      "requests": 87,
-      "progress": {
-        "population": {
-          "inspected_prs": 400,
-          "human_authored_prs": 257,
-          "bot_authored_prs": 92,
-          "draft_prs": 8,
-          "missing_author_prs": 0,
-          "outside_window_prs": 43,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-17T01:44:13.000Z",
-          "end": "2026-12-16T01:44:13.000Z"
-        },
-        "enumerated_prs": 400,
-        "eligible_prs": 349,
-        "covered_prs": 349,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "cert-manager/cert-manager",
@@ -122,12 +97,17 @@
         },
         "enumerated_prs": 1700,
         "eligible_prs": 1565,
-        "covered_prs": 1205,
+        "covered_prs": 1505,
         "enumeration_complete": true
       }
     },
     {
       "repository": "argoproj/argo-helm",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "sigstore/rekor",
       "status": "fresh",
       "requests": 0
     }
