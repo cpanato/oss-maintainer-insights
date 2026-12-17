@@ -1,0 +1,289 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2024-09-14T07:30:00Z",
+    "id": 1214680499,
+    "number": 115292,
+    "user": {
+      "id": 9950081,
+      "login": "SergeyKanzhelev",
+      "type": "User"
+    },
+    "created_at": "2023-01-24T07:59:31Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2023-01-31T01:37:01Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "115292": {
+        "id": 1214680499,
+        "updated_at": "2024-09-14T07:30:00Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/115292/comments?per_page=100": {
+        "etag": "W/\"bf503bef21b2a1e096865c632ec2ce759c52801b9498bf306bf7915ada8c1937\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1401847872,
+            "user": {
+              "id": 13677519,
+              "login": "bart0sh",
+              "type": "User"
+            },
+            "created_at": "2023-01-24T12:20:15Z"
+          },
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 1405450276,
+            "user": {
+              "id": 13677519,
+              "login": "bart0sh",
+              "type": "User"
+            },
+            "created_at": "2023-01-26T18:49:54Z"
+          },
+          {
+            "id": 1405450435,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-01-26T18:50:01Z"
+          },
+          {
+            "id": 1409561760,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-01-31T00:21:34Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/115292/comments?per_page=100": {
+        "etag": "W/\"a40bdd45441da0f0a6576276b9c086206a6208fa16a94cf27a3b14e2a485c226\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1087053926,
+            "user": {
+              "id": 1035625,
+              "login": "marquiz",
+              "type": "User"
+            },
+            "created_at": "2023-01-25T18:52:25Z"
+          },
+          {
+            "id": 1087296335,
+            "user": {
+              "id": 9950081,
+              "login": "SergeyKanzhelev",
+              "type": "User"
+            },
+            "created_at": "2023-01-25T23:51:35Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/115292/reviews?per_page=100": {
+        "etag": "W/\"0dcbf6275293d786adfa89569f845ab012695662b4470aa5b4aaff03ce260ae8\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1267045116,
+            "user": {
+              "id": 695473,
+              "login": "saschagrunert",
+              "type": "User"
+            },
+            "submitted_at": "2023-01-24T08:39:21Z",
+            "state": "APPROVED"
+          },
+          {
+            "id": 1269932040,
+            "user": {
+              "id": 1035625,
+              "login": "marquiz",
+              "type": "User"
+            },
+            "submitted_at": "2023-01-25T18:52:25Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1270287719,
+            "user": {
+              "id": 9950081,
+              "login": "SergeyKanzhelev",
+              "type": "User"
+            },
+            "submitted_at": "2023-01-25T23:51:36Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1270615722,
+            "user": {
+              "id": 1035625,
+              "login": "marquiz",
+              "type": "User"
+            },
+            "submitted_at": "2023-01-26T08:25:32Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1276221316,
+            "user": {
+              "id": 53798,
+              "login": "mrunalp",
+              "type": "User"
+            },
+            "submitted_at": "2023-01-31T00:21:07Z",
+            "state": "APPROVED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 1214680499,
+    "author": {
+      "id": 9950081,
+      "login": "SergeyKanzhelev",
+      "type": "User"
+    },
+    "created_at": "2023-01-24T07:59:31Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1267045116",
+        "actor": {
+          "id": 695473,
+          "login": "saschagrunert",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-24T08:39:21Z",
+        "state": "APPROVED"
+      },
+      {
+        "id": "1269932040",
+        "actor": {
+          "id": 1035625,
+          "login": "marquiz",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-25T18:52:25Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1270287719",
+        "actor": {
+          "id": 9950081,
+          "login": "SergeyKanzhelev",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-25T23:51:36Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1270615722",
+        "actor": {
+          "id": 1035625,
+          "login": "marquiz",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-26T08:25:32Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1276221316",
+        "actor": {
+          "id": 53798,
+          "login": "mrunalp",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-31T00:21:07Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1401847872",
+        "actor": {
+          "id": 13677519,
+          "login": "bart0sh",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-24T12:20:15Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1405450276",
+        "actor": {
+          "id": 13677519,
+          "login": "bart0sh",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-26T18:49:54Z"
+      },
+      {
+        "id": "1405450435",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-26T18:50:01Z"
+      },
+      {
+        "id": "1409561760",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-31T00:21:34Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "1087053926",
+        "actor": {
+          "id": 1035625,
+          "login": "marquiz",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-25T18:52:25Z"
+      },
+      {
+        "id": "1087296335",
+        "actor": {
+          "id": 9950081,
+          "login": "SergeyKanzhelev",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-25T23:51:35Z"
+      }
+    ]
+  }
+}

@@ -16,6 +16,14 @@
     "merged_at": "2023-01-31T03:48:48Z"
   },
   "state": {
+    "tracked_prs": {
+      "115375": {
+        "id": 1220313421,
+        "updated_at": "2023-05-09T18:26:36Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -139,6 +147,39 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/115375/comments?per_page=100": {
+        "etag": "W/\"4c6de18819af581ae6479ccfb118022e8606ffdc454743c71e1fd8927280ba3f\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1089893537,
+            "user": {
+              "id": 2010320,
+              "login": "pacoxu",
+              "type": "User"
+            },
+            "created_at": "2023-01-29T08:07:59Z"
+          },
+          {
+            "id": 1090194586,
+            "user": {
+              "id": 2010320,
+              "login": "pacoxu",
+              "type": "User"
+            },
+            "created_at": "2023-01-30T05:45:22Z"
+          },
+          {
+            "id": 1091213750,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2023-01-30T22:03:03Z"
+          }
+        ]
+      },
       "/repositories/20580498/pulls/115375/reviews?per_page=100": {
         "etag": "W/\"c1da68748a065619efebf129efacc0382bc494bce192ae3dc53f5579902bc0fb\"",
         "next": "",
@@ -178,18 +219,193 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1220313421,
+    "author": {
+      "id": 980082,
+      "login": "liggitt",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-01-28T15:35:21Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1274109558",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-29T08:07:59Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1274510228",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-30T05:45:22Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1276105754",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-30T22:03:03Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1407423755",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-28T15:35:26Z"
+      },
+      {
+        "id": "1407423767",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-28T15:35:29Z"
+      },
+      {
+        "id": "1407445247",
+        "actor": {
+          "id": 1552519,
+          "login": "claudiubelu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-28T17:25:37Z"
+      },
+      {
+        "id": "1407447863",
+        "actor": {
+          "id": 1552519,
+          "login": "claudiubelu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-28T17:39:43Z"
+      },
+      {
+        "id": "1407621779",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-29T10:17:45Z"
+      },
+      {
+        "id": "1408001345",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-30T05:02:00Z"
+      },
+      {
+        "id": "1408030667",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-30T05:43:14Z"
+      },
+      {
+        "id": "1409418285",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-30T22:02:27Z"
+      },
+      {
+        "id": "1409468505",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-30T22:36:17Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1409625514",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-31T01:51:54Z"
+      },
+      {
+        "id": "1409625584",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-31T01:52:01Z"
+      },
+      {
+        "id": "1409629885",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-31T01:59:35Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "1089893537",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-29T08:07:59Z"
+      },
+      {
+        "id": "1090194586",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-30T05:45:22Z"
+      },
+      {
+        "id": "1091213750",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-30T22:03:03Z"
+      }
+    ]
   }
 }
