@@ -16,12 +16,112 @@
     "merged_at": null
   },
   "state": {
+    "tracked_prs": {
+      "115499": {
+        "id": 1227593709,
+        "updated_at": "2023-03-01T18:53:05Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
     "pages": {
+      "/repositories/20580498/issues/115499/comments?per_page=100": {
+        "etag": "W/\"86a30d2d1df1b4ed3943549c1e095e223162b18b48d1c9177f485a5525457023\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1414976939,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-02-03T05:07:39Z"
+          },
+          {
+            "id": 1414977121,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-02-03T05:07:46Z"
+          },
+          {
+            "id": 1414978151,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-02-03T05:08:21Z"
+          },
+          {
+            "id": 1416252801,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2023-02-03T18:36:19Z"
+          },
+          {
+            "id": 1416289757,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2023-02-03T19:13:34Z"
+          },
+          {
+            "id": 1416357388,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2023-02-03T20:16:48Z"
+          },
+          {
+            "id": 1450605000,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2023-03-01T17:57:39Z"
+          },
+          {
+            "id": 1450689294,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2023-03-01T18:52:58Z"
+          },
+          {
+            "id": 1450689461,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-03-01T18:53:05Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/115499/comments?per_page=100": {
+        "etag": "\"68537b022fe11038f1748759c73b5c3c690509fdadcf4eb7e4e975983cf385aa\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/115499/reviews?per_page=100": {
         "etag": "\"c2006a42e64decf6cc2218eac71833deab8a8b5c7ffcf2ece2144ac68aee5da2\"",
         "next": "",
@@ -30,18 +130,104 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1227593709,
+    "author": {
+      "id": 980082,
+      "login": "liggitt",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-02-03T05:07:37Z",
+    "draft": false,
+    "outcome": "closed_unmerged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1414976939",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-03T05:07:39Z"
+      },
+      {
+        "id": "1414977121",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-03T05:07:46Z"
+      },
+      {
+        "id": "1414978151",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-03T05:08:21Z"
+      },
+      {
+        "id": "1416252801",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-03T18:36:19Z"
+      },
+      {
+        "id": "1416289757",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-03T19:13:34Z"
+      },
+      {
+        "id": "1416357388",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-03T20:16:48Z"
+      },
+      {
+        "id": "1450605000",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-01T17:57:39Z"
+      },
+      {
+        "id": "1450689294",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-01T18:52:58Z"
+      },
+      {
+        "id": "1450689461",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-01T18:53:05Z"
+      }
+    ],
+    "review_comments": []
   }
 }
