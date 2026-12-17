@@ -1,17 +1,11 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-17T10:30:53Z",
+  "attempted_at": "2026-12-17T21:30:03Z",
   "entries": [
     {
-      "repository": "sigstore/cosign",
-      "status": "fresh",
-      "requests": 0
-    },
-    {
       "repository": "kubernetes/kubernetes",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 379,
       "progress": {
         "population": {
           "inspected_prs": 2300,
@@ -28,33 +22,14 @@
         },
         "enumerated_prs": 2300,
         "eligible_prs": 2167,
-        "covered_prs": 2041,
+        "covered_prs": 2167,
         "enumeration_complete": true
       }
     },
     {
       "repository": "prometheus/prometheus",
-      "status": "updated",
-      "requests": 645,
-      "progress": {
-        "population": {
-          "inspected_prs": 1000,
-          "human_authored_prs": 793,
-          "bot_authored_prs": 154,
-          "draft_prs": 50,
-          "missing_author_prs": 0,
-          "outside_window_prs": 3,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-18T02:53:14.000Z",
-          "end": "2026-12-17T02:53:14.000Z"
-        },
-        "enumerated_prs": 1000,
-        "eligible_prs": 947,
-        "covered_prs": 947,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "helm/helm",
@@ -68,9 +43,8 @@
     },
     {
       "repository": "argoproj/argo-cd",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 676,
       "progress": {
         "population": {
           "inspected_prs": 1700,
@@ -87,7 +61,7 @@
         },
         "enumerated_prs": 1700,
         "eligible_prs": 1567,
-        "covered_prs": 1342,
+        "covered_prs": 1567,
         "enumeration_complete": true
       }
     },
@@ -108,6 +82,11 @@
     },
     {
       "repository": "ossf/allstar",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "sigstore/cosign",
       "status": "fresh",
       "requests": 0
     }

@@ -16,26 +16,250 @@
     "merged_at": "2023-02-10T11:05:31Z"
   },
   "state": {
+    "tracked_prs": {
+      "115229": {
+        "id": 1211622891,
+        "updated_at": "2023-02-10T11:05:31Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
-    "pages": {}
+    "pages": {
+      "/repositories/20580498/issues/115229/comments?per_page=100": {
+        "etag": "W/\"95a325ca8daa8398e29ac4ad3ad8477000f4fc4741061a71e651c55b0652232f\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1398475093,
+            "user": {
+              "id": 22076,
+              "login": "pohly",
+              "type": "User"
+            },
+            "created_at": "2023-01-20T14:33:11Z"
+          },
+          {
+            "id": 1398475875,
+            "user": {
+              "id": 22076,
+              "login": "pohly",
+              "type": "User"
+            },
+            "created_at": "2023-01-20T14:33:47Z"
+          },
+          {
+            "id": 1398476718,
+            "user": {
+              "id": 22076,
+              "login": "pohly",
+              "type": "User"
+            },
+            "created_at": "2023-01-20T14:34:31Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1398489277,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2023-01-20T14:44:45Z"
+          },
+          {
+            "id": 1398489404,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-01-20T14:44:51Z"
+          },
+          {
+            "id": 1398489756,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-01-20T14:45:08Z"
+          },
+          {
+            "id": 1398859014,
+            "user": {
+              "id": 22076,
+              "login": "pohly",
+              "type": "User"
+            },
+            "created_at": "2023-01-20T19:52:18Z"
+          },
+          {
+            "id": 1424574476,
+            "user": {
+              "id": 704877,
+              "login": "logicalhan",
+              "type": "User"
+            },
+            "created_at": "2023-02-09T17:41:48Z"
+          },
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 1425310203,
+            "user": {
+              "id": 2050904,
+              "login": "Verolop",
+              "type": "User"
+            },
+            "created_at": "2023-02-10T07:29:21Z"
+          },
+          {
+            "id": 1425444194,
+            "user": {
+              "id": 695473,
+              "login": "saschagrunert",
+              "type": "User"
+            },
+            "created_at": "2023-02-10T08:58:29Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/115229/comments?per_page=100": {
+        "etag": "\"01a1744aebede4d965c64f48735a0ec56fe5c9fcab2daa00eacbaa19457f35f7\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/115229/reviews?per_page=100": {
+        "etag": "\"01a1744aebede4d965c64f48735a0ec56fe5c9fcab2daa00eacbaa19457f35f7\"",
+        "next": "",
+        "value": []
+      }
+    }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1211622891,
+    "author": {
+      "id": 22076,
+      "login": "pohly",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-01-20T14:30:50Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1398475093",
+        "actor": {
+          "id": 22076,
+          "login": "pohly",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-20T14:33:11Z"
+      },
+      {
+        "id": "1398475875",
+        "actor": {
+          "id": 22076,
+          "login": "pohly",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-20T14:33:47Z"
+      },
+      {
+        "id": "1398476718",
+        "actor": {
+          "id": 22076,
+          "login": "pohly",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-20T14:34:31Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1398489277",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-20T14:44:45Z"
+      },
+      {
+        "id": "1398489404",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-20T14:44:51Z"
+      },
+      {
+        "id": "1398489756",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-20T14:45:08Z"
+      },
+      {
+        "id": "1398859014",
+        "actor": {
+          "id": 22076,
+          "login": "pohly",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-20T19:52:18Z"
+      },
+      {
+        "id": "1424574476",
+        "actor": {
+          "id": 704877,
+          "login": "logicalhan",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-09T17:41:48Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1425310203",
+        "actor": {
+          "id": 2050904,
+          "login": "Verolop",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-10T07:29:21Z"
+      },
+      {
+        "id": "1425444194",
+        "actor": {
+          "id": 695473,
+          "login": "saschagrunert",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-10T08:58:29Z"
+      }
+    ],
+    "review_comments": []
   }
 }
