@@ -16,6 +16,14 @@
     "merged_at": "2023-01-10T20:05:37Z"
   },
   "state": {
+    "tracked_prs": {
+      "114959": {
+        "id": 1192668619,
+        "updated_at": "2023-03-14T14:51:10Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -116,6 +124,11 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/114959/comments?per_page=100": {
+        "etag": "\"ddf4d76706fd38c5832c1cb3d7ef17bbe0e60d0c0f4f6afcb217b22611853c51\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/114959/reviews?per_page=100": {
         "etag": "\"b33a4064d53591b4bce3f7a729a664d99dcda868c6906525a300156894ed590b\"",
         "next": "",
@@ -124,18 +137,111 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1192668619,
+    "author": {
+      "id": 354,
+      "login": "ncdc",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2023-01-10T17:01:35Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1377573561",
+        "actor": {
+          "id": 354,
+          "login": "ncdc",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-10T17:01:51Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1377590558",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-10T17:14:45Z"
+      },
+      {
+        "id": "1377590741",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-10T17:14:52Z"
+      },
+      {
+        "id": "1377591196",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-10T17:15:12Z"
+      },
+      {
+        "id": "1377638905",
+        "actor": {
+          "id": 354,
+          "login": "ncdc",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-10T17:54:33Z"
+      },
+      {
+        "id": "1377639248",
+        "actor": {
+          "id": 354,
+          "login": "ncdc",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-10T17:54:48Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1377651424",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-10T18:04:55Z"
+      },
+      {
+        "id": "1377651511",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-10T18:05:00Z"
+      },
+      {
+        "id": "1377851562",
+        "actor": {
+          "id": 8658046,
+          "login": "cici37",
+          "type": "User"
+        },
+        "occurred_at": "2023-01-10T21:05:38Z"
+      }
+    ],
+    "review_comments": []
   }
 }

@@ -1,22 +1,22 @@
 {
   "population": {
     "inspected_prs": 200,
-    "human_authored_prs": 85,
-    "bot_authored_prs": 72,
-    "draft_prs": 30,
+    "human_authored_prs": 82,
+    "bot_authored_prs": 71,
+    "draft_prs": 29,
     "missing_author_prs": 0,
-    "outside_window_prs": 13,
+    "outside_window_prs": 18,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 17,
-    "reused_prs": 140,
-    "events_checked_since": "2026-12-10T10:19:29Z",
+    "refreshed_prs": 7,
+    "reused_prs": 146,
+    "events_checked_since": "2026-12-11T21:41:05Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-18T10:11:51Z",
+    "oldest_created_at": "2026-09-19T09:05:06Z",
     "newest_created_at": "2026-12-15T20:08:31Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
@@ -28,10 +28,10 @@
       "full_name": "argoproj/argo-helm"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-17T03:03:02.000Z",
+    "collected_at": "2026-12-18T07:15:49.000Z",
     "window": {
-      "start": "2026-09-18T03:03:02.000Z",
-      "end": "2026-12-17T03:03:02.000Z"
+      "start": "2026-09-19T07:15:49.000Z",
+      "end": "2026-12-18T07:15:49.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
@@ -39,32 +39,32 @@
       "missing_authors": 0,
       "bot_events": 8,
       "missing_event_actors": 0,
-      "self_events": 99
+      "self_events": 96
     },
     "creation_cohort": {
-      "eligible_prs": 157,
+      "eligible_prs": 153,
       "coverage": "complete_for_sample",
-      "authors": 36,
+      "authors": 35,
       "outcomes": {
         "open": 6,
-        "closed_unmerged": 6,
-        "merged": 145
+        "closed_unmerged": 5,
+        "merged": 142
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 317,
+        "github_review_units": 310,
         "prow_command_units": 0
       },
-      "eligible_prs": 157,
-      "covered_prs": 157,
+      "eligible_prs": 153,
+      "covered_prs": 153,
       "coverage": "complete_for_sample",
-      "review_units": 317,
+      "review_units": 310,
       "participants": 12,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 131,
+            "github_review_units": 127,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,11 +72,11 @@
             "login": "tico24",
             "type": "User"
           },
-          "review_units": 131
+          "review_units": 127
         },
         {
           "sources": {
-            "github_review_units": 77,
+            "github_review_units": 76,
             "prow_command_units": 0
           },
           "actor": {
@@ -84,7 +84,7 @@
             "login": "jmeridth",
             "type": "User"
           },
-          "review_units": 77
+          "review_units": 76
         },
         {
           "sources": {
@@ -100,7 +100,7 @@
         },
         {
           "sources": {
-            "github_review_units": 23,
+            "github_review_units": 22,
             "prow_command_units": 0
           },
           "actor": {
@@ -108,7 +108,7 @@
             "login": "mkilchhofer",
             "type": "User"
           },
-          "review_units": 23
+          "review_units": 22
         },
         {
           "sources": {
@@ -124,7 +124,7 @@
         },
         {
           "sources": {
-            "github_review_units": 7,
+            "github_review_units": 6,
             "prow_command_units": 0
           },
           "actor": {
@@ -132,7 +132,7 @@
             "login": "vladlosev",
             "type": "User"
           },
-          "review_units": 7
+          "review_units": 6
         },
         {
           "sources": {
@@ -212,34 +212,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.41324921135646686,
+        "value": 0.4096774193548387,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 157,
-      "covered_prs": 157,
+      "eligible_prs": 153,
+      "covered_prs": 153,
       "coverage": "complete_for_sample",
-      "responded_prs": 156,
+      "responded_prs": 152,
       "unanswered_prs": 1,
       "median_ms": {
-        "value": 38441000,
+        "value": 36282000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 200,
-    "selected": 157,
-    "eligible_on_page": 157,
+    "selected": 153,
+    "eligible_on_page": 153,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 54,
+  "requests": 24,
   "rate": {
-    "remaining": 1996,
+    "remaining": 4029,
     "limit": 5000,
-    "resetAt": 1797479282000
+    "resetAt": 1797581434000
   },
   "failures": [],
   "complete": true
