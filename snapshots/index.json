@@ -1,31 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-18T14:22:49Z",
+  "attempted_at": "2026-12-18T19:15:32Z",
   "entries": [
-    {
-      "repository": "argoproj/argo-cd",
-      "status": "updated",
-      "requests": 195,
-      "progress": {
-        "population": {
-          "inspected_prs": 1700,
-          "human_authored_prs": 918,
-          "bot_authored_prs": 666,
-          "draft_prs": 35,
-          "missing_author_prs": 0,
-          "outside_window_prs": 81,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-19T13:01:36.000Z",
-          "end": "2026-12-18T13:01:36.000Z"
-        },
-        "enumerated_prs": 1700,
-        "eligible_prs": 1584,
-        "covered_prs": 1584,
-        "enumeration_complete": true
-      }
-    },
     {
       "repository": "argoproj/argo-helm",
       "status": "fresh",
@@ -53,9 +29,8 @@
     },
     {
       "repository": "kubernetes/kubernetes",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 646,
       "progress": {
         "population": {
           "inspected_prs": 2400,
@@ -72,33 +47,14 @@
         },
         "enumerated_prs": 2400,
         "eligible_prs": 2212,
-        "covered_prs": 1997,
+        "covered_prs": 2212,
         "enumeration_complete": true
       }
     },
     {
       "repository": "prometheus/prometheus",
-      "status": "updated",
-      "requests": 376,
-      "progress": {
-        "population": {
-          "inspected_prs": 1100,
-          "human_authored_prs": 797,
-          "bot_authored_prs": 155,
-          "draft_prs": 50,
-          "missing_author_prs": 0,
-          "outside_window_prs": 98,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-19T07:22:21.000Z",
-          "end": "2026-12-18T07:22:21.000Z"
-        },
-        "enumerated_prs": 1100,
-        "eligible_prs": 952,
-        "covered_prs": 952,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "helm/helm",
@@ -107,6 +63,11 @@
     },
     {
       "repository": "cert-manager/cert-manager",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "argoproj/argo-cd",
       "status": "fresh",
       "requests": 0
     }
