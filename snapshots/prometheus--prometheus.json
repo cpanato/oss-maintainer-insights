@@ -1,23 +1,23 @@
 {
   "population": {
-    "inspected_prs": 1000,
-    "human_authored_prs": 793,
-    "bot_authored_prs": 154,
+    "inspected_prs": 1100,
+    "human_authored_prs": 797,
+    "bot_authored_prs": 155,
     "draft_prs": 50,
     "missing_author_prs": 0,
-    "outside_window_prs": 3,
+    "outside_window_prs": 98,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 511,
-    "reused_prs": 436,
-    "events_checked_since": "2026-12-10T10:04:49Z",
+    "refreshed_prs": 421,
+    "reused_prs": 531,
+    "events_checked_since": "2026-12-11T21:26:11Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-18T12:44:54Z",
-    "newest_created_at": "2026-12-17T02:03:17Z"
+    "oldest_created_at": "2026-09-19T09:35:15Z",
+    "newest_created_at": "2026-12-18T07:03:48Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,43 +28,43 @@
       "full_name": "prometheus/prometheus"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-17T02:53:14.000Z",
+    "collected_at": "2026-12-18T07:22:21.000Z",
     "window": {
-      "start": "2026-09-18T02:53:14.000Z",
-      "end": "2026-12-17T02:53:14.000Z"
+      "start": "2026-09-19T07:22:21.000Z",
+      "end": "2026-12-18T07:22:21.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 672,
+      "bot_events": 679,
       "missing_event_actors": 0,
-      "self_events": 1431
+      "self_events": 1429
     },
     "creation_cohort": {
-      "eligible_prs": 947,
+      "eligible_prs": 952,
       "coverage": "complete_for_sample",
-      "authors": 266,
+      "authors": 270,
       "outcomes": {
-        "open": 401,
-        "closed_unmerged": 109,
-        "merged": 437
+        "open": 406,
+        "closed_unmerged": 110,
+        "merged": 436
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 850,
+        "github_review_units": 851,
         "prow_command_units": 0
       },
-      "eligible_prs": 947,
-      "covered_prs": 947,
+      "eligible_prs": 952,
+      "covered_prs": 952,
       "coverage": "complete_for_sample",
-      "review_units": 850,
-      "participants": 72,
+      "review_units": 851,
+      "participants": 70,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 164,
+            "github_review_units": 161,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,7 +72,7 @@
             "login": "bwplotka",
             "type": "User"
           },
-          "review_units": 164
+          "review_units": 161
         },
         {
           "sources": {
@@ -80,8 +80,8 @@
             "prow_command_units": 0
           },
           "actor": {
-            "id": 281303,
-            "login": "aknuds1",
+            "id": 13435893,
+            "login": "krajorama",
             "type": "User"
           },
           "review_units": 103
@@ -92,15 +92,15 @@
             "prow_command_units": 0
           },
           "actor": {
-            "id": 13435893,
-            "login": "krajorama",
+            "id": 281303,
+            "login": "aknuds1",
             "type": "User"
           },
           "review_units": 102
         },
         {
           "sources": {
-            "github_review_units": 77,
+            "github_review_units": 78,
             "prow_command_units": 0
           },
           "actor": {
@@ -108,19 +108,7 @@
             "login": "roidelapluie",
             "type": "User"
           },
-          "review_units": 77
-        },
-        {
-          "sources": {
-            "github_review_units": 35,
-            "prow_command_units": 0
-          },
-          "actor": {
-            "id": 3262098,
-            "login": "dashpole",
-            "type": "User"
-          },
-          "review_units": 35
+          "review_units": 78
         },
         {
           "sources": {
@@ -140,6 +128,18 @@
             "prow_command_units": 0
           },
           "actor": {
+            "id": 3262098,
+            "login": "dashpole",
+            "type": "User"
+          },
+          "review_units": 34
+        },
+        {
+          "sources": {
+            "github_review_units": 34,
+            "prow_command_units": 0
+          },
+          "actor": {
             "id": 8125524,
             "login": "bboreham",
             "type": "User"
@@ -148,7 +148,7 @@
         },
         {
           "sources": {
-            "github_review_units": 31,
+            "github_review_units": 29,
             "prow_command_units": 0
           },
           "actor": {
@@ -156,11 +156,11 @@
             "login": "vpranckaitis",
             "type": "User"
           },
-          "review_units": 31
+          "review_units": 29
         },
         {
           "sources": {
-            "github_review_units": 22,
+            "github_review_units": 24,
             "prow_command_units": 0
           },
           "actor": {
@@ -168,11 +168,11 @@
             "login": "Sun-Wukhan",
             "type": "User"
           },
-          "review_units": 22
+          "review_units": 24
         },
         {
           "sources": {
-            "github_review_units": 21,
+            "github_review_units": 22,
             "prow_command_units": 0
           },
           "actor": {
@@ -180,7 +180,7 @@
             "login": "saswatamcode",
             "type": "User"
           },
-          "review_units": 21
+          "review_units": 22
         },
         {
           "sources": {
@@ -196,7 +196,7 @@
         },
         {
           "sources": {
-            "github_review_units": 15,
+            "github_review_units": 17,
             "prow_command_units": 0
           },
           "actor": {
@@ -204,7 +204,19 @@
             "login": "machine424",
             "type": "User"
           },
-          "review_units": 15
+          "review_units": 17
+        },
+        {
+          "sources": {
+            "github_review_units": 14,
+            "prow_command_units": 0
+          },
+          "actor": {
+            "id": 1320667,
+            "login": "SuperQ",
+            "type": "User"
+          },
+          "review_units": 14
         },
         {
           "sources": {
@@ -217,18 +229,6 @@
             "type": "User"
           },
           "review_units": 14
-        },
-        {
-          "sources": {
-            "github_review_units": 13,
-            "prow_command_units": 0
-          },
-          "actor": {
-            "id": 1320667,
-            "login": "SuperQ",
-            "type": "User"
-          },
-          "review_units": 13
         },
         {
           "sources": {
@@ -452,6 +452,18 @@
             "prow_command_units": 0
           },
           "actor": {
+            "id": 4745505,
+            "login": "ridloabelian",
+            "type": "User"
+          },
+          "review_units": 3
+        },
+        {
+          "sources": {
+            "github_review_units": 3,
+            "prow_command_units": 0
+          },
+          "actor": {
             "id": 23482098,
             "login": "matt-gp",
             "type": "User"
@@ -500,18 +512,6 @@
             "prow_command_units": 0
           },
           "actor": {
-            "id": 16706816,
-            "login": "upramod",
-            "type": "User"
-          },
-          "review_units": 2
-        },
-        {
-          "sources": {
-            "github_review_units": 2,
-            "prow_command_units": 0
-          },
-          "actor": {
             "id": 19195485,
             "login": "jooola",
             "type": "User"
@@ -526,6 +526,18 @@
           "actor": {
             "id": 26574719,
             "login": "SoloJacobs",
+            "type": "User"
+          },
+          "review_units": 2
+        },
+        {
+          "sources": {
+            "github_review_units": 2,
+            "prow_command_units": 0
+          },
+          "actor": {
+            "id": 29629584,
+            "login": "jsibitoye",
             "type": "User"
           },
           "review_units": 2
@@ -740,18 +752,6 @@
             "prow_command_units": 0
           },
           "actor": {
-            "id": 29629584,
-            "login": "jsibitoye",
-            "type": "User"
-          },
-          "review_units": 1
-        },
-        {
-          "sources": {
-            "github_review_units": 1,
-            "prow_command_units": 0
-          },
-          "actor": {
             "id": 64131471,
             "login": "Dominik-esb",
             "type": "User"
@@ -872,32 +872,8 @@
             "prow_command_units": 0
           },
           "actor": {
-            "id": 259068220,
-            "login": "bobbyhohoho1-spec",
-            "type": "User"
-          },
-          "review_units": 1
-        },
-        {
-          "sources": {
-            "github_review_units": 1,
-            "prow_command_units": 0
-          },
-          "actor": {
             "id": 273475629,
             "login": "redhat-chai-bot",
-            "type": "User"
-          },
-          "review_units": 1
-        },
-        {
-          "sources": {
-            "github_review_units": 1,
-            "prow_command_units": 0
-          },
-          "actor": {
-            "id": 351574386,
-            "login": "cwinchesterii69-lang",
             "type": "User"
           },
           "review_units": 1
@@ -932,34 +908,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.19294117647058823,
+        "value": 0.1891891891891892,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 947,
-      "covered_prs": 947,
+      "eligible_prs": 952,
+      "covered_prs": 952,
       "coverage": "complete_for_sample",
-      "responded_prs": 710,
-      "unanswered_prs": 237,
+      "responded_prs": 716,
+      "unanswered_prs": 236,
       "median_ms": {
-        "value": 72698500,
+        "value": 71938500,
         "status": "available"
       }
     }
   },
   "selection": {
-    "listed": 1000,
-    "selected": 947,
-    "eligible_on_page": 947,
+    "listed": 1100,
+    "selected": 952,
+    "eligible_on_page": 952,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 645,
+  "requests": 376,
   "rate": {
-    "remaining": 3453,
+    "remaining": 3527,
     "limit": 5000,
-    "resetAt": 1797507011000
+    "resetAt": 1797607337000
   },
   "failures": [],
   "complete": true
