@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-18T23:05:00Z",
+  "attempted_at": "2026-12-19T02:38:43Z",
   "entries": [
-    {
-      "repository": "sigstore/rekor",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "ossf/scorecard",
       "status": "fresh",
@@ -24,8 +19,28 @@
     },
     {
       "repository": "kubernetes/kubernetes",
-      "status": "fresh",
-      "requests": 0
+      "status": "pending",
+      "reason": "partial",
+      "requests": 900,
+      "progress": {
+        "population": {
+          "inspected_prs": 2399,
+          "human_authored_prs": 2229,
+          "bot_authored_prs": 0,
+          "draft_prs": 111,
+          "missing_author_prs": 0,
+          "outside_window_prs": 59,
+          "after_observation_prs": 0
+        },
+        "window": {
+          "start": "2026-09-20T02:38:43.000Z",
+          "end": "2026-12-19T02:38:43.000Z"
+        },
+        "enumerated_prs": 2399,
+        "eligible_prs": 2229,
+        "covered_prs": 1657,
+        "enumeration_complete": true
+      }
     },
     {
       "repository": "prometheus/prometheus",
@@ -49,6 +64,11 @@
     },
     {
       "repository": "argoproj/argo-helm",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "sigstore/rekor",
       "status": "fresh",
       "requests": 0
     }

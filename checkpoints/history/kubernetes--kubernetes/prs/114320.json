@@ -1,0 +1,155 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2022-12-07T14:45:26Z",
+    "id": 1150118805,
+    "number": 114320,
+    "user": {
+      "id": 980082,
+      "login": "liggitt",
+      "type": "User"
+    },
+    "created_at": "2022-12-06T22:37:00Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2022-12-07T01:16:38Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "114320": {
+        "id": 1150118805,
+        "updated_at": "2022-12-07T14:45:26Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/114320/comments?per_page=100": {
+        "etag": "W/\"70bb3f5dc1c324bf3cbe94a16f31fb59ff66e2cd15dba66ecac67d568ac815e7\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1340109170,
+            "user": {
+              "id": 23304,
+              "login": "dims",
+              "type": "User"
+            },
+            "created_at": "2022-12-06T22:40:42Z"
+          },
+          {
+            "id": 1340219637,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-12-07T00:46:26Z"
+          },
+          {
+            "id": 1340240618,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-12-07T01:14:47Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/114320/comments?per_page=100": {
+        "etag": "\"8020e67c7e837e720df995da7998fb9f77da5912c2f698b70b72e6e9642162b5\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/114320/reviews?per_page=100": {
+        "etag": "W/\"bcf887cabfaee6978cbdbee2ca04d1572fe215a9d8dea738b13f21e557b1f197\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1207608224,
+            "user": {
+              "id": 10010419,
+              "login": "palnabarun",
+              "type": "User"
+            },
+            "submitted_at": "2022-12-07T01:14:22Z",
+            "state": "APPROVED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 1150118805,
+    "author": {
+      "id": 980082,
+      "login": "liggitt",
+      "type": "User"
+    },
+    "created_at": "2022-12-06T22:37:00Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1207608224",
+        "actor": {
+          "id": 10010419,
+          "login": "palnabarun",
+          "type": "User"
+        },
+        "occurred_at": "2022-12-07T01:14:22Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1340109170",
+        "actor": {
+          "id": 23304,
+          "login": "dims",
+          "type": "User"
+        },
+        "occurred_at": "2022-12-06T22:40:42Z"
+      },
+      {
+        "id": "1340219637",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-12-07T00:46:26Z"
+      },
+      {
+        "id": "1340240618",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-12-07T01:14:47Z"
+      }
+    ],
+    "review_comments": []
+  }
+}
