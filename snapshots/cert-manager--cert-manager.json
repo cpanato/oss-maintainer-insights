@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 400,
-    "human_authored_prs": 164,
-    "bot_authored_prs": 164,
-    "draft_prs": 5,
+    "human_authored_prs": 168,
+    "bot_authored_prs": 167,
+    "draft_prs": 7,
     "missing_author_prs": 0,
-    "outside_window_prs": 67,
+    "outside_window_prs": 58,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 106,
-    "reused_prs": 222,
-    "events_checked_since": "2026-12-11T21:33:36Z",
+    "refreshed_prs": 121,
+    "reused_prs": 214,
+    "events_checked_since": "2026-12-13T03:23:51Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-19T11:45:33Z",
-    "newest_created_at": "2026-12-18T03:46:15Z"
+    "oldest_created_at": "2026-09-20T20:53:28Z",
+    "newest_created_at": "2026-12-19T07:54:20Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,51 +28,51 @@
       "full_name": "cert-manager/cert-manager"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-18T07:14:10.000Z",
+    "collected_at": "2026-12-19T08:44:34.000Z",
     "window": {
-      "start": "2026-09-19T07:14:10.000Z",
-      "end": "2026-12-18T07:14:10.000Z"
+      "start": "2026-09-20T08:44:34.000Z",
+      "end": "2026-12-19T08:44:34.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 770,
+      "bot_events": 783,
       "missing_event_actors": 0,
-      "self_events": 514
+      "self_events": 516
     },
     "creation_cohort": {
-      "eligible_prs": 328,
+      "eligible_prs": 335,
       "coverage": "complete_for_sample",
-      "authors": 78,
+      "authors": 79,
       "outcomes": {
-        "open": 46,
-        "closed_unmerged": 31,
-        "merged": 251
+        "open": 48,
+        "closed_unmerged": 30,
+        "merged": 257
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 167,
-        "prow_command_units": 187
+        "github_review_units": 171,
+        "prow_command_units": 191
       },
-      "eligible_prs": 328,
-      "covered_prs": 328,
+      "eligible_prs": 335,
+      "covered_prs": 335,
       "coverage": "complete_for_sample",
-      "review_units": 213,
-      "participants": 13,
+      "review_units": 220,
+      "participants": 15,
       "distribution": [
         {
           "sources": {
             "github_review_units": 87,
-            "prow_command_units": 103
+            "prow_command_units": 105
           },
           "actor": {
             "id": 978965,
             "login": "wallrj",
             "type": "User"
           },
-          "review_units": 112
+          "review_units": 114
         },
         {
           "sources": {
@@ -124,6 +124,18 @@
         },
         {
           "sources": {
+            "github_review_units": 4,
+            "prow_command_units": 4
+          },
+          "actor": {
+            "id": 78652401,
+            "login": "FelixPhipps",
+            "type": "User"
+          },
+          "review_units": 4
+        },
+        {
+          "sources": {
             "github_review_units": 1,
             "prow_command_units": 2
           },
@@ -136,15 +148,15 @@
         },
         {
           "sources": {
-            "github_review_units": 3,
-            "prow_command_units": 3
+            "github_review_units": 2,
+            "prow_command_units": 0
           },
           "actor": {
-            "id": 78652401,
-            "login": "FelixPhipps",
+            "id": 1110375,
+            "login": "oleksii-udovychenko",
             "type": "User"
           },
-          "review_units": 3
+          "review_units": 2
         },
         {
           "sources": {
@@ -161,11 +173,23 @@
         {
           "sources": {
             "github_review_units": 1,
+            "prow_command_units": 2
+          },
+          "actor": {
+            "id": 188351318,
+            "login": "wallrj-cyberark",
+            "type": "User"
+          },
+          "review_units": 2
+        },
+        {
+          "sources": {
+            "github_review_units": 1,
             "prow_command_units": 0
           },
           "actor": {
-            "id": 1110375,
-            "login": "oleksii-udovychenko",
+            "id": 2119212,
+            "login": "jsoref",
             "type": "User"
           },
           "review_units": 1
@@ -176,8 +200,8 @@
             "prow_command_units": 0
           },
           "actor": {
-            "id": 2119212,
-            "login": "jsoref",
+            "id": 4745505,
+            "login": "ridloabelian",
             "type": "User"
           },
           "review_units": 1
@@ -209,11 +233,11 @@
         {
           "sources": {
             "github_review_units": 1,
-            "prow_command_units": 1
+            "prow_command_units": 0
           },
           "actor": {
-            "id": 188351318,
-            "login": "wallrj-cyberark",
+            "id": 184365500,
+            "login": "ToniAdreal",
             "type": "User"
           },
           "review_units": 1
@@ -224,34 +248,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.5258215962441315,
+        "value": 0.5181818181818182,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 328,
-      "covered_prs": 328,
+      "eligible_prs": 335,
+      "covered_prs": 335,
       "coverage": "complete_for_sample",
-      "responded_prs": 210,
-      "unanswered_prs": 118,
+      "responded_prs": 215,
+      "unanswered_prs": 120,
       "median_ms": {
-        "value": 68230000,
+        "value": 68720000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 400,
-    "selected": 328,
-    "eligible_on_page": 328,
+    "selected": 335,
+    "eligible_on_page": 335,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 323,
+  "requests": 368,
   "rate": {
-    "remaining": 4051,
+    "remaining": 1926,
     "limit": 5000,
-    "resetAt": 1797581434000
+    "resetAt": 1797672792000
   },
   "failures": [],
   "complete": true

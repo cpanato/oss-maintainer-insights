@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 200,
-    "human_authored_prs": 82,
-    "bot_authored_prs": 71,
+    "human_authored_prs": 83,
+    "bot_authored_prs": 72,
     "draft_prs": 29,
     "missing_author_prs": 0,
-    "outside_window_prs": 18,
+    "outside_window_prs": 16,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 7,
-    "reused_prs": 146,
-    "events_checked_since": "2026-12-11T21:41:05Z",
+    "refreshed_prs": 36,
+    "reused_prs": 119,
+    "events_checked_since": "2026-12-13T03:29:07Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-19T09:05:06Z",
-    "newest_created_at": "2026-12-15T20:08:31Z"
+    "oldest_created_at": "2026-09-21T04:14:59Z",
+    "newest_created_at": "2026-12-18T18:09:52Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,43 +28,43 @@
       "full_name": "argoproj/argo-helm"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-18T07:15:49.000Z",
+    "collected_at": "2026-12-19T08:46:05.000Z",
     "window": {
-      "start": "2026-09-19T07:15:49.000Z",
-      "end": "2026-12-18T07:15:49.000Z"
+      "start": "2026-09-20T08:46:05.000Z",
+      "end": "2026-12-19T08:46:05.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 8,
+      "bot_events": 9,
       "missing_event_actors": 0,
       "self_events": 96
     },
     "creation_cohort": {
-      "eligible_prs": 153,
+      "eligible_prs": 155,
       "coverage": "complete_for_sample",
       "authors": 35,
       "outcomes": {
-        "open": 6,
+        "open": 9,
         "closed_unmerged": 5,
-        "merged": 142
+        "merged": 141
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 310,
+        "github_review_units": 308,
         "prow_command_units": 0
       },
-      "eligible_prs": 153,
-      "covered_prs": 153,
+      "eligible_prs": 155,
+      "covered_prs": 155,
       "coverage": "complete_for_sample",
-      "review_units": 310,
+      "review_units": 308,
       "participants": 12,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 127,
+            "github_review_units": 126,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,11 +72,11 @@
             "login": "tico24",
             "type": "User"
           },
-          "review_units": 127
+          "review_units": 126
         },
         {
           "sources": {
-            "github_review_units": 76,
+            "github_review_units": 75,
             "prow_command_units": 0
           },
           "actor": {
@@ -84,7 +84,7 @@
             "login": "jmeridth",
             "type": "User"
           },
-          "review_units": 76
+          "review_units": 75
         },
         {
           "sources": {
@@ -212,34 +212,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.4096774193548387,
+        "value": 0.4090909090909091,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 153,
-      "covered_prs": 153,
+      "eligible_prs": 155,
+      "covered_prs": 155,
       "coverage": "complete_for_sample",
-      "responded_prs": 152,
-      "unanswered_prs": 1,
+      "responded_prs": 151,
+      "unanswered_prs": 4,
       "median_ms": {
-        "value": 36282000,
+        "value": 36770000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 200,
-    "selected": 153,
-    "eligible_on_page": 153,
+    "selected": 155,
+    "eligible_on_page": 155,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 24,
+  "requests": 111,
   "rate": {
-    "remaining": 4029,
+    "remaining": 1817,
     "limit": 5000,
-    "resetAt": 1797581434000
+    "resetAt": 1797672792000
   },
   "failures": [],
   "complete": true
