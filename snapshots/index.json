@@ -1,59 +1,16 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-19T14:37:32Z",
+  "attempted_at": "2026-12-19T18:48:09Z",
   "entries": [
     {
-      "repository": "sigstore/cosign",
+      "repository": "kubernetes/kubernetes",
       "status": "fresh",
       "requests": 0
     },
     {
-      "repository": "kubernetes/kubernetes",
-      "status": "updated",
-      "requests": 816,
-      "progress": {
-        "population": {
-          "inspected_prs": 2399,
-          "human_authored_prs": 2229,
-          "bot_authored_prs": 0,
-          "draft_prs": 111,
-          "missing_author_prs": 0,
-          "outside_window_prs": 59,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-20T02:38:43.000Z",
-          "end": "2026-12-19T02:38:43.000Z"
-        },
-        "enumerated_prs": 2399,
-        "eligible_prs": 2229,
-        "covered_prs": 2229,
-        "enumeration_complete": true
-      }
-    },
-    {
       "repository": "prometheus/prometheus",
-      "status": "updated",
-      "requests": 751,
-      "progress": {
-        "population": {
-          "inspected_prs": 1100,
-          "human_authored_prs": 801,
-          "bot_authored_prs": 155,
-          "draft_prs": 51,
-          "missing_author_prs": 0,
-          "outside_window_prs": 93,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-20T08:38:03.000Z",
-          "end": "2026-12-19T08:38:03.000Z"
-        },
-        "enumerated_prs": 1100,
-        "eligible_prs": 956,
-        "covered_prs": 956,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "helm/helm",
@@ -67,9 +24,8 @@
     },
     {
       "repository": "argoproj/argo-cd",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 733,
       "progress": {
         "population": {
           "inspected_prs": 1700,
@@ -86,7 +42,7 @@
         },
         "enumerated_prs": 1700,
         "eligible_prs": 1587,
-        "covered_prs": 1343,
+        "covered_prs": 1587,
         "enumeration_complete": true
       }
     },
@@ -107,6 +63,11 @@
     },
     {
       "repository": "ossf/allstar",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "sigstore/cosign",
       "status": "fresh",
       "requests": 0
     }
