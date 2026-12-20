@@ -1,8 +1,8 @@
 {
-  "generation": 13,
-  "observed_at": "2026-12-06T18:15:50Z",
+  "generation": 14,
+  "observed_at": "2026-12-20T01:25:59Z",
   "pr": {
-    "updated_at": "2026-12-02T14:47:49Z",
+    "updated_at": "2026-12-16T18:12:40Z",
     "id": 5605538652,
     "number": 3110,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-12-02T11:32:32Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-12-16T18:12:37Z"
   },
   "state": {
     "tracked_prs": {
       "3110": {
         "id": 5605538652,
-        "updated_at": "2026-12-02T14:47:49Z",
-        "checked_at": "2026-12-06T18:15:50Z",
-        "state": "open"
+        "updated_at": "2026-12-16T18:12:40Z",
+        "checked_at": "2026-12-20T01:25:59Z",
+        "state": "closed"
       }
     },
     "repository_id": 272963353,
@@ -31,19 +31,30 @@
     "repository": "sigstore/rekor",
     "pages": {
       "/repositories/272963353/issues/3110/comments?per_page=100": {
-        "etag": "\"5a13360b8b184d898c2b9dcdf1df891f6d084932b6cb90a626e6b1990d3294b7\"",
+        "etag": "\"48f6878c862abacdf449b94ab5c30865ff31efdbf4011f998e86cdad7907e38f\"",
         "next": "",
         "value": []
       },
       "/repositories/272963353/pulls/3110/comments?per_page=100": {
-        "etag": "\"5a13360b8b184d898c2b9dcdf1df891f6d084932b6cb90a626e6b1990d3294b7\"",
+        "etag": "\"48f6878c862abacdf449b94ab5c30865ff31efdbf4011f998e86cdad7907e38f\"",
         "next": "",
         "value": []
       },
       "/repositories/272963353/pulls/3110/reviews?per_page=100": {
-        "etag": "\"5a13360b8b184d898c2b9dcdf1df891f6d084932b6cb90a626e6b1990d3294b7\"",
+        "etag": "W/\"2f6fc1c8d8c6559c09dd8167d9c5e467ab249929e0003ea37d5526b3efeec454\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "id": 6377164411,
+            "user": {
+              "id": 1304826,
+              "login": "loosebazooka",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-16T17:59:16Z",
+            "state": "APPROVED"
+          }
+        ]
       }
     }
   },
@@ -56,13 +67,24 @@
     },
     "created_at": "2026-12-02T11:32:32Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
       "review_comments": true
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "id": "6377164411",
+        "actor": {
+          "id": 1304826,
+          "login": "loosebazooka",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-16T17:59:16Z",
+        "state": "APPROVED"
+      }
+    ],
     "issue_comments": [],
     "review_comments": []
   }

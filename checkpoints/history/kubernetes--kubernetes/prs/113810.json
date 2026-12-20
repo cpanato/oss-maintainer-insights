@@ -16,12 +16,113 @@
     "merged_at": null
   },
   "state": {
+    "tracked_prs": {
+      "113810": {
+        "id": 1117397578,
+        "updated_at": "2023-04-20T17:40:43Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
     "pages": {
+      "/repositories/20580498/issues/113810/comments?per_page=100": {
+        "etag": "W/\"4cab75c3988ddc280e4a21593855dfc682b90433da10d569ef5c70e3b338f8ea\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1310005773,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-11-10T09:31:15Z"
+          },
+          {
+            "id": 1310005894,
+            "user": {
+              "id": 16774510,
+              "login": "lixiaobing1",
+              "type": "User"
+            },
+            "created_at": "2022-11-10T09:31:20Z"
+          },
+          {
+            "id": 1310006906,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-11-10T09:32:13Z"
+          },
+          {
+            "id": 1436038195,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2023-02-19T16:58:42Z"
+          },
+          {
+            "id": 1478302765,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2023-03-21T17:23:05Z"
+          },
+          {
+            "id": 1516709767,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2023-04-20T17:40:36Z"
+          },
+          {
+            "id": 1516709892,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2023-04-20T17:40:42Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/113810/comments?per_page=100": {
+        "etag": "W/\"d9c243cd15c07db0f579c534f4f0272c2e94ee2462a92da6e8088d3222ac54d3\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1028223639,
+            "user": {
+              "id": 1745006,
+              "login": "jsafrane",
+              "type": "User"
+            },
+            "created_at": "2022-11-21T15:58:45Z"
+          },
+          {
+            "id": 1028225548,
+            "user": {
+              "id": 1745006,
+              "login": "jsafrane",
+              "type": "User"
+            },
+            "created_at": "2022-11-21T15:59:45Z"
+          }
+        ]
+      },
       "/repositories/20580498/pulls/113810/reviews?per_page=100": {
         "etag": "W/\"6222f98bd600d78ba3f289ce2180651246b6b25a67e10fc0793df2554f3e199e\"",
         "next": "",
@@ -41,18 +142,116 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1117397578,
+    "author": {
+      "id": 16774510,
+      "login": "lixiaobing1",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-11-10T09:31:07Z",
+    "draft": false,
+    "outcome": "closed_unmerged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1188523137",
+        "actor": {
+          "id": 1745006,
+          "login": "jsafrane",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-21T16:01:01Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1310005773",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-10T09:31:15Z"
+      },
+      {
+        "id": "1310005894",
+        "actor": {
+          "id": 16774510,
+          "login": "lixiaobing1",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-10T09:31:20Z"
+      },
+      {
+        "id": "1310006906",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-10T09:32:13Z"
+      },
+      {
+        "id": "1436038195",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-02-19T16:58:42Z"
+      },
+      {
+        "id": "1478302765",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-03-21T17:23:05Z"
+      },
+      {
+        "id": "1516709767",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-20T17:40:36Z"
+      },
+      {
+        "id": "1516709892",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2023-04-20T17:40:42Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "1028223639",
+        "actor": {
+          "id": 1745006,
+          "login": "jsafrane",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-21T15:58:45Z"
+      },
+      {
+        "id": "1028225548",
+        "actor": {
+          "id": 1745006,
+          "login": "jsafrane",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-21T15:59:45Z"
+      }
+    ]
   }
 }
