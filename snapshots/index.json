@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-20T01:25:58Z",
+  "attempted_at": "2026-12-20T07:04:50Z",
   "entries": [
-    {
-      "repository": "helm/helm",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "cert-manager/cert-manager",
       "status": "fresh",
@@ -44,11 +39,36 @@
     },
     {
       "repository": "kubernetes/kubernetes",
+      "status": "pending",
+      "reason": "partial",
+      "requests": 900,
+      "progress": {
+        "population": {
+          "inspected_prs": 2400,
+          "human_authored_prs": 2254,
+          "bot_authored_prs": 0,
+          "draft_prs": 111,
+          "missing_author_prs": 0,
+          "outside_window_prs": 35,
+          "after_observation_prs": 0
+        },
+        "window": {
+          "start": "2026-09-21T07:04:50.000Z",
+          "end": "2026-12-20T07:04:50.000Z"
+        },
+        "enumerated_prs": 2400,
+        "eligible_prs": 2254,
+        "covered_prs": 1017,
+        "enumeration_complete": true
+      }
+    },
+    {
+      "repository": "prometheus/prometheus",
       "status": "fresh",
       "requests": 0
     },
     {
-      "repository": "prometheus/prometheus",
+      "repository": "helm/helm",
       "status": "fresh",
       "requests": 0
     }
