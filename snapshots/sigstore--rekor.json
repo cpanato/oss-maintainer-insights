@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 200,
-    "human_authored_prs": 42,
-    "bot_authored_prs": 98,
+    "human_authored_prs": 43,
+    "bot_authored_prs": 96,
     "draft_prs": 0,
     "missing_author_prs": 0,
-    "outside_window_prs": 60,
+    "outside_window_prs": 61,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 32,
-    "reused_prs": 108,
-    "events_checked_since": "2026-12-13T03:29:22Z",
+    "refreshed_prs": 6,
+    "reused_prs": 133,
+    "events_checked_since": "2026-12-14T08:22:04Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-21T11:32:23Z",
-    "newest_created_at": "2026-12-18T10:32:15Z"
+    "oldest_created_at": "2026-09-22T17:42:32Z",
+    "newest_created_at": "2026-12-19T16:17:31Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,10 +28,10 @@
       "full_name": "sigstore/rekor"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-19T08:46:33.000Z",
+    "collected_at": "2026-12-20T13:46:21.000Z",
     "window": {
-      "start": "2026-09-20T08:46:33.000Z",
-      "end": "2026-12-19T08:46:33.000Z"
+      "start": "2026-09-21T13:46:21.000Z",
+      "end": "2026-12-20T13:46:21.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
@@ -42,29 +42,29 @@
       "self_events": 15
     },
     "creation_cohort": {
-      "eligible_prs": 140,
+      "eligible_prs": 139,
       "coverage": "complete_for_sample",
       "authors": 9,
       "outcomes": {
-        "open": 3,
+        "open": 4,
         "closed_unmerged": 4,
-        "merged": 133
+        "merged": 131
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 139,
+        "github_review_units": 137,
         "prow_command_units": 0
       },
-      "eligible_prs": 140,
-      "covered_prs": 140,
+      "eligible_prs": 139,
+      "covered_prs": 139,
       "coverage": "complete_for_sample",
-      "review_units": 139,
+      "review_units": 137,
       "participants": 7,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 73,
+            "github_review_units": 71,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,7 +72,7 @@
             "login": "bobcallaway",
             "type": "User"
           },
-          "review_units": 73
+          "review_units": 71
         },
         {
           "sources": {
@@ -152,16 +152,16 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.5251798561151079,
+        "value": 0.5182481751824818,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 140,
-      "covered_prs": 140,
+      "eligible_prs": 139,
+      "covered_prs": 139,
       "coverage": "complete_for_sample",
-      "responded_prs": 135,
-      "unanswered_prs": 5,
+      "responded_prs": 133,
+      "unanswered_prs": 6,
       "median_ms": {
         "value": 4955000,
         "status": "available"
@@ -170,16 +170,16 @@
   },
   "selection": {
     "listed": 200,
-    "selected": 140,
-    "eligible_on_page": 140,
+    "selected": 139,
+    "eligible_on_page": 139,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 99,
+  "requests": 21,
   "rate": {
-    "remaining": 1720,
+    "remaining": 4920,
     "limit": 5000,
-    "resetAt": 1797672792000
+    "resetAt": 1797777965000
   },
   "failures": [],
   "complete": true

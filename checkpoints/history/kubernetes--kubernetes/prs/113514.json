@@ -1,0 +1,249 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2022-11-02T08:03:13Z",
+    "id": 1107277332,
+    "number": 113514,
+    "user": {
+      "id": 1570691,
+      "login": "oscr",
+      "type": "User"
+    },
+    "created_at": "2022-11-01T20:15:16Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2022-11-02T02:59:58Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "113514": {
+        "id": 1107277332,
+        "updated_at": "2022-11-02T08:03:13Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/113514/comments?per_page=100": {
+        "etag": "W/\"34ba74fd94dbd22f70ad4555fb9cd79551b01c3b89047adc4f5a11a5f44352e0\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1299085190,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-11-01T20:15:24Z"
+          },
+          {
+            "id": 1299338439,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-11-01T23:08:01Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/113514/comments?per_page=100": {
+        "etag": "W/\"12b901787799613511ed661258412d5a837ad52f7960b19dc52dd39d105787f6\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1010888816,
+            "user": {
+              "id": 49258,
+              "login": "spiffxp",
+              "type": "User"
+            },
+            "created_at": "2022-11-01T20:51:39Z"
+          },
+          {
+            "id": 1010948569,
+            "user": {
+              "id": 1570691,
+              "login": "oscr",
+              "type": "User"
+            },
+            "created_at": "2022-11-01T22:11:24Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/113514/reviews?per_page=100": {
+        "etag": "W/\"8e45a017e20e46c6edec1a99816664816df78d9fcfd655716a9cf7e7ed7d15f0\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1164029112,
+            "user": {
+              "id": 49258,
+              "login": "spiffxp",
+              "type": "User"
+            },
+            "submitted_at": "2022-11-01T20:51:44Z",
+            "state": "APPROVED"
+          },
+          {
+            "review_commands": [
+              "lgtm_cancel"
+            ],
+            "id": 1164030987,
+            "user": {
+              "id": 49258,
+              "login": "spiffxp",
+              "type": "User"
+            },
+            "submitted_at": "2022-11-01T20:52:36Z",
+            "state": "CHANGES_REQUESTED"
+          },
+          {
+            "id": 1164116632,
+            "user": {
+              "id": 1570691,
+              "login": "oscr",
+              "type": "User"
+            },
+            "submitted_at": "2022-11-01T22:11:24Z",
+            "state": "COMMENTED"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1164167363,
+            "user": {
+              "id": 49258,
+              "login": "spiffxp",
+              "type": "User"
+            },
+            "submitted_at": "2022-11-01T23:07:36Z",
+            "state": "APPROVED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 1107277332,
+    "author": {
+      "id": 1570691,
+      "login": "oscr",
+      "type": "User"
+    },
+    "created_at": "2022-11-01T20:15:16Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1164029112",
+        "actor": {
+          "id": 49258,
+          "login": "spiffxp",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-01T20:51:44Z",
+        "state": "APPROVED"
+      },
+      {
+        "review_commands": [
+          "lgtm_cancel"
+        ],
+        "id": "1164030987",
+        "actor": {
+          "id": 49258,
+          "login": "spiffxp",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-01T20:52:36Z",
+        "state": "CHANGES_REQUESTED"
+      },
+      {
+        "id": "1164116632",
+        "actor": {
+          "id": 1570691,
+          "login": "oscr",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-01T22:11:24Z",
+        "state": "COMMENTED"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1164167363",
+        "actor": {
+          "id": 49258,
+          "login": "spiffxp",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-01T23:07:36Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1299085190",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-01T20:15:24Z"
+      },
+      {
+        "id": "1299338439",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-01T23:08:01Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "1010888816",
+        "actor": {
+          "id": 49258,
+          "login": "spiffxp",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-01T20:51:39Z"
+      },
+      {
+        "id": "1010948569",
+        "actor": {
+          "id": 1570691,
+          "login": "oscr",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-01T22:11:24Z"
+      }
+    ]
+  }
+}
