@@ -1,0 +1,161 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2022-10-18T20:14:23Z",
+    "id": 1089916527,
+    "number": 113118,
+    "user": {
+      "id": 7001223,
+      "login": "enj",
+      "type": "User"
+    },
+    "created_at": "2022-10-17T21:02:34Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2022-10-18T18:29:38Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "113118": {
+        "id": 1089916527,
+        "updated_at": "2022-10-18T20:14:23Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/113118/comments?per_page=100": {
+        "etag": "W/\"e9c5df339d79775c5d4ac237dbf58dd11aac6a0da0cb78df7a8c0caa515a1588\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "approve"
+            ],
+            "id": 1282671075,
+            "user": {
+              "id": 7001223,
+              "login": "enj",
+              "type": "User"
+            },
+            "created_at": "2022-10-18T16:30:20Z"
+          },
+          {
+            "id": 1282672244,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-10-18T16:30:53Z"
+          },
+          {
+            "id": 1282949537,
+            "user": {
+              "id": 3780986,
+              "login": "fedebongio",
+              "type": "User"
+            },
+            "created_at": "2022-10-18T20:14:19Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/113118/comments?per_page=100": {
+        "etag": "\"75f0e7f41f78af4e8b6818c12aaea389b5663509238e8c0e9adca69184a81790\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/113118/reviews?per_page=100": {
+        "etag": "W/\"8d57547cb491fd9f355504caa863e903095530d2f313ca50455cde1c2ae5b26f\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1144825633,
+            "user": {
+              "id": 10608509,
+              "login": "aramase",
+              "type": "User"
+            },
+            "submitted_at": "2022-10-17T21:20:50Z",
+            "state": "COMMENTED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 1089916527,
+    "author": {
+      "id": 7001223,
+      "login": "enj",
+      "type": "User"
+    },
+    "created_at": "2022-10-17T21:02:34Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1144825633",
+        "actor": {
+          "id": 10608509,
+          "login": "aramase",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-17T21:20:50Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "review_commands": [
+          "approve"
+        ],
+        "id": "1282671075",
+        "actor": {
+          "id": 7001223,
+          "login": "enj",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-18T16:30:20Z"
+      },
+      {
+        "id": "1282672244",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-18T16:30:53Z"
+      },
+      {
+        "id": "1282949537",
+        "actor": {
+          "id": 3780986,
+          "login": "fedebongio",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-18T20:14:19Z"
+      }
+    ],
+    "review_comments": []
+  }
+}
