@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-21T02:39:25Z",
+  "attempted_at": "2026-12-21T09:39:20Z",
   "entries": [
-    {
-      "repository": "ossf/scorecard",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "ossf/allstar",
       "status": "fresh",
@@ -19,9 +14,8 @@
     },
     {
       "repository": "kubernetes/kubernetes",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 120,
       "progress": {
         "population": {
           "inspected_prs": 2400,
@@ -38,7 +32,7 @@
         },
         "enumerated_prs": 2400,
         "eligible_prs": 2254,
-        "covered_prs": 2214,
+        "covered_prs": 2254,
         "enumeration_complete": true
       }
     },
@@ -69,6 +63,11 @@
     },
     {
       "repository": "sigstore/rekor",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "ossf/scorecard",
       "status": "fresh",
       "requests": 0
     }
