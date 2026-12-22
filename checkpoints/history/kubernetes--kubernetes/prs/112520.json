@@ -16,12 +16,90 @@
     "merged_at": "2022-09-17T00:04:41Z"
   },
   "state": {
+    "tracked_prs": {
+      "112520": {
+        "id": 1058960109,
+        "updated_at": "2022-09-17T00:04:42Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
     "pages": {
+      "/repositories/20580498/issues/112520/comments?per_page=100": {
+        "etag": "W/\"ac888df720481e5e3db2827563bce6c002128b8825736c1f8141039d8d36a980\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1249675468,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-09-16T18:26:04Z"
+          },
+          {
+            "id": 1249675567,
+            "user": {
+              "id": 278,
+              "login": "gnufied",
+              "type": "User"
+            },
+            "created_at": "2022-09-16T18:26:08Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1249905617,
+            "user": {
+              "id": 24448061,
+              "login": "msau42",
+              "type": "User"
+            },
+            "created_at": "2022-09-16T22:18:57Z"
+          },
+          {
+            "id": 1249906213,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-09-16T22:19:20Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/112520/comments?per_page=100": {
+        "etag": "W/\"37ed45639d6a87b1bcc90af4750d0155a1ed8ffc1303d2ed66484e9b044c491c\"",
+        "next": "",
+        "value": [
+          {
+            "id": 973305150,
+            "user": {
+              "id": 24448061,
+              "login": "msau42",
+              "type": "User"
+            },
+            "created_at": "2022-09-16T18:51:27Z"
+          },
+          {
+            "id": 973342670,
+            "user": {
+              "id": 278,
+              "login": "gnufied",
+              "type": "User"
+            },
+            "created_at": "2022-09-16T19:54:35Z"
+          }
+        ]
+      },
       "/repositories/20580498/pulls/112520/reviews?per_page=100": {
         "etag": "W/\"bef1e78abc1925fdd7e351a6a36171556480d5643ebe9e36cbaf1091e5cc74dd\"",
         "next": "",
@@ -51,18 +129,103 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1058960109,
+    "author": {
+      "id": 278,
+      "login": "gnufied",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-09-16T18:25:56Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1111096591",
+        "actor": {
+          "id": 24448061,
+          "login": "msau42",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-16T18:51:27Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1111151935",
+        "actor": {
+          "id": 278,
+          "login": "gnufied",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-16T19:54:35Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1249675468",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-16T18:26:04Z"
+      },
+      {
+        "id": "1249675567",
+        "actor": {
+          "id": 278,
+          "login": "gnufied",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-16T18:26:08Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1249905617",
+        "actor": {
+          "id": 24448061,
+          "login": "msau42",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-16T22:18:57Z"
+      },
+      {
+        "id": "1249906213",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-16T22:19:20Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "973305150",
+        "actor": {
+          "id": 24448061,
+          "login": "msau42",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-16T18:51:27Z"
+      },
+      {
+        "id": "973342670",
+        "actor": {
+          "id": 278,
+          "login": "gnufied",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-16T19:54:35Z"
+      }
+    ]
   }
 }

@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 200,
-    "human_authored_prs": 43,
+    "human_authored_prs": 45,
     "bot_authored_prs": 96,
     "draft_prs": 0,
     "missing_author_prs": 0,
-    "outside_window_prs": 61,
+    "outside_window_prs": 59,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 6,
-    "reused_prs": 133,
+    "refreshed_prs": 7,
+    "reused_prs": 134,
     "events_checked_since": "2026-12-16T01:33:50Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
     "oldest_created_at": "2026-09-28T11:32:16Z",
-    "newest_created_at": "2026-12-21T08:28:11Z"
+    "newest_created_at": "2026-12-22T10:04:47Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,26 +28,26 @@
       "full_name": "sigstore/rekor"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-21T19:44:54.000Z",
+    "collected_at": "2026-12-22T22:32:58.000Z",
     "window": {
-      "start": "2026-09-22T19:44:54.000Z",
-      "end": "2026-12-21T19:44:54.000Z"
+      "start": "2026-09-23T22:32:58.000Z",
+      "end": "2026-12-22T22:32:58.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 44,
+      "bot_events": 45,
       "missing_event_actors": 0,
       "self_events": 15
     },
     "creation_cohort": {
-      "eligible_prs": 139,
+      "eligible_prs": 141,
       "coverage": "complete_for_sample",
-      "authors": 9,
+      "authors": 10,
       "outcomes": {
-        "open": 5,
-        "closed_unmerged": 4,
+        "open": 3,
+        "closed_unmerged": 8,
         "merged": 130
       }
     },
@@ -56,8 +56,8 @@
         "github_review_units": 136,
         "prow_command_units": 0
       },
-      "eligible_prs": 139,
-      "covered_prs": 139,
+      "eligible_prs": 141,
+      "covered_prs": 141,
       "coverage": "complete_for_sample",
       "review_units": 136,
       "participants": 7,
@@ -157,29 +157,29 @@
       }
     },
     "first_response": {
-      "eligible_prs": 139,
-      "covered_prs": 139,
+      "eligible_prs": 141,
+      "covered_prs": 141,
       "coverage": "complete_for_sample",
-      "responded_prs": 132,
-      "unanswered_prs": 7,
+      "responded_prs": 133,
+      "unanswered_prs": 8,
       "median_ms": {
-        "value": 4842000,
+        "value": 5056000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 200,
-    "selected": 139,
-    "eligible_on_page": 139,
+    "selected": 141,
+    "eligible_on_page": 141,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 21,
+  "requests": 24,
   "rate": {
-    "remaining": 1222,
+    "remaining": 3839,
     "limit": 5000,
-    "resetAt": 1797884717000
+    "resetAt": 1797981952000
   },
   "failures": [],
   "complete": true
