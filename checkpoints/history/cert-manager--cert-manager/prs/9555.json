@@ -1,8 +1,8 @@
 {
-  "generation": 5,
-  "observed_at": "2026-11-25T01:16:40Z",
+  "generation": 6,
+  "observed_at": "2026-12-21T19:46:31Z",
   "pr": {
-    "updated_at": "2026-11-22T14:23:41Z",
+    "updated_at": "2026-12-17T10:54:36Z",
     "id": 5160503696,
     "number": 9555,
     "user": {
@@ -19,8 +19,8 @@
     "tracked_prs": {
       "9555": {
         "id": 5160503696,
-        "updated_at": "2026-11-22T14:23:41Z",
-        "checked_at": "2026-11-25T01:16:40Z",
+        "updated_at": "2026-12-17T10:54:36Z",
+        "checked_at": "2026-12-21T19:46:31Z",
         "state": "open"
       }
     },
@@ -31,7 +31,7 @@
     "repository": "cert-manager/cert-manager",
     "pages": {
       "/repositories/92313258/issues/9555/comments?per_page=100": {
-        "etag": "W/\"8404abfa91d1d83586cbe23c80da95f7f4e90da352396a88b8d3568500431127\"",
+        "etag": "W/\"3f24a3b950e9f4a09eddb4c4128de1a744fccfbfeeeba2a16b36359fe445e9fb\"",
         "next": "",
         "value": [
           {
@@ -51,18 +51,67 @@
               "type": "Bot"
             },
             "created_at": "2026-11-04T19:43:07Z"
+          },
+          {
+            "id": 7803511934,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "created_at": "2026-12-17T10:50:30Z"
           }
         ]
       },
       "/repositories/92313258/pulls/9555/comments?per_page=100": {
-        "etag": "\"0892e0d47d494c580e223b52394ac673c93e466f5256de56df90c1f6477b982b\"",
+        "etag": "W/\"4bbb016a2bc986fffca1fae1cfbd2bec6926febe790cc119da34ecbf934b2d56\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "id": 4787341762,
+            "user": {
+              "id": 175728472,
+              "login": "Copilot",
+              "type": "Bot"
+            },
+            "created_at": "2026-12-03T15:51:04Z"
+          },
+          {
+            "id": 4948755310,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "created_at": "2026-12-16T15:49:04Z"
+          }
+        ]
       },
       "/repositories/92313258/pulls/9555/reviews?per_page=100": {
-        "etag": "\"0892e0d47d494c580e223b52394ac673c93e466f5256de56df90c1f6477b982b\"",
+        "etag": "W/\"06f3b9155021639c2842c51ec64a8709e33f55538501ebccb4fd811963f4e8e2\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "id": 6173259996,
+            "user": {
+              "id": 175728472,
+              "login": "copilot-pull-request-reviewer[bot]",
+              "type": "Bot"
+            },
+            "submitted_at": "2026-12-03T15:51:05Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 6374815019,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-16T15:49:04Z",
+            "state": "COMMENTED"
+          }
+        ]
       }
     }
   },
@@ -81,7 +130,28 @@
       "issue_comments": true,
       "review_comments": true
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "id": "6173259996",
+        "actor": {
+          "id": 175728472,
+          "login": "copilot-pull-request-reviewer[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-12-03T15:51:05Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "6374815019",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-16T15:49:04Z",
+        "state": "COMMENTED"
+      }
+    ],
     "issue_comments": [
       {
         "id": "6640352321",
@@ -100,8 +170,36 @@
           "type": "Bot"
         },
         "occurred_at": "2026-11-04T19:43:07Z"
+      },
+      {
+        "id": "7803511934",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-17T10:50:30Z"
       }
     ],
-    "review_comments": []
+    "review_comments": [
+      {
+        "id": "4787341762",
+        "actor": {
+          "id": 175728472,
+          "login": "Copilot",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-12-03T15:51:04Z"
+      },
+      {
+        "id": "4948755310",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-16T15:49:04Z"
+      }
+    ]
   }
 }

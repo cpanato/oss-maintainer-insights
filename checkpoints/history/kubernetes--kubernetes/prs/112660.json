@@ -16,6 +16,14 @@
     "merged_at": "2022-09-22T19:51:22Z"
   },
   "state": {
+    "tracked_prs": {
+      "112660": {
+        "id": 1063587715,
+        "updated_at": "2022-09-22T23:08:45Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -133,6 +141,11 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/112660/comments?per_page=100": {
+        "etag": "\"9d14e535c657eb4d537d2309bf640b6d7f6b4e9150ddf1dd60800f306b722b49\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/112660/reviews?per_page=100": {
         "etag": "W/\"cc06fa7719f3af09371d4e5a35b41f132b85990efd2f1117b4089fa82954c64e\"",
         "next": "",
@@ -169,18 +182,156 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1063587715,
+    "author": {
+      "id": 18364341,
+      "login": "kerthcet",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-09-22T03:23:31Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1117062843",
+        "actor": {
+          "id": 1299064,
+          "login": "alculquicondor",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T13:36:26Z",
+        "state": "COMMENTED"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1117308303",
+        "actor": {
+          "id": 1299064,
+          "login": "alculquicondor",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T15:53:12Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1254471776",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T03:23:38Z"
+      },
+      {
+        "id": "1254471832",
+        "actor": {
+          "id": 18364341,
+          "login": "kerthcet",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T03:23:43Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1254794932",
+        "actor": {
+          "id": 706544,
+          "login": "x13n",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T09:54:20Z"
+      },
+      {
+        "id": "1255037838",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T13:36:53Z"
+      },
+      {
+        "id": "1255038018",
+        "actor": {
+          "id": 1299064,
+          "login": "alculquicondor",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T13:37:02Z"
+      },
+      {
+        "id": "1255040195",
+        "actor": {
+          "id": 1299064,
+          "login": "alculquicondor",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T13:38:46Z"
+      },
+      {
+        "id": "1255070474",
+        "actor": {
+          "id": 18364341,
+          "login": "kerthcet",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T14:02:15Z"
+      },
+      {
+        "id": "1255086370",
+        "actor": {
+          "id": 18364341,
+          "login": "kerthcet",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T14:13:09Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1255115348",
+        "actor": {
+          "id": 1299064,
+          "login": "alculquicondor",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T14:32:34Z"
+      },
+      {
+        "id": "1255180953",
+        "actor": {
+          "id": 18364341,
+          "login": "kerthcet",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T15:19:54Z"
+      },
+      {
+        "id": "1255350499",
+        "actor": {
+          "id": 18364341,
+          "login": "kerthcet",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-22T17:42:32Z"
+      }
+    ],
+    "review_comments": []
   }
 }

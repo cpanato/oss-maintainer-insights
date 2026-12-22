@@ -1,8 +1,8 @@
 {
-  "generation": 5,
-  "observed_at": "2026-11-25T01:16:40Z",
+  "generation": 6,
+  "observed_at": "2026-12-21T19:46:31Z",
   "pr": {
-    "updated_at": "2026-11-09T13:06:53Z",
+    "updated_at": "2026-12-09T08:07:23Z",
     "id": 4936433465,
     "number": 9489,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-10-20T13:26:02Z",
     "draft": false,
-    "state": "open",
+    "state": "closed",
     "merged_at": null
   },
   "state": {
     "tracked_prs": {
       "9489": {
         "id": 4936433465,
-        "updated_at": "2026-11-09T13:06:53Z",
-        "checked_at": "2026-11-25T01:16:40Z",
-        "state": "open"
+        "updated_at": "2026-12-09T08:07:23Z",
+        "checked_at": "2026-12-21T19:46:31Z",
+        "state": "closed"
       }
     },
     "repository_id": 92313258,
@@ -31,7 +31,7 @@
     "repository": "cert-manager/cert-manager",
     "pages": {
       "/repositories/92313258/issues/9489/comments?per_page=100": {
-        "etag": "W/\"668dbf60211e6366cb05a2cb5cc23ce1fee53422cb4124073b568972badbf26f\"",
+        "etag": "W/\"07cb41213f085f201993e9dbd397743396092089bb378ff1e8c93c2ac9b1ee57\"",
         "next": "",
         "value": [
           {
@@ -132,18 +132,38 @@
               "type": "User"
             },
             "created_at": "2026-11-09T13:06:53Z"
+          },
+          {
+            "id": 7544619384,
+            "user": {
+              "id": 167124277,
+              "login": "cert-manager-prow[bot]",
+              "type": "Bot"
+            },
+            "created_at": "2026-12-09T08:07:23Z"
           }
         ]
       },
       "/repositories/92313258/pulls/9489/comments?per_page=100": {
-        "etag": "\"844f135ac7f25e6728586da692de4dee0da5658d8865619c963b8e1449c0ae1c\"",
+        "etag": "\"9d14e535c657eb4d537d2309bf640b6d7f6b4e9150ddf1dd60800f306b722b49\"",
         "next": "",
         "value": []
       },
       "/repositories/92313258/pulls/9489/reviews?per_page=100": {
-        "etag": "\"844f135ac7f25e6728586da692de4dee0da5658d8865619c963b8e1449c0ae1c\"",
+        "etag": "W/\"3ee6e0cd8e521cbe2c8bdc0656e87bd3490ebcc69ebc20ab92814b5538503f33\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "id": 6256343516,
+            "user": {
+              "id": 57584831,
+              "login": "lunarwhite",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-09T08:07:19Z",
+            "state": "COMMENTED"
+          }
+        ]
       }
     }
   },
@@ -156,13 +176,24 @@
     },
     "created_at": "2026-10-20T13:26:02Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "closed_unmerged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
       "review_comments": true
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "id": "6256343516",
+        "actor": {
+          "id": 57584831,
+          "login": "lunarwhite",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-09T08:07:19Z",
+        "state": "COMMENTED"
+      }
+    ],
     "issue_comments": [
       {
         "id": "6291938462",
@@ -262,6 +293,15 @@
           "type": "User"
         },
         "occurred_at": "2026-11-09T13:06:53Z"
+      },
+      {
+        "id": "7544619384",
+        "actor": {
+          "id": 167124277,
+          "login": "cert-manager-prow[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-12-09T08:07:23Z"
       }
     ],
     "review_comments": []
