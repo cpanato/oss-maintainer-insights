@@ -1,0 +1,157 @@
+{
+  "generation": 6,
+  "observed_at": "2026-12-21T19:46:31Z",
+  "pr": {
+    "updated_at": "2026-12-09T15:51:39Z",
+    "id": 5664334863,
+    "number": 9691,
+    "user": {
+      "id": 29139614,
+      "login": "renovate[bot]",
+      "type": "Bot"
+    },
+    "created_at": "2026-12-05T15:12:07Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2026-12-09T15:51:39Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "9691": {
+        "id": 5664334863,
+        "updated_at": "2026-12-09T15:51:39Z",
+        "checked_at": "2026-12-21T19:46:31Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 92313258,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "cert-manager/cert-manager",
+    "pages": {
+      "/repositories/92313258/issues/9691/comments?per_page=100": {
+        "etag": "W/\"d2ed872c88bc24fb7fb4d00547bd3030c1bf023f06016ee150b10ac06f404b85\"",
+        "next": "",
+        "value": [
+          {
+            "id": 7440215055,
+            "user": {
+              "id": 167124277,
+              "login": "cert-manager-prow[bot]",
+              "type": "Bot"
+            },
+            "created_at": "2026-12-05T15:12:17Z"
+          },
+          {
+            "id": 7556074791,
+            "user": {
+              "id": 167124277,
+              "login": "cert-manager-prow[bot]",
+              "type": "Bot"
+            },
+            "created_at": "2026-12-09T15:25:19Z"
+          }
+        ]
+      },
+      "/repositories/92313258/pulls/9691/comments?per_page=100": {
+        "etag": "\"43acc8d479e3c4a27492d47979a010d10c5256f890b1a669c4fcc168d9369357\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/92313258/pulls/9691/reviews?per_page=100": {
+        "etag": "W/\"c85fa612c993491e1aae68a574fd397635f33c2642f880e245850672919f5d86\"",
+        "next": "",
+        "value": [
+          {
+            "id": 6263361623,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-09T15:24:52Z",
+            "state": "APPROVED"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 6263367888,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-09T15:25:09Z",
+            "state": "APPROVED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 5664334863,
+    "author": {
+      "id": 29139614,
+      "login": "renovate[bot]",
+      "type": "Bot"
+    },
+    "created_at": "2026-12-05T15:12:07Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "6263361623",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-09T15:24:52Z",
+        "state": "APPROVED"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "6263367888",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-09T15:25:09Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "7440215055",
+        "actor": {
+          "id": 167124277,
+          "login": "cert-manager-prow[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-12-05T15:12:17Z"
+      },
+      {
+        "id": "7556074791",
+        "actor": {
+          "id": 167124277,
+          "login": "cert-manager-prow[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-12-09T15:25:19Z"
+      }
+    ],
+    "review_comments": []
+  }
+}

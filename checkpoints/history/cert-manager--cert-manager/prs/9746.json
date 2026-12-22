@@ -1,0 +1,159 @@
+{
+  "generation": 6,
+  "observed_at": "2026-12-21T19:46:31Z",
+  "pr": {
+    "updated_at": "2026-12-16T13:49:32Z",
+    "id": 5847971701,
+    "number": 9746,
+    "user": {
+      "id": 978965,
+      "login": "wallrj",
+      "type": "User"
+    },
+    "created_at": "2026-12-15T16:45:22Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2026-12-16T13:31:19Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "9746": {
+        "id": 5847971701,
+        "updated_at": "2026-12-16T13:49:32Z",
+        "checked_at": "2026-12-21T19:46:31Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 92313258,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "cert-manager/cert-manager",
+    "pages": {
+      "/repositories/92313258/issues/9746/comments?per_page=100": {
+        "etag": "W/\"86c1768f96e37f665a66b2a6d17cd28d629fb657d9cb0b851a227f634a60cc1f\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 7771863597,
+            "user": {
+              "id": 57584831,
+              "login": "lunarwhite",
+              "type": "User"
+            },
+            "created_at": "2026-12-16T13:12:54Z"
+          },
+          {
+            "review_commands": [
+              "approve"
+            ],
+            "id": 7772061861,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "created_at": "2026-12-16T13:18:36Z"
+          },
+          {
+            "id": 7772066337,
+            "user": {
+              "id": 167124277,
+              "login": "cert-manager-prow[bot]",
+              "type": "Bot"
+            },
+            "created_at": "2026-12-16T13:18:46Z"
+          }
+        ]
+      },
+      "/repositories/92313258/pulls/9746/comments?per_page=100": {
+        "etag": "\"43acc8d479e3c4a27492d47979a010d10c5256f890b1a669c4fcc168d9369357\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/92313258/pulls/9746/reviews?per_page=100": {
+        "etag": "W/\"d20d2488f90ff3735f8fb135dc8361349ad9dfa6f5ef08a00e542760a0969c1a\"",
+        "next": "",
+        "value": [
+          {
+            "id": 6371062003,
+            "user": {
+              "id": 175728472,
+              "login": "copilot-pull-request-reviewer[bot]",
+              "type": "Bot"
+            },
+            "submitted_at": "2026-12-16T12:25:07Z",
+            "state": "COMMENTED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 5847971701,
+    "author": {
+      "id": 978965,
+      "login": "wallrj",
+      "type": "User"
+    },
+    "created_at": "2026-12-15T16:45:22Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "6371062003",
+        "actor": {
+          "id": 175728472,
+          "login": "copilot-pull-request-reviewer[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-12-16T12:25:07Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "7771863597",
+        "actor": {
+          "id": 57584831,
+          "login": "lunarwhite",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-16T13:12:54Z"
+      },
+      {
+        "review_commands": [
+          "approve"
+        ],
+        "id": "7772061861",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-16T13:18:36Z"
+      },
+      {
+        "id": "7772066337",
+        "actor": {
+          "id": 167124277,
+          "login": "cert-manager-prow[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-12-16T13:18:46Z"
+      }
+    ],
+    "review_comments": []
+  }
+}
