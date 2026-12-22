@@ -16,12 +16,120 @@
     "merged_at": "2022-10-07T04:05:53Z"
   },
   "state": {
+    "tracked_prs": {
+      "112808": {
+        "id": 1072995281,
+        "updated_at": "2022-10-07T04:05:53Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
     "pages": {
+      "/repositories/20580498/issues/112808/comments?per_page=100": {
+        "etag": "W/\"bc4ebdcb6ede92724c7a4e7a40c4678eb4f33d45cc4e0e4def5671cf6052319f\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1263849744,
+            "user": {
+              "id": 947971,
+              "login": "cheftako",
+              "type": "User"
+            },
+            "created_at": "2022-09-30T17:47:17Z"
+          },
+          {
+            "id": 1263850470,
+            "user": {
+              "id": 947971,
+              "login": "cheftako",
+              "type": "User"
+            },
+            "created_at": "2022-09-30T17:48:10Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1263850838,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-09-30T17:48:38Z"
+          },
+          {
+            "id": 1265698696,
+            "user": {
+              "id": 947971,
+              "login": "cheftako",
+              "type": "User"
+            },
+            "created_at": "2022-10-03T16:12:58Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1265805039,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-10-03T17:38:31Z"
+          },
+          {
+            "id": 1265805553,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-10-03T17:38:59Z"
+          },
+          {
+            "id": 1267521217,
+            "user": {
+              "id": 3780986,
+              "login": "fedebongio",
+              "type": "User"
+            },
+            "created_at": "2022-10-04T20:08:59Z"
+          },
+          {
+            "id": 1270383202,
+            "user": {
+              "id": 704877,
+              "login": "logicalhan",
+              "type": "User"
+            },
+            "created_at": "2022-10-06T16:36:51Z"
+          },
+          {
+            "id": 1271042255,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2022-10-07T02:44:26Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/112808/comments?per_page=100": {
+        "etag": "\"1a831ac7692b6bd5eba1e6dd457964fe4c192c73e19e1245ee087a08561a2b44\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/112808/reviews?per_page=100": {
         "etag": "\"43acc8d479e3c4a27492d47979a010d10c5256f890b1a669c4fcc168d9369357\"",
         "next": "",
@@ -30,18 +138,112 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1072995281,
+    "author": {
+      "id": 947971,
+      "login": "cheftako",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-09-30T17:47:02Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1263849744",
+        "actor": {
+          "id": 947971,
+          "login": "cheftako",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-30T17:47:17Z"
+      },
+      {
+        "id": "1263850470",
+        "actor": {
+          "id": 947971,
+          "login": "cheftako",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-30T17:48:10Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1263850838",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-30T17:48:38Z"
+      },
+      {
+        "id": "1265698696",
+        "actor": {
+          "id": 947971,
+          "login": "cheftako",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-03T16:12:58Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1265805039",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-03T17:38:31Z"
+      },
+      {
+        "id": "1265805553",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-03T17:38:59Z"
+      },
+      {
+        "id": "1267521217",
+        "actor": {
+          "id": 3780986,
+          "login": "fedebongio",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-04T20:08:59Z"
+      },
+      {
+        "id": "1270383202",
+        "actor": {
+          "id": 704877,
+          "login": "logicalhan",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-06T16:36:51Z"
+      },
+      {
+        "id": "1271042255",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-07T02:44:26Z"
+      }
+    ],
+    "review_comments": []
   }
 }

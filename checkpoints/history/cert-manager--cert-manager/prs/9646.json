@@ -1,8 +1,8 @@
 {
-  "generation": 5,
-  "observed_at": "2026-11-25T01:16:40Z",
+  "generation": 6,
+  "observed_at": "2026-12-21T19:46:31Z",
   "pr": {
-    "updated_at": "2026-11-23T17:06:48Z",
+    "updated_at": "2026-12-17T14:05:15Z",
     "id": 5457574123,
     "number": 9646,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-11-23T17:06:18Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-12-03T12:47:59Z"
   },
   "state": {
     "tracked_prs": {
       "9646": {
         "id": 5457574123,
-        "updated_at": "2026-11-23T17:06:48Z",
-        "checked_at": "2026-11-25T01:16:40Z",
-        "state": "open"
+        "updated_at": "2026-12-17T14:05:15Z",
+        "checked_at": "2026-12-21T19:46:31Z",
+        "state": "closed"
       }
     },
     "repository_id": 92313258,
@@ -31,18 +31,9 @@
     "repository": "cert-manager/cert-manager",
     "pages": {
       "/repositories/92313258/issues/9646/comments?per_page=100": {
-        "etag": "W/\"222e850292562ef8f215fdd040cf833434edea648d03e502d6e9e7c02e978b95\"",
+        "etag": "W/\"bd6f3428c5e99cf9083d5e2200bbfb1f4647a9c03e26d8977e9ec57234a941f3\"",
         "next": "",
         "value": [
-          {
-            "id": 7108160100,
-            "user": {
-              "id": 167124277,
-              "login": "cert-manager-prow[bot]",
-              "type": "Bot"
-            },
-            "created_at": "2026-11-23T17:06:30Z"
-          },
           {
             "id": 7108161272,
             "user": {
@@ -51,18 +42,73 @@
               "type": "Bot"
             },
             "created_at": "2026-11-23T17:06:32Z"
+          },
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 7377782294,
+            "user": {
+              "id": 78652401,
+              "login": "FelixPhipps",
+              "type": "User"
+            },
+            "created_at": "2026-12-03T12:11:53Z"
+          },
+          {
+            "id": 7378847950,
+            "user": {
+              "id": 167124277,
+              "login": "cert-manager-prow[bot]",
+              "type": "Bot"
+            },
+            "created_at": "2026-12-03T12:47:40Z"
+          },
+          {
+            "id": 7599791682,
+            "user": {
+              "id": 188351318,
+              "login": "wallrj-cyberark",
+              "type": "User"
+            },
+            "created_at": "2026-12-10T20:40:37Z"
           }
         ]
       },
       "/repositories/92313258/pulls/9646/comments?per_page=100": {
-        "etag": "\"0892e0d47d494c580e223b52394ac673c93e466f5256de56df90c1f6477b982b\"",
+        "etag": "\"1a831ac7692b6bd5eba1e6dd457964fe4c192c73e19e1245ee087a08561a2b44\"",
         "next": "",
         "value": []
       },
       "/repositories/92313258/pulls/9646/reviews?per_page=100": {
-        "etag": "\"0892e0d47d494c580e223b52394ac673c93e466f5256de56df90c1f6477b982b\"",
+        "etag": "W/\"882043c21751d75b5fdfc45bb9e3ef87df3566812affee1697e95404d37c6b88\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "id": 6169993077,
+            "user": {
+              "id": 78652401,
+              "login": "FelixPhipps",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-03T12:40:28Z",
+            "state": "APPROVED"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 6170099762,
+            "user": {
+              "id": 1972547,
+              "login": "SgtCoDFish",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-03T12:47:29Z",
+            "state": "APPROVED"
+          }
+        ]
       }
     }
   },
@@ -75,23 +121,39 @@
     },
     "created_at": "2026-11-23T17:06:18Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
       "review_comments": true
     },
-    "reviews": [],
-    "issue_comments": [
+    "reviews": [
       {
-        "id": "7108160100",
+        "id": "6169993077",
         "actor": {
-          "id": 167124277,
-          "login": "cert-manager-prow[bot]",
-          "type": "Bot"
+          "id": 78652401,
+          "login": "FelixPhipps",
+          "type": "User"
         },
-        "occurred_at": "2026-11-23T17:06:30Z"
+        "occurred_at": "2026-12-03T12:40:28Z",
+        "state": "APPROVED"
       },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "6170099762",
+        "actor": {
+          "id": 1972547,
+          "login": "SgtCoDFish",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-03T12:47:29Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
       {
         "id": "7108161272",
         "actor": {
@@ -100,6 +162,36 @@
           "type": "Bot"
         },
         "occurred_at": "2026-11-23T17:06:32Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "7377782294",
+        "actor": {
+          "id": 78652401,
+          "login": "FelixPhipps",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-03T12:11:53Z"
+      },
+      {
+        "id": "7378847950",
+        "actor": {
+          "id": 167124277,
+          "login": "cert-manager-prow[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-12-03T12:47:40Z"
+      },
+      {
+        "id": "7599791682",
+        "actor": {
+          "id": 188351318,
+          "login": "wallrj-cyberark",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-10T20:40:37Z"
       }
     ],
     "review_comments": []

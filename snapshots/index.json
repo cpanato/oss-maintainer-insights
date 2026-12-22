@@ -1,55 +1,11 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-22T01:52:08Z",
+  "attempted_at": "2026-12-22T09:32:06Z",
   "entries": [
     {
-      "repository": "kubernetes/kubernetes",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
-      "progress": {
-        "population": {
-          "inspected_prs": 2400,
-          "human_authored_prs": 2249,
-          "bot_authored_prs": 0,
-          "draft_prs": 112,
-          "missing_author_prs": 0,
-          "outside_window_prs": 39,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-22T19:26:59.000Z",
-          "end": "2026-12-21T19:26:59.000Z"
-        },
-        "enumerated_prs": 2400,
-        "eligible_prs": 2249,
-        "covered_prs": 1960,
-        "enumeration_complete": true
-      }
-    },
-    {
       "repository": "prometheus/prometheus",
-      "status": "updated",
-      "requests": 453,
-      "progress": {
-        "population": {
-          "inspected_prs": 1000,
-          "human_authored_prs": 819,
-          "bot_authored_prs": 118,
-          "draft_prs": 48,
-          "missing_author_prs": 0,
-          "outside_window_prs": 15,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-22T19:31:24.000Z",
-          "end": "2026-12-21T19:31:24.000Z"
-        },
-        "enumerated_prs": 1000,
-        "eligible_prs": 937,
-        "covered_prs": 937,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "helm/helm",
@@ -63,27 +19,8 @@
     },
     {
       "repository": "argoproj/argo-cd",
-      "status": "updated",
-      "requests": 232,
-      "progress": {
-        "population": {
-          "inspected_prs": 1700,
-          "human_authored_prs": 921,
-          "bot_authored_prs": 673,
-          "draft_prs": 34,
-          "missing_author_prs": 0,
-          "outside_window_prs": 72,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-22T19:39:38.000Z",
-          "end": "2026-12-21T19:39:38.000Z"
-        },
-        "enumerated_prs": 1700,
-        "eligible_prs": 1594,
-        "covered_prs": 1594,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "argoproj/argo-helm",
@@ -109,6 +46,30 @@
       "repository": "sigstore/cosign",
       "status": "fresh",
       "requests": 0
+    },
+    {
+      "repository": "kubernetes/kubernetes",
+      "status": "updated",
+      "requests": 867,
+      "progress": {
+        "population": {
+          "inspected_prs": 2400,
+          "human_authored_prs": 2249,
+          "bot_authored_prs": 0,
+          "draft_prs": 112,
+          "missing_author_prs": 0,
+          "outside_window_prs": 39,
+          "after_observation_prs": 0
+        },
+        "window": {
+          "start": "2026-09-22T19:26:59.000Z",
+          "end": "2026-12-21T19:26:59.000Z"
+        },
+        "enumerated_prs": 2400,
+        "eligible_prs": 2249,
+        "covered_prs": 2249,
+        "enumeration_complete": true
+      }
     }
   ]
 }

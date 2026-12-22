@@ -1,8 +1,8 @@
 {
-  "generation": 5,
-  "observed_at": "2026-11-25T01:16:40Z",
+  "generation": 6,
+  "observed_at": "2026-12-21T19:46:31Z",
   "pr": {
-    "updated_at": "2026-11-24T18:46:26Z",
+    "updated_at": "2026-12-17T18:35:02Z",
     "id": 5406336832,
     "number": 9626,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-11-20T01:57:19Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-11-25T23:16:54Z"
   },
   "state": {
     "tracked_prs": {
       "9626": {
         "id": 5406336832,
-        "updated_at": "2026-11-24T18:46:26Z",
-        "checked_at": "2026-11-25T01:16:40Z",
-        "state": "open"
+        "updated_at": "2026-12-17T18:35:02Z",
+        "checked_at": "2026-12-21T19:46:31Z",
+        "state": "closed"
       }
     },
     "repository_id": 92313258,
@@ -31,7 +31,7 @@
     "repository": "cert-manager/cert-manager",
     "pages": {
       "/repositories/92313258/issues/9626/comments?per_page=100": {
-        "etag": "W/\"a3cb47d3c98a2b2be4b185b36aebfc45d782f57ad2fbb16574a47082be5c43a6\"",
+        "etag": "W/\"ea62f0f8c61ebd60d9ba53816d5d4a5aa5655566ed36a9a3fc043b47d033494c\"",
         "next": "",
         "value": [
           {
@@ -62,15 +62,6 @@
             "created_at": "2026-11-24T15:33:15Z"
           },
           {
-            "id": 7136603685,
-            "user": {
-              "id": 167124277,
-              "login": "cert-manager-prow[bot]",
-              "type": "Bot"
-            },
-            "created_at": "2026-11-24T15:47:01Z"
-          },
-          {
             "id": 7141131670,
             "user": {
               "id": 165836773,
@@ -78,11 +69,68 @@
               "type": "User"
             },
             "created_at": "2026-11-24T18:46:26Z"
+          },
+          {
+            "review_commands": [
+              "approve"
+            ],
+            "id": 7170025528,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "created_at": "2026-11-25T17:48:23Z"
+          },
+          {
+            "id": 7170029427,
+            "user": {
+              "id": 167124277,
+              "login": "cert-manager-prow[bot]",
+              "type": "Bot"
+            },
+            "created_at": "2026-11-25T17:48:33Z"
+          },
+          {
+            "id": 7170111257,
+            "user": {
+              "id": 165836773,
+              "login": "BahaaMattar",
+              "type": "User"
+            },
+            "created_at": "2026-11-25T17:52:05Z"
+          },
+          {
+            "id": 7177088023,
+            "user": {
+              "id": 165836773,
+              "login": "BahaaMattar",
+              "type": "User"
+            },
+            "created_at": "2026-11-25T23:03:01Z"
+          },
+          {
+            "id": 7599782717,
+            "user": {
+              "id": 188351318,
+              "login": "wallrj-cyberark",
+              "type": "User"
+            },
+            "created_at": "2026-12-10T20:40:16Z"
+          },
+          {
+            "id": 7816654849,
+            "user": {
+              "id": 188351318,
+              "login": "wallrj-cyberark",
+              "type": "User"
+            },
+            "created_at": "2026-12-17T18:35:02Z"
           }
         ]
       },
       "/repositories/92313258/pulls/9626/comments?per_page=100": {
-        "etag": "W/\"8017901d3f3640907e9e85f4c36044f87e559364ec7541467f024add5af223b4\"",
+        "etag": "W/\"43ca629dbbc0487e9924c0c13e68f48383c9b7563fc87c7f09af1ba75a7a7101\"",
         "next": "",
         "value": [
           {
@@ -214,7 +262,7 @@
         ]
       },
       "/repositories/92313258/pulls/9626/reviews?per_page=100": {
-        "etag": "W/\"0357ae97ab0ef961fbee59d3367e6c09e6509d5b834467d54f4e667fd536bf9c\"",
+        "etag": "W/\"010087a45eb5e77e0098bcf67ca871df80961c38c08cc0e94b4a1154e7bbba2d\"",
         "next": "",
         "value": [
           {
@@ -353,7 +401,7 @@
     },
     "created_at": "2026-11-20T01:57:19Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
@@ -513,15 +561,6 @@
         "occurred_at": "2026-11-24T15:33:15Z"
       },
       {
-        "id": "7136603685",
-        "actor": {
-          "id": 167124277,
-          "login": "cert-manager-prow[bot]",
-          "type": "Bot"
-        },
-        "occurred_at": "2026-11-24T15:47:01Z"
-      },
-      {
         "id": "7141131670",
         "actor": {
           "id": 165836773,
@@ -529,6 +568,63 @@
           "type": "User"
         },
         "occurred_at": "2026-11-24T18:46:26Z"
+      },
+      {
+        "review_commands": [
+          "approve"
+        ],
+        "id": "7170025528",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-25T17:48:23Z"
+      },
+      {
+        "id": "7170029427",
+        "actor": {
+          "id": 167124277,
+          "login": "cert-manager-prow[bot]",
+          "type": "Bot"
+        },
+        "occurred_at": "2026-11-25T17:48:33Z"
+      },
+      {
+        "id": "7170111257",
+        "actor": {
+          "id": 165836773,
+          "login": "BahaaMattar",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-25T17:52:05Z"
+      },
+      {
+        "id": "7177088023",
+        "actor": {
+          "id": 165836773,
+          "login": "BahaaMattar",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-25T23:03:01Z"
+      },
+      {
+        "id": "7599782717",
+        "actor": {
+          "id": 188351318,
+          "login": "wallrj-cyberark",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-10T20:40:16Z"
+      },
+      {
+        "id": "7816654849",
+        "actor": {
+          "id": 188351318,
+          "login": "wallrj-cyberark",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-17T18:35:02Z"
       }
     ],
     "review_comments": [

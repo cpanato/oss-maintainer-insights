@@ -1,8 +1,8 @@
 {
-  "generation": 5,
-  "observed_at": "2026-11-25T01:16:40Z",
+  "generation": 6,
+  "observed_at": "2026-12-21T19:46:31Z",
   "pr": {
-    "updated_at": "2026-11-24T17:01:15Z",
+    "updated_at": "2026-11-28T20:02:09Z",
     "id": 5476684970,
     "number": 9650,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-11-24T17:00:56Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-11-28T19:53:53Z"
   },
   "state": {
     "tracked_prs": {
       "9650": {
         "id": 5476684970,
-        "updated_at": "2026-11-24T17:01:15Z",
-        "checked_at": "2026-11-25T01:16:40Z",
-        "state": "open"
+        "updated_at": "2026-11-28T20:02:09Z",
+        "checked_at": "2026-12-21T19:46:31Z",
+        "state": "closed"
       }
     },
     "repository_id": 92313258,
@@ -31,7 +31,7 @@
     "repository": "cert-manager/cert-manager",
     "pages": {
       "/repositories/92313258/issues/9650/comments?per_page=100": {
-        "etag": "W/\"2f4d5126db8c6e38cd777598fd14249ceb084c3bec418bbb435d52f9fff9dcd2\"",
+        "etag": "W/\"904413be5cb8c29b90f32a7818e492f6aa92638b9203e317b8599820948da427\"",
         "next": "",
         "value": [
           {
@@ -44,25 +44,40 @@
             "created_at": "2026-11-24T17:01:08Z"
           },
           {
-            "id": 7138559796,
+            "id": 7244725680,
             "user": {
               "id": 167124277,
               "login": "cert-manager-prow[bot]",
               "type": "Bot"
             },
-            "created_at": "2026-11-24T17:01:08Z"
+            "created_at": "2026-11-28T19:40:52Z"
           }
         ]
       },
       "/repositories/92313258/pulls/9650/comments?per_page=100": {
-        "etag": "\"0892e0d47d494c580e223b52394ac673c93e466f5256de56df90c1f6477b982b\"",
+        "etag": "\"1a831ac7692b6bd5eba1e6dd457964fe4c192c73e19e1245ee087a08561a2b44\"",
         "next": "",
         "value": []
       },
       "/repositories/92313258/pulls/9650/reviews?per_page=100": {
-        "etag": "\"0892e0d47d494c580e223b52394ac673c93e466f5256de56df90c1f6477b982b\"",
+        "etag": "W/\"9df8cbfaf180afab98a059bf8911b5c60cec811043b22a5413a40046a871e8bf\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 6099793710,
+            "user": {
+              "id": 1142578,
+              "login": "erikgb",
+              "type": "User"
+            },
+            "submitted_at": "2026-11-28T19:40:40Z",
+            "state": "COMMENTED"
+          }
+        ]
       }
     }
   },
@@ -75,13 +90,28 @@
     },
     "created_at": "2026-11-24T17:00:56Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
       "review_comments": true
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "6099793710",
+        "actor": {
+          "id": 1142578,
+          "login": "erikgb",
+          "type": "User"
+        },
+        "occurred_at": "2026-11-28T19:40:40Z",
+        "state": "COMMENTED"
+      }
+    ],
     "issue_comments": [
       {
         "id": "7138559675",
@@ -93,13 +123,13 @@
         "occurred_at": "2026-11-24T17:01:08Z"
       },
       {
-        "id": "7138559796",
+        "id": "7244725680",
         "actor": {
           "id": 167124277,
           "login": "cert-manager-prow[bot]",
           "type": "Bot"
         },
-        "occurred_at": "2026-11-24T17:01:08Z"
+        "occurred_at": "2026-11-28T19:40:52Z"
       }
     ],
     "review_comments": []
