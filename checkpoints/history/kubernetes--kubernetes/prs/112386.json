@@ -16,6 +16,14 @@
     "merged_at": "2022-09-12T14:01:37Z"
   },
   "state": {
+    "tracked_prs": {
+      "112386": {
+        "id": 1053000984,
+        "updated_at": "2022-09-12T14:01:39Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -160,6 +168,11 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/112386/comments?per_page=100": {
+        "etag": "\"9527bba4748c6ac1462e6991a013f55e2848f09b1cf17962fd79f44390d3d258\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/112386/reviews?per_page=100": {
         "etag": "\"00256eedd8fca1a54ccb5cc9b4b60a0bf563cac46ee3e9168277a9f5ef89e011\"",
         "next": "",
@@ -168,18 +181,155 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1053000984,
+    "author": {
+      "id": 50987400,
+      "login": "Shubham82",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-09-12T09:02:42Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1243431055",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T09:02:50Z"
+      },
+      {
+        "id": "1243437955",
+        "actor": {
+          "id": 50987400,
+          "login": "Shubham82",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T09:08:28Z"
+      },
+      {
+        "id": "1243441904",
+        "actor": {
+          "id": 50987400,
+          "login": "Shubham82",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T09:11:41Z"
+      },
+      {
+        "id": "1243458559",
+        "actor": {
+          "id": 50987400,
+          "login": "Shubham82",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T09:25:00Z"
+      },
+      {
+        "id": "1243462231",
+        "actor": {
+          "id": 50987400,
+          "login": "Shubham82",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T09:27:58Z"
+      },
+      {
+        "id": "1243552981",
+        "actor": {
+          "id": 7001223,
+          "login": "enj",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T10:44:29Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1243554096",
+        "actor": {
+          "id": 7001223,
+          "login": "enj",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T10:45:31Z"
+      },
+      {
+        "id": "1243562167",
+        "actor": {
+          "id": 7001223,
+          "login": "enj",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T10:53:23Z"
+      },
+      {
+        "id": "1243651647",
+        "actor": {
+          "id": 50987400,
+          "login": "Shubham82",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T12:14:50Z"
+      },
+      {
+        "review_commands": [
+          "approve"
+        ],
+        "id": "1243654961",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T12:17:35Z"
+      },
+      {
+        "id": "1243655490",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T12:18:05Z"
+      },
+      {
+        "id": "1243657972",
+        "actor": {
+          "id": 7001223,
+          "login": "enj",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T12:20:16Z"
+      },
+      {
+        "id": "1243693871",
+        "actor": {
+          "id": 50987400,
+          "login": "Shubham82",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T12:49:58Z"
+      },
+      {
+        "id": "1243726400",
+        "actor": {
+          "id": 50987400,
+          "login": "Shubham82",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-12T13:15:56Z"
+      }
+    ],
+    "review_comments": []
   }
 }

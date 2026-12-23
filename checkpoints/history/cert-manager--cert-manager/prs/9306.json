@@ -1,8 +1,8 @@
 {
-  "generation": 4,
-  "observed_at": "2026-11-06T11:32:32Z",
+  "generation": 6,
+  "observed_at": "2026-12-21T19:46:31Z",
   "pr": {
-    "updated_at": "2026-09-30T12:05:41Z",
+    "updated_at": "2026-12-17T18:31:48Z",
     "id": 4471730586,
     "number": 9306,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-09-08T07:45:07Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-12-10T07:25:40Z"
   },
   "state": {
     "tracked_prs": {
       "9306": {
         "id": 4471730586,
-        "updated_at": "2026-09-30T12:05:41Z",
-        "checked_at": "2026-11-06T11:32:32Z",
-        "state": "open"
+        "updated_at": "2026-12-17T18:31:48Z",
+        "checked_at": "2026-12-21T19:46:31Z",
+        "state": "closed"
       }
     },
     "repository_id": 92313258,
@@ -31,7 +31,7 @@
     "repository": "cert-manager/cert-manager",
     "pages": {
       "/repositories/92313258/issues/9306/comments?per_page=100": {
-        "etag": "W/\"5a2b31df9908436ee4e0c8c0f7e6a19f1afab9ceaab33eb7adc87ba508699b31\"",
+        "etag": "W/\"89a526445f6729cfd9c48962944d825e50b9b5f271b7c155fae0c3c385d465d6\"",
         "next": "",
         "value": [
           {
@@ -108,11 +108,50 @@
               "type": "Bot"
             },
             "created_at": "2026-09-30T11:56:57Z"
+          },
+          {
+            "id": 7563947837,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "created_at": "2026-12-09T19:57:49Z"
+          },
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 7577160611,
+            "user": {
+              "id": 978965,
+              "login": "wallrj",
+              "type": "User"
+            },
+            "created_at": "2026-12-10T06:18:04Z"
+          },
+          {
+            "id": 7599695384,
+            "user": {
+              "id": 188351318,
+              "login": "wallrj-cyberark",
+              "type": "User"
+            },
+            "created_at": "2026-12-10T20:36:53Z"
+          },
+          {
+            "id": 7816566974,
+            "user": {
+              "id": 188351318,
+              "login": "wallrj-cyberark",
+              "type": "User"
+            },
+            "created_at": "2026-12-17T18:31:48Z"
           }
         ]
       },
       "/repositories/92313258/pulls/9306/comments?per_page=100": {
-        "etag": "W/\"45aab00690c95f481dda518ea2a692e6ab8911c51bbdfaab2aaf2f2f0c224175\"",
+        "etag": "W/\"cda1c580f8b0c7a2688074309c1ffe353abe37bcbd0c2c565bbfa06dc63bd0e2\"",
         "next": "",
         "value": [
           {
@@ -190,7 +229,7 @@
         ]
       },
       "/repositories/92313258/pulls/9306/reviews?per_page=100": {
-        "etag": "W/\"eade4ae895413eb5d5665547da4c983fc6a2c337f70a08e84d0ca70ec89a8219\"",
+        "etag": "W/\"9f98347f3790f1554975b867aadd248d8253ddfae4940e0a58a7feba0e1a0513\"",
         "next": "",
         "value": [
           {
@@ -306,7 +345,7 @@
     },
     "created_at": "2026-09-08T07:45:07Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
@@ -489,6 +528,45 @@
           "type": "Bot"
         },
         "occurred_at": "2026-09-30T11:56:57Z"
+      },
+      {
+        "id": "7563947837",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-09T19:57:49Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "7577160611",
+        "actor": {
+          "id": 978965,
+          "login": "wallrj",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-10T06:18:04Z"
+      },
+      {
+        "id": "7599695384",
+        "actor": {
+          "id": 188351318,
+          "login": "wallrj-cyberark",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-10T20:36:53Z"
+      },
+      {
+        "id": "7816566974",
+        "actor": {
+          "id": 188351318,
+          "login": "wallrj-cyberark",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-17T18:31:48Z"
       }
     ],
     "review_comments": [
