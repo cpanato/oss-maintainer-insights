@@ -1,0 +1,233 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2022-11-16T18:49:31Z",
+    "id": 1040357102,
+    "number": 112112,
+    "user": {
+      "id": 351783,
+      "login": "alexzielenski",
+      "type": "User"
+    },
+    "created_at": "2022-08-30T01:37:30Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2022-09-02T23:34:34Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "112112": {
+        "id": 1040357102,
+        "updated_at": "2022-11-16T18:49:31Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/112112/comments?per_page=100": {
+        "etag": "W/\"aaed0aebe076bcbfa5d016edd0eaed5412fd328e60b07e4f93271648a4ce64fb\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 1231878389,
+            "user": {
+              "id": 7691399,
+              "login": "Jefftree",
+              "type": "User"
+            },
+            "created_at": "2022-08-30T16:11:26Z"
+          },
+          {
+            "review_commands": [
+              "approve"
+            ],
+            "id": 1235799341,
+            "user": {
+              "id": 8225098,
+              "login": "deads2k",
+              "type": "User"
+            },
+            "created_at": "2022-09-02T18:36:12Z"
+          },
+          {
+            "id": 1235799662,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-09-02T18:36:43Z"
+          },
+          {
+            "id": 1235816080,
+            "user": {
+              "id": 7691399,
+              "login": "Jefftree",
+              "type": "User"
+            },
+            "created_at": "2022-09-02T19:01:39Z"
+          },
+          {
+            "id": 1235926522,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2022-09-02T22:00:07Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/112112/comments?per_page=100": {
+        "etag": "W/\"f1c12a27e66107ddac8c8dfed14dbda8624d35e92197fee06e189ea6217fe0d3\"",
+        "next": "",
+        "value": [
+          {
+            "id": 958539819,
+            "user": {
+              "id": 7691399,
+              "login": "Jefftree",
+              "type": "User"
+            },
+            "created_at": "2022-08-30T14:14:32Z"
+          },
+          {
+            "id": 958539856,
+            "user": {
+              "id": 7691399,
+              "login": "Jefftree",
+              "type": "User"
+            },
+            "created_at": "2022-08-30T14:14:34Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/112112/reviews?per_page=100": {
+        "etag": "W/\"e9d6317e742554d6f6d156b2aa71f1ec7b1f0c7bd490ba5000527508ab24f336\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1090405785,
+            "user": {
+              "id": 7691399,
+              "login": "Jefftree",
+              "type": "User"
+            },
+            "submitted_at": "2022-08-30T14:14:43Z",
+            "state": "COMMENTED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 1040357102,
+    "author": {
+      "id": 351783,
+      "login": "alexzielenski",
+      "type": "User"
+    },
+    "created_at": "2022-08-30T01:37:30Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1090405785",
+        "actor": {
+          "id": 7691399,
+          "login": "Jefftree",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-30T14:14:43Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1231878389",
+        "actor": {
+          "id": 7691399,
+          "login": "Jefftree",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-30T16:11:26Z"
+      },
+      {
+        "review_commands": [
+          "approve"
+        ],
+        "id": "1235799341",
+        "actor": {
+          "id": 8225098,
+          "login": "deads2k",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-02T18:36:12Z"
+      },
+      {
+        "id": "1235799662",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-02T18:36:43Z"
+      },
+      {
+        "id": "1235816080",
+        "actor": {
+          "id": 7691399,
+          "login": "Jefftree",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-02T19:01:39Z"
+      },
+      {
+        "id": "1235926522",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-02T22:00:07Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "958539819",
+        "actor": {
+          "id": 7691399,
+          "login": "Jefftree",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-30T14:14:32Z"
+      },
+      {
+        "id": "958539856",
+        "actor": {
+          "id": 7691399,
+          "login": "Jefftree",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-30T14:14:34Z"
+      }
+    ]
+  }
+}
