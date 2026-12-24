@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-24T10:56:50Z",
+  "attempted_at": "2026-12-24T15:14:52Z",
   "entries": [
-    {
-      "repository": "sigstore/cosign",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "kubernetes/kubernetes",
       "status": "pending",
@@ -28,33 +23,14 @@
         },
         "enumerated_prs": 2400,
         "eligible_prs": 2249,
-        "covered_prs": 1880,
+        "covered_prs": 2179,
         "enumeration_complete": true
       }
     },
     {
       "repository": "prometheus/prometheus",
-      "status": "updated",
-      "requests": 19,
-      "progress": {
-        "population": {
-          "inspected_prs": 1000,
-          "human_authored_prs": 815,
-          "bot_authored_prs": 119,
-          "draft_prs": 46,
-          "missing_author_prs": 0,
-          "outside_window_prs": 20,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-24T23:38:08.000Z",
-          "end": "2026-12-23T23:38:08.000Z"
-        },
-        "enumerated_prs": 1000,
-        "eligible_prs": 934,
-        "covered_prs": 934,
-        "enumeration_complete": true
-      }
+      "status": "fresh",
+      "requests": 0
     },
     {
       "repository": "helm/helm",
@@ -68,9 +44,8 @@
     },
     {
       "repository": "argoproj/argo-cd",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 175,
       "progress": {
         "population": {
           "inspected_prs": 1700,
@@ -87,7 +62,7 @@
         },
         "enumerated_prs": 1700,
         "eligible_prs": 1601,
-        "covered_prs": 1543,
+        "covered_prs": 1601,
         "enumeration_complete": true
       }
     },
@@ -108,6 +83,11 @@
     },
     {
       "repository": "ossf/allstar",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "sigstore/cosign",
       "status": "fresh",
       "requests": 0
     }
