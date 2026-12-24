@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 400,
-    "human_authored_prs": 275,
+    "human_authored_prs": 278,
     "bot_authored_prs": 93,
     "draft_prs": 10,
     "missing_author_prs": 0,
-    "outside_window_prs": 22,
+    "outside_window_prs": 19,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 226,
-    "reused_prs": 142,
-    "events_checked_since": "2026-12-16T01:44:13Z",
+    "refreshed_prs": 337,
+    "reused_prs": 34,
+    "events_checked_since": "2026-12-17T02:57:35Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-24T07:38:05Z",
-    "newest_created_at": "2026-12-22T22:25:50Z"
+    "oldest_created_at": "2026-09-25T16:07:52Z",
+    "newest_created_at": "2026-12-23T14:39:20Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,55 +28,55 @@
       "full_name": "helm/helm"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-22T22:43:34.000Z",
+    "collected_at": "2026-12-23T23:42:03.000Z",
     "window": {
-      "start": "2026-09-23T22:43:34.000Z",
-      "end": "2026-12-22T22:43:34.000Z"
+      "start": "2026-09-24T23:42:03.000Z",
+      "end": "2026-12-23T23:42:03.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 238,
+      "bot_events": 253,
       "missing_event_actors": 0,
-      "self_events": 401
+      "self_events": 406
     },
     "creation_cohort": {
-      "eligible_prs": 368,
+      "eligible_prs": 371,
       "coverage": "complete_for_sample",
-      "authors": 143,
+      "authors": 144,
       "outcomes": {
-        "open": 224,
-        "closed_unmerged": 29,
+        "open": 225,
+        "closed_unmerged": 31,
         "merged": 115
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 279,
-        "prow_command_units": 83
+        "github_review_units": 277,
+        "prow_command_units": 81
       },
-      "eligible_prs": 368,
-      "covered_prs": 368,
+      "eligible_prs": 371,
+      "covered_prs": 371,
       "coverage": "complete_for_sample",
-      "review_units": 279,
-      "participants": 27,
+      "review_units": 277,
+      "participants": 25,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 97,
-            "prow_command_units": 83
+            "github_review_units": 95,
+            "prow_command_units": 81
           },
           "actor": {
             "id": 104113,
             "login": "TerryHowe",
             "type": "User"
           },
-          "review_units": 97
+          "review_units": 95
         },
         {
           "sources": {
-            "github_review_units": 57,
+            "github_review_units": 61,
             "prow_command_units": 0
           },
           "actor": {
@@ -84,11 +84,11 @@
             "login": "Sun-Wukhan",
             "type": "User"
           },
-          "review_units": 57
+          "review_units": 61
         },
         {
           "sources": {
-            "github_review_units": 36,
+            "github_review_units": 37,
             "prow_command_units": 0
           },
           "actor": {
@@ -96,19 +96,7 @@
             "login": "gjenkins8",
             "type": "User"
           },
-          "review_units": 36
-        },
-        {
-          "sources": {
-            "github_review_units": 17,
-            "prow_command_units": 0
-          },
-          "actor": {
-            "id": 681087,
-            "login": "banjoh",
-            "type": "User"
-          },
-          "review_units": 17
+          "review_units": 37
         },
         {
           "sources": {
@@ -121,6 +109,18 @@
             "type": "User"
           },
           "review_units": 17
+        },
+        {
+          "sources": {
+            "github_review_units": 15,
+            "prow_command_units": 0
+          },
+          "actor": {
+            "id": 681087,
+            "login": "banjoh",
+            "type": "User"
+          },
+          "review_units": 15
         },
         {
           "sources": {
@@ -193,18 +193,6 @@
             "type": "User"
           },
           "review_units": 3
-        },
-        {
-          "sources": {
-            "github_review_units": 2,
-            "prow_command_units": 0
-          },
-          "actor": {
-            "id": 4745505,
-            "login": "ridloabelian",
-            "type": "User"
-          },
-          "review_units": 2
         },
         {
           "sources": {
@@ -344,18 +332,6 @@
             "prow_command_units": 0
           },
           "actor": {
-            "id": 45639458,
-            "login": "lukaszszafranski",
-            "type": "User"
-          },
-          "review_units": 1
-        },
-        {
-          "sources": {
-            "github_review_units": 1,
-            "prow_command_units": 0
-          },
-          "actor": {
             "id": 94439249,
             "login": "AlirezaAsgarian",
             "type": "User"
@@ -392,34 +368,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.34767025089605735,
+        "value": 0.34296028880866425,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 368,
-      "covered_prs": 368,
+      "eligible_prs": 371,
+      "covered_prs": 371,
       "coverage": "complete_for_sample",
-      "responded_prs": 246,
-      "unanswered_prs": 122,
+      "responded_prs": 247,
+      "unanswered_prs": 124,
       "median_ms": {
-        "value": 50796500,
+        "value": 50762000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 400,
-    "selected": 368,
-    "eligible_on_page": 368,
+    "selected": 371,
+    "eligible_on_page": 371,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 683,
+  "requests": 117,
   "rate": {
-    "remaining": 995,
+    "remaining": 3083,
     "limit": 5000,
-    "resetAt": 1797981952000
+    "resetAt": 1798087344000
   },
   "failures": [],
   "complete": true

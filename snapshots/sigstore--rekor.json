@@ -2,22 +2,22 @@
   "population": {
     "inspected_prs": 200,
     "human_authored_prs": 45,
-    "bot_authored_prs": 96,
+    "bot_authored_prs": 104,
     "draft_prs": 0,
     "missing_author_prs": 0,
-    "outside_window_prs": 59,
+    "outside_window_prs": 51,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 7,
-    "reused_prs": 134,
-    "events_checked_since": "2026-12-16T01:33:50Z",
+    "refreshed_prs": 149,
+    "reused_prs": 0,
+    "events_checked_since": "2026-12-23T23:52:15Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
     "oldest_created_at": "2026-09-28T11:32:16Z",
-    "newest_created_at": "2026-12-22T10:04:47Z"
+    "newest_created_at": "2026-12-23T11:33:09Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,10 +28,10 @@
       "full_name": "sigstore/rekor"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-22T22:32:58.000Z",
+    "collected_at": "2026-12-23T23:52:15.000Z",
     "window": {
-      "start": "2026-09-23T22:32:58.000Z",
-      "end": "2026-12-22T22:32:58.000Z"
+      "start": "2026-09-24T23:52:15.000Z",
+      "end": "2026-12-23T23:52:15.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
@@ -42,12 +42,12 @@
       "self_events": 15
     },
     "creation_cohort": {
-      "eligible_prs": 141,
+      "eligible_prs": 149,
       "coverage": "complete_for_sample",
       "authors": 10,
       "outcomes": {
-        "open": 3,
-        "closed_unmerged": 8,
+        "open": 10,
+        "closed_unmerged": 9,
         "merged": 130
       }
     },
@@ -56,8 +56,8 @@
         "github_review_units": 136,
         "prow_command_units": 0
       },
-      "eligible_prs": 141,
-      "covered_prs": 141,
+      "eligible_prs": 149,
+      "covered_prs": 149,
       "coverage": "complete_for_sample",
       "review_units": 136,
       "participants": 7,
@@ -157,11 +157,11 @@
       }
     },
     "first_response": {
-      "eligible_prs": 141,
-      "covered_prs": 141,
+      "eligible_prs": 149,
+      "covered_prs": 149,
       "coverage": "complete_for_sample",
       "responded_prs": 133,
-      "unanswered_prs": 8,
+      "unanswered_prs": 16,
       "median_ms": {
         "value": 5056000,
         "status": "available"
@@ -170,16 +170,16 @@
   },
   "selection": {
     "listed": 200,
-    "selected": 141,
-    "eligible_on_page": 141,
+    "selected": 149,
+    "eligible_on_page": 149,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 24,
+  "requests": 450,
   "rate": {
-    "remaining": 3839,
+    "remaining": 1257,
     "limit": 5000,
-    "resetAt": 1797981952000
+    "resetAt": 1798087344000
   },
   "failures": [],
   "complete": true
