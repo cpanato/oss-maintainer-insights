@@ -16,6 +16,14 @@
     "merged_at": "2022-08-01T02:26:35Z"
   },
   "state": {
+    "tracked_prs": {
+      "111587": {
+        "id": 1013028713,
+        "updated_at": "2022-08-13T18:50:38Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -107,6 +115,11 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/111587/comments?per_page=100": {
+        "etag": "\"f3724cda22945910e44a7e6c790a92ab2ae43da8430678866b9f201b49bc9850\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/111587/reviews?per_page=100": {
         "etag": "\"4bd804f9f370dce066971fa6079e754772312794eea826f3922472a23449e34d\"",
         "next": "",
@@ -115,18 +128,102 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1013028713,
+    "author": {
+      "id": 9372594,
+      "login": "ialidzhikov",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-07-31T13:35:24Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1200426899",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-31T13:35:32Z"
+      },
+      {
+        "id": "1200426906",
+        "actor": {
+          "id": 9372594,
+          "login": "ialidzhikov",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-31T13:35:34Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1200430759",
+        "actor": {
+          "id": 23304,
+          "login": "dims",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-31T13:58:52Z"
+      },
+      {
+        "review_commands": [
+          "approve"
+        ],
+        "id": "1200547345",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T00:35:33Z"
+      },
+      {
+        "id": "1200547668",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T00:36:15Z"
+      },
+      {
+        "id": "1200573415",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T01:26:36Z"
+      },
+      {
+        "id": "1200613567",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T02:26:01Z"
+      },
+      {
+        "id": "1203175152",
+        "actor": {
+          "id": 3780986,
+          "login": "fedebongio",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-02T20:20:11Z"
+      }
+    ],
+    "review_comments": []
   }
 }
