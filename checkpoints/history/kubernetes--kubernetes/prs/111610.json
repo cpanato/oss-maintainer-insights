@@ -1,0 +1,213 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2022-08-02T20:21:11Z",
+    "id": 1014185553,
+    "number": 111610,
+    "user": {
+      "id": 523590,
+      "login": "jpbetz",
+      "type": "User"
+    },
+    "created_at": "2022-08-01T18:12:00Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2022-08-01T23:18:35Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "111610": {
+        "id": 1014185553,
+        "updated_at": "2022-08-02T20:21:11Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/111610/comments?per_page=100": {
+        "etag": "W/\"3bf2973f12482bccaac8a8e119bb75d3ff2f2e4e132b2e96337afebc667b7776\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1201744159,
+            "user": {
+              "id": 647318,
+              "login": "lavalamp",
+              "type": "User"
+            },
+            "created_at": "2022-08-01T21:31:08Z"
+          },
+          {
+            "id": 1201744640,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-08-01T21:31:44Z"
+          },
+          {
+            "id": 1203175951,
+            "user": {
+              "id": 3780986,
+              "login": "fedebongio",
+              "type": "User"
+            },
+            "created_at": "2022-08-02T20:21:08Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/111610/comments?per_page=100": {
+        "etag": "W/\"bb54ee1ba7d5a10a6e4d68397a0187ba10fab5443d1dfb84089e4c7c8d41d0c5\"",
+        "next": "",
+        "value": [
+          {
+            "id": 934791020,
+            "user": {
+              "id": 647318,
+              "login": "lavalamp",
+              "type": "User"
+            },
+            "created_at": "2022-08-01T18:13:00Z"
+          },
+          {
+            "id": 934821343,
+            "user": {
+              "id": 523590,
+              "login": "jpbetz",
+              "type": "User"
+            },
+            "created_at": "2022-08-01T18:53:18Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/111610/reviews?per_page=100": {
+        "etag": "W/\"8cabc7d23e80c5fc9254d54f28bbcd962ecb6103056e8af8061ed5cb0c51468c\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1057678747,
+            "user": {
+              "id": 647318,
+              "login": "lavalamp",
+              "type": "User"
+            },
+            "submitted_at": "2022-08-01T18:13:00Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 1057721190,
+            "user": {
+              "id": 523590,
+              "login": "jpbetz",
+              "type": "User"
+            },
+            "submitted_at": "2022-08-01T18:53:19Z",
+            "state": "COMMENTED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 1014185553,
+    "author": {
+      "id": 523590,
+      "login": "jpbetz",
+      "type": "User"
+    },
+    "created_at": "2022-08-01T18:12:00Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "1057678747",
+        "actor": {
+          "id": 647318,
+          "login": "lavalamp",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T18:13:00Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "1057721190",
+        "actor": {
+          "id": 523590,
+          "login": "jpbetz",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T18:53:19Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1201744159",
+        "actor": {
+          "id": 647318,
+          "login": "lavalamp",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T21:31:08Z"
+      },
+      {
+        "id": "1201744640",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T21:31:44Z"
+      },
+      {
+        "id": "1203175951",
+        "actor": {
+          "id": 3780986,
+          "login": "fedebongio",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-02T20:21:08Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "934791020",
+        "actor": {
+          "id": 647318,
+          "login": "lavalamp",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T18:13:00Z"
+      },
+      {
+        "id": "934821343",
+        "actor": {
+          "id": 523590,
+          "login": "jpbetz",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-01T18:53:18Z"
+      }
+    ]
+  }
+}
