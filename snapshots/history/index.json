@@ -1,32 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-24T03:59:44Z",
+  "attempted_at": "2026-12-24T11:05:45Z",
   "entries": [
-    {
-      "repository": "argoproj/argo-helm",
-      "status": "pending",
-      "reason": "budget",
-      "requests": 300,
-      "progress": {
-        "population": {
-          "inspected_prs": 801,
-          "human_authored_prs": 356,
-          "bot_authored_prs": 386,
-          "draft_prs": 58,
-          "missing_author_prs": 1,
-          "outside_window_prs": 0,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-22T19:46:31Z",
-          "end": "2026-12-21T19:46:31Z"
-        },
-        "enumerated_prs": 801,
-        "eligible_prs": 742,
-        "covered_prs": 742,
-        "enumeration_complete": false
-      }
-    },
     {
       "repository": "sigstore/rekor",
       "status": "pending",
@@ -34,9 +9,9 @@
       "requests": 300,
       "progress": {
         "population": {
-          "inspected_prs": 1499,
-          "human_authored_prs": 330,
-          "bot_authored_prs": 1159,
+          "inspected_prs": 1599,
+          "human_authored_prs": 359,
+          "bot_authored_prs": 1230,
           "draft_prs": 10,
           "missing_author_prs": 0,
           "outside_window_prs": 0,
@@ -46,9 +21,9 @@
           "start": "2026-09-21T01:25:59Z",
           "end": "2026-12-20T01:25:59Z"
         },
-        "enumerated_prs": 1499,
-        "eligible_prs": 1489,
-        "covered_prs": 1489,
+        "enumerated_prs": 1599,
+        "eligible_prs": 1589,
+        "covered_prs": 1589,
         "enumeration_complete": false
       }
     },
@@ -59,9 +34,9 @@
       "requests": 300,
       "progress": {
         "population": {
-          "inspected_prs": 2723,
-          "human_authored_prs": 1207,
-          "bot_authored_prs": 1473,
+          "inspected_prs": 2823,
+          "human_authored_prs": 1265,
+          "bot_authored_prs": 1515,
           "draft_prs": 38,
           "missing_author_prs": 5,
           "outside_window_prs": 0,
@@ -71,28 +46,47 @@
           "start": "2026-09-18T10:44:18Z",
           "end": "2026-12-17T10:44:18Z"
         },
-        "enumerated_prs": 2723,
-        "eligible_prs": 2680,
-        "covered_prs": 2680,
+        "enumerated_prs": 2823,
+        "eligible_prs": 2780,
+        "covered_prs": 2780,
         "enumeration_complete": false
       }
     },
     {
       "repository": "ossf/allstar",
-      "status": "fresh",
-      "requests": 0
+      "status": "updated",
+      "requests": 126,
+      "progress": {
+        "population": {
+          "inspected_prs": 758,
+          "human_authored_prs": 273,
+          "bot_authored_prs": 470,
+          "draft_prs": 1,
+          "missing_author_prs": 14,
+          "outside_window_prs": 0,
+          "after_observation_prs": 0
+        },
+        "window": {
+          "start": "2026-09-25T11:05:45Z",
+          "end": "2026-12-24T11:05:45Z"
+        },
+        "enumerated_prs": 758,
+        "eligible_prs": 743,
+        "covered_prs": 743,
+        "enumeration_complete": true
+      }
     },
     {
       "repository": "sigstore/cosign",
       "status": "pending",
-      "reason": "rate_limit",
-      "requests": 111,
+      "reason": "budget",
+      "requests": 300,
       "progress": {
         "population": {
-          "inspected_prs": 2155,
-          "human_authored_prs": 914,
-          "bot_authored_prs": 1196,
-          "draft_prs": 44,
+          "inspected_prs": 2257,
+          "human_authored_prs": 967,
+          "bot_authored_prs": 1242,
+          "draft_prs": 47,
           "missing_author_prs": 1,
           "outside_window_prs": 0,
           "after_observation_prs": 0
@@ -101,21 +95,21 @@
           "start": "2026-09-19T13:05:48Z",
           "end": "2026-12-18T13:05:48Z"
         },
-        "enumerated_prs": 2155,
-        "eligible_prs": 2110,
-        "covered_prs": 2110,
+        "enumerated_prs": 2257,
+        "eligible_prs": 2209,
+        "covered_prs": 2209,
         "enumeration_complete": false
       }
     },
     {
       "repository": "kubernetes/kubernetes",
       "status": "pending",
-      "reason": "rate_limit",
-      "requests": 1,
+      "reason": "budget",
+      "requests": 300,
       "progress": {
         "population": {
-          "inspected_prs": 22046,
-          "human_authored_prs": 21311,
+          "inspected_prs": 22145,
+          "human_authored_prs": 21410,
           "bot_authored_prs": 0,
           "draft_prs": 716,
           "missing_author_prs": 9,
@@ -126,9 +120,9 @@
           "start": "2026-07-16T15:12:29Z",
           "end": "2026-10-14T15:12:29Z"
         },
-        "enumerated_prs": 22046,
-        "eligible_prs": 21311,
-        "covered_prs": 21311,
+        "enumerated_prs": 22145,
+        "eligible_prs": 21410,
+        "covered_prs": 21410,
         "enumeration_complete": false
       }
     },
@@ -159,9 +153,9 @@
     },
     {
       "repository": "helm/helm",
-      "status": "pending",
-      "reason": "rate_limit",
-      "requests": 1,
+      "status": "unavailable",
+      "reason": "invalid_response",
+      "requests": 2,
       "progress": {
         "population": {
           "inspected_prs": 4316,
@@ -185,14 +179,14 @@
     {
       "repository": "cert-manager/cert-manager",
       "status": "pending",
-      "reason": "rate_limit",
-      "requests": 1,
+      "reason": "budget",
+      "requests": 300,
       "progress": {
         "population": {
-          "inspected_prs": 708,
-          "human_authored_prs": 372,
-          "bot_authored_prs": 323,
-          "draft_prs": 13,
+          "inspected_prs": 808,
+          "human_authored_prs": 417,
+          "bot_authored_prs": 377,
+          "draft_prs": 14,
           "missing_author_prs": 0,
           "outside_window_prs": 0,
           "after_observation_prs": 0
@@ -201,9 +195,9 @@
           "start": "2026-09-22T19:46:31Z",
           "end": "2026-12-21T19:46:31Z"
         },
-        "enumerated_prs": 708,
-        "eligible_prs": 695,
-        "covered_prs": 695,
+        "enumerated_prs": 808,
+        "eligible_prs": 794,
+        "covered_prs": 794,
         "enumeration_complete": false
       }
     },
@@ -229,6 +223,31 @@
         "enumerated_prs": 15222,
         "eligible_prs": 14673,
         "covered_prs": 14673,
+        "enumeration_complete": false
+      }
+    },
+    {
+      "repository": "argoproj/argo-helm",
+      "status": "pending",
+      "reason": "budget",
+      "requests": 300,
+      "progress": {
+        "population": {
+          "inspected_prs": 902,
+          "human_authored_prs": 399,
+          "bot_authored_prs": 442,
+          "draft_prs": 60,
+          "missing_author_prs": 1,
+          "outside_window_prs": 0,
+          "after_observation_prs": 0
+        },
+        "window": {
+          "start": "2026-09-22T19:46:31Z",
+          "end": "2026-12-21T19:46:31Z"
+        },
+        "enumerated_prs": 902,
+        "eligible_prs": 841,
+        "covered_prs": 841,
         "enumeration_complete": false
       }
     }

@@ -16,26 +16,134 @@
     "merged_at": "2022-08-24T05:34:01Z"
   },
   "state": {
+    "tracked_prs": {
+      "111974": {
+        "id": 1034204628,
+        "updated_at": "2022-11-26T22:51:52Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
-    "pages": {}
+    "pages": {
+      "/repositories/20580498/issues/111974/comments?per_page=100": {
+        "etag": "W/\"5330b2ba7750365ded13b6c78358cef38eacf4a5b5356b5c8f4d5ea8d433f7a0\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1224086110,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-08-23T13:34:35Z"
+          },
+          {
+            "id": 1224086202,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-08-23T13:34:38Z"
+          },
+          {
+            "id": 1224086480,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-08-23T13:34:51Z"
+          },
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 1225133003,
+            "user": {
+              "id": 2010320,
+              "login": "pacoxu",
+              "type": "User"
+            },
+            "created_at": "2022-08-24T03:20:13Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/111974/comments?per_page=100": {
+        "etag": "\"38c246d1401a26ced2a635b26957f4799fd25dd92ac3eda2a838859d8e7b93f2\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/111974/reviews?per_page=100": {
+        "etag": "\"38c246d1401a26ced2a635b26957f4799fd25dd92ac3eda2a838859d8e7b93f2\"",
+        "next": "",
+        "value": []
+      }
+    }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1034204628,
+    "author": {
+      "id": 980082,
+      "login": "liggitt",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-08-23T13:34:31Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1224086110",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-23T13:34:35Z"
+      },
+      {
+        "id": "1224086202",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-23T13:34:38Z"
+      },
+      {
+        "id": "1224086480",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-23T13:34:51Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1225133003",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2022-08-24T03:20:13Z"
+      }
+    ],
+    "review_comments": []
   }
 }
