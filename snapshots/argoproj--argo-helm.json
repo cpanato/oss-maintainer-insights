@@ -1,22 +1,22 @@
 {
   "population": {
     "inspected_prs": 200,
-    "human_authored_prs": 86,
-    "bot_authored_prs": 73,
-    "draft_prs": 31,
+    "human_authored_prs": 84,
+    "bot_authored_prs": 72,
+    "draft_prs": 32,
     "missing_author_prs": 0,
-    "outside_window_prs": 10,
+    "outside_window_prs": 12,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 159,
-    "reused_prs": 0,
+    "refreshed_prs": 3,
+    "reused_prs": 153,
     "events_checked_since": "2026-12-23T23:52:15Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-25T02:35:56Z",
+    "oldest_created_at": "2026-09-26T09:04:36Z",
     "newest_created_at": "2026-12-23T19:06:51Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
@@ -28,10 +28,10 @@
       "full_name": "argoproj/argo-helm"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-23T23:52:15.000Z",
+    "collected_at": "2026-12-25T03:27:55.000Z",
     "window": {
-      "start": "2026-09-24T23:52:15.000Z",
-      "end": "2026-12-23T23:52:15.000Z"
+      "start": "2026-09-26T03:27:55.000Z",
+      "end": "2026-12-25T03:27:55.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
@@ -42,29 +42,29 @@
       "self_events": 98
     },
     "creation_cohort": {
-      "eligible_prs": 159,
+      "eligible_prs": 156,
       "coverage": "complete_for_sample",
-      "authors": 37,
+      "authors": 35,
       "outcomes": {
-        "open": 3,
+        "open": 2,
         "closed_unmerged": 5,
-        "merged": 151
+        "merged": 149
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 315,
+        "github_review_units": 311,
         "prow_command_units": 0
       },
-      "eligible_prs": 159,
-      "covered_prs": 159,
+      "eligible_prs": 156,
+      "covered_prs": 156,
       "coverage": "complete_for_sample",
-      "review_units": 315,
+      "review_units": 311,
       "participants": 13,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 130,
+            "github_review_units": 128,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,11 +72,11 @@
             "login": "tico24",
             "type": "User"
           },
-          "review_units": 130
+          "review_units": 128
         },
         {
           "sources": {
-            "github_review_units": 78,
+            "github_review_units": 77,
             "prow_command_units": 0
           },
           "actor": {
@@ -84,7 +84,7 @@
             "login": "jmeridth",
             "type": "User"
           },
-          "review_units": 78
+          "review_units": 77
         },
         {
           "sources": {
@@ -112,7 +112,7 @@
         },
         {
           "sources": {
-            "github_review_units": 22,
+            "github_review_units": 21,
             "prow_command_units": 0
           },
           "actor": {
@@ -120,7 +120,7 @@
             "login": "yu-croco",
             "type": "User"
           },
-          "review_units": 22
+          "review_units": 21
         },
         {
           "sources": {
@@ -224,34 +224,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.4126984126984127,
+        "value": 0.4115755627009646,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 159,
-      "covered_prs": 159,
+      "eligible_prs": 156,
+      "covered_prs": 156,
       "coverage": "complete_for_sample",
-      "responded_prs": 156,
-      "unanswered_prs": 3,
+      "responded_prs": 154,
+      "unanswered_prs": 2,
       "median_ms": {
-        "value": 38441000,
+        "value": 36282000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 200,
-    "selected": 159,
-    "eligible_on_page": 159,
+    "selected": 156,
+    "eligible_on_page": 156,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 480,
+  "requests": 12,
   "rate": {
-    "remaining": 1705,
+    "remaining": 3840,
     "limit": 5000,
-    "resetAt": 1798087344000
+    "resetAt": 1798172502000
   },
   "failures": [],
   "complete": true

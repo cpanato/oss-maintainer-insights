@@ -16,26 +16,214 @@
     "merged_at": "2022-07-29T16:59:23Z"
   },
   "state": {
+    "tracked_prs": {
+      "111454": {
+        "id": 1009278380,
+        "updated_at": "2022-07-29T16:59:25Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
-    "pages": {}
+    "pages": {
+      "/repositories/20580498/issues/111454/comments?per_page=100": {
+        "etag": "W/\"53e2818514a5f06159b28c5775aecc0f03f675e8e1c208ef6ee1bcd35c747a49\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1196347357,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-07-27T07:10:38Z"
+          },
+          {
+            "id": 1197745519,
+            "user": {
+              "id": 41496192,
+              "login": "yuxiaobo96",
+              "type": "User"
+            },
+            "created_at": "2022-07-28T07:01:36Z"
+          },
+          {
+            "id": 1198386447,
+            "user": {
+              "id": 71780948,
+              "login": "leilajal",
+              "type": "User"
+            },
+            "created_at": "2022-07-28T16:40:57Z"
+          },
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 1198794975,
+            "user": {
+              "id": 11087727,
+              "login": "yxxhero",
+              "type": "User"
+            },
+            "created_at": "2022-07-29T01:38:01Z"
+          },
+          {
+            "id": 1198957022,
+            "user": {
+              "id": 38995829,
+              "login": "HecarimV",
+              "type": "User"
+            },
+            "created_at": "2022-07-29T07:16:36Z"
+          },
+          {
+            "id": 1199282057,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-07-29T13:23:58Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1199577887,
+            "user": {
+              "id": 647318,
+              "login": "lavalamp",
+              "type": "User"
+            },
+            "created_at": "2022-07-29T15:45:10Z"
+          },
+          {
+            "id": 1199579309,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-07-29T15:45:44Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/111454/comments?per_page=100": {
+        "etag": "\"ea91e706067d1200ba6f949ade7daedfe6bfe849217a62984d053a41eaa4457d\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/111454/reviews?per_page=100": {
+        "etag": "\"ea91e706067d1200ba6f949ade7daedfe6bfe849217a62984d053a41eaa4457d\"",
+        "next": "",
+        "value": []
+      }
+    }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 1009278380,
+    "author": {
+      "id": 38995829,
+      "login": "HecarimV",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-07-27T07:10:28Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1196347357",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-27T07:10:38Z"
+      },
+      {
+        "id": "1197745519",
+        "actor": {
+          "id": 41496192,
+          "login": "yuxiaobo96",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-28T07:01:36Z"
+      },
+      {
+        "id": "1198386447",
+        "actor": {
+          "id": 71780948,
+          "login": "leilajal",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-28T16:40:57Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1198794975",
+        "actor": {
+          "id": 11087727,
+          "login": "yxxhero",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-29T01:38:01Z"
+      },
+      {
+        "id": "1198957022",
+        "actor": {
+          "id": 38995829,
+          "login": "HecarimV",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-29T07:16:36Z"
+      },
+      {
+        "id": "1199282057",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-29T13:23:58Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1199577887",
+        "actor": {
+          "id": 647318,
+          "login": "lavalamp",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-29T15:45:10Z"
+      },
+      {
+        "id": "1199579309",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-29T15:45:44Z"
+      }
+    ],
+    "review_comments": []
   }
 }
