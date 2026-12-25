@@ -1,32 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-25T09:46:35Z",
+  "attempted_at": "2026-12-25T11:04:43Z",
   "entries": [
-    {
-      "repository": "argoproj/argo-cd",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 486,
-      "progress": {
-        "population": {
-          "inspected_prs": 1700,
-          "human_authored_prs": 940,
-          "bot_authored_prs": 668,
-          "draft_prs": 36,
-          "missing_author_prs": 0,
-          "outside_window_prs": 56,
-          "after_observation_prs": 0
-        },
-        "window": {
-          "start": "2026-09-26T03:23:30.000Z",
-          "end": "2026-12-25T03:23:30.000Z"
-        },
-        "enumerated_prs": 1700,
-        "eligible_prs": 1608,
-        "covered_prs": 1508,
-        "enumeration_complete": true
-      }
-    },
     {
       "repository": "argoproj/argo-helm",
       "status": "fresh",
@@ -56,7 +31,7 @@
       "repository": "kubernetes/kubernetes",
       "status": "pending",
       "reason": "partial",
-      "requests": 1,
+      "requests": 900,
       "progress": {
         "population": {
           "inspected_prs": 2400,
@@ -73,15 +48,14 @@
         },
         "enumerated_prs": 2400,
         "eligible_prs": 2251,
-        "covered_prs": 1380,
+        "covered_prs": 1680,
         "enumeration_complete": true
       }
     },
     {
       "repository": "prometheus/prometheus",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 1,
+      "status": "updated",
+      "requests": 729,
       "progress": {
         "population": {
           "inspected_prs": 1000,
@@ -98,7 +72,7 @@
         },
         "enumerated_prs": 1000,
         "eligible_prs": 932,
-        "covered_prs": 689,
+        "covered_prs": 932,
         "enumeration_complete": true
       }
     },
@@ -111,6 +85,30 @@
       "repository": "cert-manager/cert-manager",
       "status": "fresh",
       "requests": 0
+    },
+    {
+      "repository": "argoproj/argo-cd",
+      "status": "updated",
+      "requests": 299,
+      "progress": {
+        "population": {
+          "inspected_prs": 1700,
+          "human_authored_prs": 940,
+          "bot_authored_prs": 668,
+          "draft_prs": 36,
+          "missing_author_prs": 0,
+          "outside_window_prs": 56,
+          "after_observation_prs": 0
+        },
+        "window": {
+          "start": "2026-09-26T03:23:30.000Z",
+          "end": "2026-12-25T03:23:30.000Z"
+        },
+        "enumerated_prs": 1700,
+        "eligible_prs": 1608,
+        "covered_prs": 1608,
+        "enumeration_complete": true
+      }
     }
   ]
 }
