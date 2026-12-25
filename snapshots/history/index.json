@@ -1,32 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-25T03:40:53Z",
+  "attempted_at": "2026-12-25T09:49:02Z",
   "entries": [
-    {
-      "repository": "kubernetes/kubernetes",
-      "status": "pending",
-      "reason": "budget",
-      "requests": 300,
-      "progress": {
-        "population": {
-          "inspected_prs": 22486,
-          "human_authored_prs": 21750,
-          "bot_authored_prs": 0,
-          "draft_prs": 717,
-          "missing_author_prs": 9,
-          "outside_window_prs": 0,
-          "after_observation_prs": 10
-        },
-        "window": {
-          "start": "2026-07-16T15:12:29Z",
-          "end": "2026-10-14T15:12:29Z"
-        },
-        "enumerated_prs": 22486,
-        "eligible_prs": 21750,
-        "covered_prs": 21750,
-        "enumeration_complete": false
-      }
-    },
     {
       "repository": "prometheus/prometheus",
       "status": "unavailable",
@@ -54,9 +29,9 @@
     },
     {
       "repository": "helm/helm",
-      "status": "unavailable",
-      "reason": "invalid_response",
-      "requests": 2,
+      "status": "pending",
+      "reason": "rate_limit",
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 4316,
@@ -80,8 +55,8 @@
     {
       "repository": "cert-manager/cert-manager",
       "status": "pending",
-      "reason": "budget",
-      "requests": 300,
+      "reason": "rate_limit",
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 1110,
@@ -131,7 +106,7 @@
       "repository": "argoproj/argo-helm",
       "status": "pending",
       "reason": "rate_limit",
-      "requests": 23,
+      "requests": 1,
       "progress": {
         "population": {
           "inspected_prs": 1116,
@@ -229,6 +204,31 @@
         "enumerated_prs": 2558,
         "eligible_prs": 2506,
         "covered_prs": 2506,
+        "enumeration_complete": false
+      }
+    },
+    {
+      "repository": "kubernetes/kubernetes",
+      "status": "pending",
+      "reason": "rate_limit",
+      "requests": 1,
+      "progress": {
+        "population": {
+          "inspected_prs": 22486,
+          "human_authored_prs": 21750,
+          "bot_authored_prs": 0,
+          "draft_prs": 717,
+          "missing_author_prs": 9,
+          "outside_window_prs": 0,
+          "after_observation_prs": 10
+        },
+        "window": {
+          "start": "2026-07-16T15:12:29Z",
+          "end": "2026-10-14T15:12:29Z"
+        },
+        "enumerated_prs": 22486,
+        "eligible_prs": 21750,
+        "covered_prs": 21750,
         "enumeration_complete": false
       }
     }
