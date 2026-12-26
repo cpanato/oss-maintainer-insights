@@ -16,12 +16,76 @@
     "merged_at": null
   },
   "state": {
+    "tracked_prs": {
+      "110898": {
+        "id": 984473974,
+        "updated_at": "2022-07-04T08:40:57Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
     "pages": {
+      "/repositories/20580498/issues/110898/comments?per_page=100": {
+        "etag": "W/\"ef9a3953180d96878ad631b0f8770265d2221f9e43821098e02932abb63c7eec\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1171883184,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-07-01T03:11:50Z"
+          },
+          {
+            "id": 1171883261,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-07-01T03:11:58Z"
+          },
+          {
+            "id": 1171884397,
+            "user": {
+              "id": 48784001,
+              "login": "Xunzhuo",
+              "type": "User"
+            },
+            "created_at": "2022-07-01T03:14:01Z"
+          },
+          {
+            "id": 1173520931,
+            "user": {
+              "id": 48784001,
+              "login": "Xunzhuo",
+              "type": "User"
+            },
+            "created_at": "2022-07-04T08:33:04Z"
+          },
+          {
+            "id": 1173522334,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-07-04T08:34:18Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/110898/comments?per_page=100": {
+        "etag": "\"127bc3790e535a4dadb20a899ca2213ede8418dbad8380fca39509c2a03cd694\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/110898/reviews?per_page=100": {
         "etag": "\"92227b212fea06f31a279d76557d981bce9cd6750d60ae7a35dee47df287b4aa\"",
         "next": "",
@@ -30,18 +94,68 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 984473974,
+    "author": {
+      "id": 48784001,
+      "login": "Xunzhuo",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-07-01T03:11:42Z",
+    "draft": false,
+    "outcome": "closed_unmerged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1171883184",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-01T03:11:50Z"
+      },
+      {
+        "id": "1171883261",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-01T03:11:58Z"
+      },
+      {
+        "id": "1171884397",
+        "actor": {
+          "id": 48784001,
+          "login": "Xunzhuo",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-01T03:14:01Z"
+      },
+      {
+        "id": "1173520931",
+        "actor": {
+          "id": 48784001,
+          "login": "Xunzhuo",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-04T08:33:04Z"
+      },
+      {
+        "id": "1173522334",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-07-04T08:34:18Z"
+      }
+    ],
+    "review_comments": []
   }
 }
