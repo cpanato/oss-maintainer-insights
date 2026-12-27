@@ -16,12 +16,112 @@
     "merged_at": null
   },
   "state": {
+    "tracked_prs": {
+      "110452": {
+        "id": 961450358,
+        "updated_at": "2022-11-12T02:01:48Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
     "pages": {
+      "/repositories/20580498/issues/110452/comments?per_page=100": {
+        "etag": "W/\"1fd97dd7d78af907be25e1fab0c46f76577d488c4d936d30fd268c12a14123a9\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1149721506,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-06-08T10:07:07Z"
+          },
+          {
+            "id": 1149723034,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-06-08T10:08:34Z"
+          },
+          {
+            "id": 1150179293,
+            "user": {
+              "id": 1330683,
+              "login": "endocrimes",
+              "type": "User"
+            },
+            "created_at": "2022-06-08T17:11:02Z"
+          },
+          {
+            "id": 1154539647,
+            "user": {
+              "id": 15087620,
+              "login": "lzhecheng",
+              "type": "User"
+            },
+            "created_at": "2022-06-13T23:15:23Z"
+          },
+          {
+            "id": 1155838760,
+            "user": {
+              "id": 9950081,
+              "login": "SergeyKanzhelev",
+              "type": "User"
+            },
+            "created_at": "2022-06-15T00:24:57Z"
+          },
+          {
+            "id": 1244766247,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2022-09-13T01:07:58Z"
+          },
+          {
+            "id": 1276913242,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2022-10-13T01:31:33Z"
+          },
+          {
+            "id": 1312314168,
+            "user": {
+              "id": 53270907,
+              "login": "k8s-triage-robot",
+              "type": "User"
+            },
+            "created_at": "2022-11-12T02:01:42Z"
+          },
+          {
+            "id": 1312314192,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-11-12T02:01:47Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/110452/comments?per_page=100": {
+        "etag": "\"20c85c106e02197e30aebadad5a9cb78ccb77a6c5c0d26c6243fc58a513cf0be\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/110452/reviews?per_page=100": {
         "etag": "\"c5ffc4d9e6d0ea4d60fc59e4ca0aadb9b1ffd234b4f217a9dc0f34daf6e090a5\"",
         "next": "",
@@ -30,18 +130,104 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 961450358,
+    "author": {
+      "id": 15087620,
+      "login": "lzhecheng",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-06-08T10:06:59Z",
+    "draft": false,
+    "outcome": "closed_unmerged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [],
+    "issue_comments": [
+      {
+        "id": "1149721506",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-08T10:07:07Z"
+      },
+      {
+        "id": "1149723034",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-08T10:08:34Z"
+      },
+      {
+        "id": "1150179293",
+        "actor": {
+          "id": 1330683,
+          "login": "endocrimes",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-08T17:11:02Z"
+      },
+      {
+        "id": "1154539647",
+        "actor": {
+          "id": 15087620,
+          "login": "lzhecheng",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-13T23:15:23Z"
+      },
+      {
+        "id": "1155838760",
+        "actor": {
+          "id": 9950081,
+          "login": "SergeyKanzhelev",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-15T00:24:57Z"
+      },
+      {
+        "id": "1244766247",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-09-13T01:07:58Z"
+      },
+      {
+        "id": "1276913242",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-10-13T01:31:33Z"
+      },
+      {
+        "id": "1312314168",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-12T02:01:42Z"
+      },
+      {
+        "id": "1312314192",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-11-12T02:01:47Z"
+      }
+    ],
+    "review_comments": []
   }
 }

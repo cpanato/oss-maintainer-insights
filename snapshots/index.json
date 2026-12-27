@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-26T20:27:13Z",
+  "attempted_at": "2026-12-27T00:00:52Z",
   "entries": [
-    {
-      "repository": "prometheus/prometheus",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "helm/helm",
       "status": "fresh",
@@ -49,9 +44,8 @@
     },
     {
       "repository": "kubernetes/kubernetes",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 181,
       "progress": {
         "population": {
           "inspected_prs": 2400,
@@ -68,9 +62,14 @@
         },
         "enumerated_prs": 2400,
         "eligible_prs": 2262,
-        "covered_prs": 2202,
+        "covered_prs": 2262,
         "enumeration_complete": true
       }
+    },
+    {
+      "repository": "prometheus/prometheus",
+      "status": "fresh",
+      "requests": 0
     }
   ]
 }
