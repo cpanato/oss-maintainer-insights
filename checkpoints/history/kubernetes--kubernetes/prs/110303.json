@@ -16,6 +16,14 @@
     "merged_at": "2022-06-02T19:11:51Z"
   },
   "state": {
+    "tracked_prs": {
+      "110303": {
+        "id": 951786242,
+        "updated_at": "2022-06-03T00:56:41Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -130,6 +138,21 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/110303/comments?per_page=100": {
+        "etag": "W/\"5a8653b444c272c8f9eb847421dca4c8e5156f2112572fc5b2f564e194ecfc80\"",
+        "next": "",
+        "value": [
+          {
+            "id": 885482640,
+            "user": {
+              "id": 22076,
+              "login": "pohly",
+              "type": "User"
+            },
+            "created_at": "2022-05-31T10:40:30Z"
+          }
+        ]
+      },
       "/repositories/20580498/pulls/110303/reviews?per_page=100": {
         "etag": "W/\"0714d6d485e9538bd792a603a5d14b8996aa849b7d9a02a0101cc90ccc4521e0\"",
         "next": "",
@@ -162,18 +185,159 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 951786242,
+    "author": {
+      "id": 5717967,
+      "login": "hunknownz",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-05-31T10:25:08Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "990225384",
+        "actor": {
+          "id": 22076,
+          "login": "pohly",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-31T10:40:30Z",
+        "state": "COMMENTED"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "990445874",
+        "actor": {
+          "id": 22076,
+          "login": "pohly",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-31T13:24:23Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1141953569",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-31T10:25:16Z"
+      },
+      {
+        "id": "1141953585",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-31T10:25:17Z"
+      },
+      {
+        "id": "1141953797",
+        "actor": {
+          "id": 5717967,
+          "login": "hunknownz",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-31T10:25:32Z"
+      },
+      {
+        "id": "1142149328",
+        "actor": {
+          "id": 5717967,
+          "login": "hunknownz",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-31T13:38:46Z"
+      },
+      {
+        "id": "1144858954",
+        "actor": {
+          "id": 5717967,
+          "login": "hunknownz",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-02T13:22:01Z"
+      },
+      {
+        "id": "1145049411",
+        "actor": {
+          "id": 18291632,
+          "login": "marosset",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-02T16:10:14Z"
+      },
+      {
+        "id": "1145152114",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-02T17:56:44Z"
+      },
+      {
+        "id": "1145155977",
+        "actor": {
+          "id": 18291632,
+          "login": "marosset",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-02T18:01:04Z"
+      },
+      {
+        "review_commands": [
+          "approve"
+        ],
+        "id": "1145157265",
+        "actor": {
+          "id": 18291632,
+          "login": "marosset",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-02T18:02:29Z"
+      },
+      {
+        "id": "1145157866",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-02T18:03:04Z"
+      },
+      {
+        "id": "1145481971",
+        "actor": {
+          "id": 5717967,
+          "login": "hunknownz",
+          "type": "User"
+        },
+        "occurred_at": "2022-06-03T00:56:41Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "885482640",
+        "actor": {
+          "id": 22076,
+          "login": "pohly",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-31T10:40:30Z"
+      }
+    ]
   }
 }
