@@ -1,9 +1,9 @@
 {
   "population": {
-    "inspected_prs": 4073,
-    "human_authored_prs": 2260,
-    "bot_authored_prs": 1754,
-    "draft_prs": 54,
+    "inspected_prs": 4128,
+    "human_authored_prs": 2303,
+    "bot_authored_prs": 1768,
+    "draft_prs": 52,
     "missing_author_prs": 5,
     "outside_window_prs": 0,
     "after_observation_prs": 0
@@ -14,35 +14,35 @@
     "id": 302670797,
     "full_name": "ossf/scorecard"
   },
-  "collected_at": "2026-11-24T05:06:20Z",
+  "collected_at": "2026-12-17T10:44:18Z",
   "window": {
-    "start": "2026-08-26T05:06:20Z",
-    "end": "2026-11-24T05:06:20Z"
+    "start": "2026-09-18T10:44:18Z",
+    "end": "2026-12-17T10:44:18Z"
   },
   "progress": {
     "population": {
-      "inspected_prs": 4073,
-      "human_authored_prs": 2260,
-      "bot_authored_prs": 1754,
-      "draft_prs": 54,
+      "inspected_prs": 4128,
+      "human_authored_prs": 2303,
+      "bot_authored_prs": 1768,
+      "draft_prs": 52,
       "missing_author_prs": 5,
       "outside_window_prs": 0,
       "after_observation_prs": 0
     },
     "window": {
-      "start": "2026-08-26T05:06:20Z",
-      "end": "2026-11-24T05:06:20Z"
+      "start": "2026-09-18T10:44:18Z",
+      "end": "2026-12-17T10:44:18Z"
     },
-    "enumerated_prs": 4073,
-    "eligible_prs": 4014,
-    "covered_prs": 4014,
+    "enumerated_prs": 4128,
+    "eligible_prs": 4071,
+    "covered_prs": 4071,
     "enumeration_complete": true
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 4014,
+    "refreshed_prs": 4071,
     "reused_prs": 0,
-    "events_checked_since": "2026-11-24T05:06:20Z",
+    "events_checked_since": "2026-12-17T10:44:18Z",
     "reconciliation_interval_days": 7
   },
   "months": [
@@ -54,131 +54,43 @@
         "full_name": "ossf/scorecard"
       },
       "mode": "historical",
-      "collected_at": "2026-11-24T05:06:20Z",
+      "collected_at": "2026-12-17T10:44:18Z",
       "window": {
-        "start": "2026-08-26T05:06:20Z",
-        "end": "2026-09-01T00:00:00Z"
-      },
-      "exclusions": {
-        "draft_prs": 0,
-        "bot_authors": 0,
-        "missing_authors": 0,
-        "bot_events": 7530,
-        "missing_event_actors": 2,
-        "self_events": 7380
-      },
-      "creation_cohort": {
-        "eligible_prs": 6,
-        "coverage": "complete_for_window",
-        "authors": 4,
-        "outcomes": {
-          "open": 4,
-          "closed_unmerged": 2,
-          "merged": 0
-        }
-      },
-      "review_activity": {
-        "sources": {
-          "github_review_units": 2,
-          "prow_command_units": 0
-        },
-        "eligible_prs": 4014,
-        "covered_prs": 4014,
-        "coverage": "complete_for_window",
-        "review_units": 2,
-        "participants": 2,
-        "distribution": [
-          {
-            "sources": {
-              "github_review_units": 1,
-              "prow_command_units": 0
-            },
-            "actor": {
-              "id": 170531907,
-              "login": "CAOShurong",
-              "type": "User"
-            },
-            "review_units": 1
-          },
-          {
-            "sources": {
-              "github_review_units": 1,
-              "prow_command_units": 0
-            },
-            "actor": {
-              "id": 185926987,
-              "login": "noqt",
-              "type": "User"
-            },
-            "review_units": 1
-          }
-        ],
-        "concentration_80": {
-          "value": 2,
-          "status": "available"
-        },
-        "largest_reviewer_share": {
-          "value": 0.5,
-          "status": "available"
-        }
-      },
-      "first_response": {
-        "eligible_prs": 6,
-        "covered_prs": 6,
-        "coverage": "complete_for_window",
-        "responded_prs": 3,
-        "unanswered_prs": 3,
-        "median_ms": {
-          "value": null,
-          "status": "insufficient_data"
-        }
-      }
-    },
-    {
-      "schema_version": 1,
-      "methodology_version": "1.2.0",
-      "repository": {
-        "id": 302670797,
-        "full_name": "ossf/scorecard"
-      },
-      "mode": "historical",
-      "collected_at": "2026-11-24T05:06:20Z",
-      "window": {
-        "start": "2026-09-01T00:00:00Z",
+        "start": "2026-09-18T10:44:18Z",
         "end": "2026-10-01T00:00:00Z"
       },
       "exclusions": {
         "draft_prs": 0,
         "bot_authors": 0,
         "missing_authors": 0,
-        "bot_events": 7530,
+        "bot_events": 7623,
         "missing_event_actors": 2,
-        "self_events": 7380
+        "self_events": 7433
       },
       "creation_cohort": {
-        "eligible_prs": 39,
+        "eligible_prs": 12,
         "coverage": "complete_for_window",
-        "authors": 19,
+        "authors": 7,
         "outcomes": {
-          "open": 12,
-          "closed_unmerged": 17,
-          "merged": 10
+          "open": 5,
+          "closed_unmerged": 2,
+          "merged": 5
         }
       },
       "review_activity": {
         "sources": {
-          "github_review_units": 20,
+          "github_review_units": 10,
           "prow_command_units": 0
         },
-        "eligible_prs": 4014,
-        "covered_prs": 4014,
+        "eligible_prs": 4071,
+        "covered_prs": 4071,
         "coverage": "complete_for_window",
-        "review_units": 20,
-        "participants": 7,
+        "review_units": 10,
+        "participants": 4,
         "distribution": [
           {
             "sources": {
-              "github_review_units": 8,
+              "github_review_units": 7,
               "prow_command_units": 0
             },
             "actor": {
@@ -186,52 +98,16 @@
               "login": "justaugustus",
               "type": "User"
             },
-            "review_units": 8
+            "review_units": 7
           },
           {
             "sources": {
-              "github_review_units": 6,
-              "prow_command_units": 0
-            },
-            "actor": {
-              "id": 119035493,
-              "login": "bilaldeveloper4312",
-              "type": "User"
-            },
-            "review_units": 6
-          },
-          {
-            "sources": {
-              "github_review_units": 2,
+              "github_review_units": 1,
               "prow_command_units": 0
             },
             "actor": {
               "id": 771387,
               "login": "jeffmendoza",
-              "type": "User"
-            },
-            "review_units": 2
-          },
-          {
-            "sources": {
-              "github_review_units": 1,
-              "prow_command_units": 0
-            },
-            "actor": {
-              "id": 6064089,
-              "login": "spencerschrock",
-              "type": "User"
-            },
-            "review_units": 1
-          },
-          {
-            "sources": {
-              "github_review_units": 1,
-              "prow_command_units": 0
-            },
-            "actor": {
-              "id": 8219709,
-              "login": "kamphaus",
               "type": "User"
             },
             "review_units": 1
@@ -262,22 +138,22 @@
           }
         ],
         "concentration_80": {
-          "value": 3,
+          "value": 2,
           "status": "available"
         },
         "largest_reviewer_share": {
-          "value": 0.4,
+          "value": 0.7,
           "status": "available"
         }
       },
       "first_response": {
-        "eligible_prs": 39,
-        "covered_prs": 39,
+        "eligible_prs": 12,
+        "covered_prs": 12,
         "coverage": "complete_for_window",
-        "responded_prs": 23,
-        "unanswered_prs": 16,
+        "responded_prs": 8,
+        "unanswered_prs": 4,
         "median_ms": {
-          "value": 408050000,
+          "value": 460958500,
           "status": "available"
         }
       }
@@ -290,7 +166,7 @@
         "full_name": "ossf/scorecard"
       },
       "mode": "historical",
-      "collected_at": "2026-11-24T05:06:20Z",
+      "collected_at": "2026-12-17T10:44:18Z",
       "window": {
         "start": "2026-10-01T00:00:00Z",
         "end": "2026-11-01T00:00:00Z"
@@ -299,34 +175,34 @@
         "draft_prs": 0,
         "bot_authors": 0,
         "missing_authors": 0,
-        "bot_events": 7530,
+        "bot_events": 7623,
         "missing_event_actors": 2,
-        "self_events": 7380
+        "self_events": 7433
       },
       "creation_cohort": {
-        "eligible_prs": 99,
+        "eligible_prs": 100,
         "coverage": "complete_for_window",
         "authors": 24,
         "outcomes": {
-          "open": 23,
+          "open": 24,
           "closed_unmerged": 28,
           "merged": 48
         }
       },
       "review_activity": {
         "sources": {
-          "github_review_units": 32,
+          "github_review_units": 33,
           "prow_command_units": 0
         },
-        "eligible_prs": 4014,
-        "covered_prs": 4014,
+        "eligible_prs": 4071,
+        "covered_prs": 4071,
         "coverage": "complete_for_window",
-        "review_units": 32,
+        "review_units": 33,
         "participants": 4,
         "distribution": [
           {
             "sources": {
-              "github_review_units": 26,
+              "github_review_units": 27,
               "prow_command_units": 0
             },
             "actor": {
@@ -334,7 +210,7 @@
               "login": "justaugustus",
               "type": "User"
             },
-            "review_units": 26
+            "review_units": 27
           },
           {
             "sources": {
@@ -378,16 +254,16 @@
           "status": "available"
         },
         "largest_reviewer_share": {
-          "value": 0.8125,
+          "value": 0.8181818181818182,
           "status": "available"
         }
       },
       "first_response": {
-        "eligible_prs": 99,
-        "covered_prs": 99,
+        "eligible_prs": 100,
+        "covered_prs": 100,
         "coverage": "complete_for_window",
-        "responded_prs": 37,
-        "unanswered_prs": 62,
+        "responded_prs": 39,
+        "unanswered_prs": 61,
         "median_ms": {
           "value": 43827000,
           "status": "available"
@@ -402,39 +278,39 @@
         "full_name": "ossf/scorecard"
       },
       "mode": "historical",
-      "collected_at": "2026-11-24T05:06:20Z",
+      "collected_at": "2026-12-17T10:44:18Z",
       "window": {
         "start": "2026-11-01T00:00:00Z",
-        "end": "2026-11-24T05:06:20Z"
+        "end": "2026-12-01T00:00:00Z"
       },
       "exclusions": {
         "draft_prs": 0,
         "bot_authors": 0,
         "missing_authors": 0,
-        "bot_events": 7530,
+        "bot_events": 7623,
         "missing_event_actors": 2,
-        "self_events": 7380
+        "self_events": 7433
       },
       "creation_cohort": {
-        "eligible_prs": 64,
+        "eligible_prs": 86,
         "coverage": "complete_for_window",
-        "authors": 16,
+        "authors": 24,
         "outcomes": {
-          "open": 23,
-          "closed_unmerged": 4,
-          "merged": 37
+          "open": 36,
+          "closed_unmerged": 12,
+          "merged": 38
         }
       },
       "review_activity": {
         "sources": {
-          "github_review_units": 31,
+          "github_review_units": 39,
           "prow_command_units": 0
         },
-        "eligible_prs": 4014,
-        "covered_prs": 4014,
+        "eligible_prs": 4071,
+        "covered_prs": 4071,
         "coverage": "complete_for_window",
-        "review_units": 31,
-        "participants": 4,
+        "review_units": 39,
+        "participants": 5,
         "distribution": [
           {
             "sources": {
@@ -450,7 +326,7 @@
           },
           {
             "sources": {
-              "github_review_units": 2,
+              "github_review_units": 9,
               "prow_command_units": 0
             },
             "actor": {
@@ -458,7 +334,7 @@
               "login": "Jean-Regis-M",
               "type": "User"
             },
-            "review_units": 2
+            "review_units": 9
           },
           {
             "sources": {
@@ -478,6 +354,18 @@
               "prow_command_units": 0
             },
             "actor": {
+              "id": 16526901,
+              "login": "davydmaker",
+              "type": "User"
+            },
+            "review_units": 1
+          },
+          {
+            "sources": {
+              "github_review_units": 1,
+              "prow_command_units": 0
+            },
+            "actor": {
               "id": 58187735,
               "login": "friedrichwilken",
               "type": "User"
@@ -486,22 +374,122 @@
           }
         ],
         "concentration_80": {
-          "value": 1,
+          "value": 2,
           "status": "available"
         },
         "largest_reviewer_share": {
-          "value": 0.8709677419354839,
+          "value": 0.6923076923076923,
           "status": "available"
         }
       },
       "first_response": {
-        "eligible_prs": 64,
-        "covered_prs": 64,
+        "eligible_prs": 86,
+        "covered_prs": 86,
         "coverage": "complete_for_window",
-        "responded_prs": 23,
-        "unanswered_prs": 41,
+        "responded_prs": 36,
+        "unanswered_prs": 50,
         "median_ms": {
-          "value": 91589000,
+          "value": 252026500,
+          "status": "available"
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "methodology_version": "1.2.0",
+      "repository": {
+        "id": 302670797,
+        "full_name": "ossf/scorecard"
+      },
+      "mode": "historical",
+      "collected_at": "2026-12-17T10:44:18Z",
+      "window": {
+        "start": "2026-12-01T00:00:00Z",
+        "end": "2026-12-17T10:44:18Z"
+      },
+      "exclusions": {
+        "draft_prs": 0,
+        "bot_authors": 0,
+        "missing_authors": 0,
+        "bot_events": 7623,
+        "missing_event_actors": 2,
+        "self_events": 7433
+      },
+      "creation_cohort": {
+        "eligible_prs": 30,
+        "coverage": "complete_for_window",
+        "authors": 21,
+        "outcomes": {
+          "open": 23,
+          "closed_unmerged": 5,
+          "merged": 2
+        }
+      },
+      "review_activity": {
+        "sources": {
+          "github_review_units": 18,
+          "prow_command_units": 0
+        },
+        "eligible_prs": 4071,
+        "covered_prs": 4071,
+        "coverage": "complete_for_window",
+        "review_units": 18,
+        "participants": 3,
+        "distribution": [
+          {
+            "sources": {
+              "github_review_units": 13,
+              "prow_command_units": 0
+            },
+            "actor": {
+              "id": 190766850,
+              "login": "Jean-Regis-M",
+              "type": "User"
+            },
+            "review_units": 13
+          },
+          {
+            "sources": {
+              "github_review_units": 3,
+              "prow_command_units": 0
+            },
+            "actor": {
+              "id": 567897,
+              "login": "justaugustus",
+              "type": "User"
+            },
+            "review_units": 3
+          },
+          {
+            "sources": {
+              "github_review_units": 2,
+              "prow_command_units": 0
+            },
+            "actor": {
+              "id": 29629584,
+              "login": "jsibitoye",
+              "type": "User"
+            },
+            "review_units": 2
+          }
+        ],
+        "concentration_80": {
+          "value": 2,
+          "status": "available"
+        },
+        "largest_reviewer_share": {
+          "value": 0.7222222222222222,
+          "status": "available"
+        }
+      },
+      "first_response": {
+        "eligible_prs": 30,
+        "covered_prs": 30,
+        "coverage": "complete_for_window",
+        "responded_prs": 11,
+        "unanswered_prs": 19,
+        "median_ms": {
+          "value": 142660000,
           "status": "available"
         }
       }

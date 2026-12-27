@@ -16,12 +16,85 @@
     "merged_at": "2022-05-13T07:14:00Z"
   },
   "state": {
+    "tracked_prs": {
+      "110022": {
+        "id": 935156806,
+        "updated_at": "2022-05-13T23:35:49Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
     "pages": {
+      "/repositories/20580498/issues/110022/comments?per_page=100": {
+        "etag": "W/\"1a16a9c94a366f1e123adaef16d95148c14ed9a9a91c867a89f04564107b6a98\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1125311624,
+            "user": {
+              "id": 331852,
+              "login": "neolit123",
+              "type": "User"
+            },
+            "created_at": "2022-05-12T18:43:09Z"
+          },
+          {
+            "id": 1125636052,
+            "user": {
+              "id": 2010320,
+              "login": "pacoxu",
+              "type": "User"
+            },
+            "created_at": "2022-05-13T04:06:38Z"
+          },
+          {
+            "id": 1125683580,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-05-13T05:57:47Z"
+          },
+          {
+            "id": 1125714630,
+            "user": {
+              "id": 331852,
+              "login": "neolit123",
+              "type": "User"
+            },
+            "created_at": "2022-05-13T06:51:15Z"
+          },
+          {
+            "id": 1125727338,
+            "user": {
+              "id": 2010320,
+              "login": "pacoxu",
+              "type": "User"
+            },
+            "created_at": "2022-05-13T07:10:21Z"
+          },
+          {
+            "id": 1126576964,
+            "user": {
+              "id": 331852,
+              "login": "neolit123",
+              "type": "User"
+            },
+            "created_at": "2022-05-13T23:28:50Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/110022/comments?per_page=100": {
+        "etag": "\"ee751a35c6cec6f9d758765abf2521fa8290e248260bbcf9cc4b9d809685ca9c\"",
+        "next": "",
+        "value": []
+      },
       "/repositories/20580498/pulls/110022/reviews?per_page=100": {
         "etag": "W/\"9b198ecd5c9c59b5f0ed407c714bbf7eb8946eb57699af3d72c342c4d43205d4\"",
         "next": "",
@@ -44,18 +117,91 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 935156806,
+    "author": {
+      "id": 331852,
+      "login": "neolit123",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-05-12T18:42:41Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "971733144",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-13T05:57:29Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1125311624",
+        "actor": {
+          "id": 331852,
+          "login": "neolit123",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-12T18:43:09Z"
+      },
+      {
+        "id": "1125636052",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-13T04:06:38Z"
+      },
+      {
+        "id": "1125683580",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-13T05:57:47Z"
+      },
+      {
+        "id": "1125714630",
+        "actor": {
+          "id": 331852,
+          "login": "neolit123",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-13T06:51:15Z"
+      },
+      {
+        "id": "1125727338",
+        "actor": {
+          "id": 2010320,
+          "login": "pacoxu",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-13T07:10:21Z"
+      },
+      {
+        "id": "1126576964",
+        "actor": {
+          "id": 331852,
+          "login": "neolit123",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-13T23:28:50Z"
+      }
+    ],
+    "review_comments": []
   }
 }
