@@ -16,26 +16,952 @@
     "merged_at": "2022-05-25T20:35:47Z"
   },
   "state": {
+    "tracked_prs": {
+      "110162": {
+        "id": 943853103,
+        "updated_at": "2022-05-25T20:55:52Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
-    "pages": {}
+    "pages": {
+      "/repositories/20580498/issues/110162/comments?per_page=100": {
+        "etag": "W/\"67330ca760a02abafed8764d044ba86a5d845126a291638abd5641d425f6f043\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1135276776,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T00:42:53Z"
+          },
+          {
+            "id": 1136066714,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T15:20:36Z"
+          },
+          {
+            "id": 1136385406,
+            "user": {
+              "id": 71780948,
+              "login": "leilajal",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T20:11:04Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1136946438,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "created_at": "2022-05-25T08:26:07Z"
+          },
+          {
+            "id": 1136946964,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-05-25T08:26:36Z"
+          },
+          {
+            "id": 1137612321,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-25T17:32:31Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/110162/comments?per_page=100": {
+        "etag": "W/\"7870213b7bf60c511e928d730babf70a3904861cb10a1cf65d402609044e86a5\"",
+        "next": "",
+        "value": [
+          {
+            "id": 880366718,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T11:04:11Z"
+          },
+          {
+            "id": 880391034,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T11:33:36Z"
+          },
+          {
+            "id": 880559611,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T14:07:11Z"
+          },
+          {
+            "id": 880636430,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T15:06:57Z"
+          },
+          {
+            "id": 880647611,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T15:16:37Z"
+          },
+          {
+            "id": 880653347,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T15:21:31Z"
+          },
+          {
+            "id": 880769513,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T17:18:37Z"
+          },
+          {
+            "id": 880774991,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T17:24:56Z"
+          },
+          {
+            "id": 880779292,
+            "user": {
+              "id": 22327577,
+              "login": "dgrisonnet",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T17:29:44Z"
+          },
+          {
+            "id": 880781943,
+            "user": {
+              "id": 22327577,
+              "login": "dgrisonnet",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T17:32:54Z"
+          },
+          {
+            "id": 880784325,
+            "user": {
+              "id": 22327577,
+              "login": "dgrisonnet",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T17:35:38Z"
+          },
+          {
+            "id": 880802600,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T17:56:23Z"
+          },
+          {
+            "id": 880806098,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T18:00:29Z"
+          },
+          {
+            "id": 880807059,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T18:01:24Z"
+          },
+          {
+            "id": 880810377,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T18:05:35Z"
+          },
+          {
+            "id": 880811129,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T18:06:35Z"
+          },
+          {
+            "id": 880821170,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T18:18:13Z"
+          },
+          {
+            "id": 880821823,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-24T18:19:03Z"
+          },
+          {
+            "id": 881367515,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "created_at": "2022-05-25T08:25:15Z"
+          },
+          {
+            "id": 881479930,
+            "user": {
+              "id": 22327577,
+              "login": "dgrisonnet",
+              "type": "User"
+            },
+            "created_at": "2022-05-25T10:15:11Z"
+          },
+          {
+            "id": 881925305,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "created_at": "2022-05-25T17:25:16Z"
+          },
+          {
+            "id": 881948490,
+            "user": {
+              "id": 22327577,
+              "login": "dgrisonnet",
+              "type": "User"
+            },
+            "created_at": "2022-05-25T17:44:34Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/110162/reviews?per_page=100": {
+        "etag": "W/\"d5a8eea93e9ba731a9db4fdf1644b608f8caeddb08d2b6b17303ac5b2767d383\"",
+        "next": "",
+        "value": [
+          {
+            "id": 983015350,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T11:04:11Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983049108,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T11:33:36Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983298553,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T14:07:12Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983412041,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T15:06:57Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983428177,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T15:16:37Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983436243,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T15:21:31Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983599689,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T17:18:37Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983607100,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T17:24:56Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983612944,
+            "user": {
+              "id": 22327577,
+              "login": "dgrisonnet",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T17:35:43Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983644976,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T17:56:23Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983649810,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T18:00:29Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983651179,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T18:01:24Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983655704,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T18:07:10Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983670482,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T18:18:13Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 983671371,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-24T18:19:03Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 984414402,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-25T08:25:15Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 984567308,
+            "user": {
+              "id": 22327577,
+              "login": "dgrisonnet",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-25T10:15:11Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 985209358,
+            "user": {
+              "id": 14296719,
+              "login": "MikeSpreitzer",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-25T17:25:16Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 985240954,
+            "user": {
+              "id": 22327577,
+              "login": "dgrisonnet",
+              "type": "User"
+            },
+            "submitted_at": "2022-05-25T17:44:34Z",
+            "state": "COMMENTED"
+          }
+        ]
+      }
+    }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 943853103,
+    "author": {
+      "id": 14296719,
+      "login": "MikeSpreitzer",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-05-23T02:48:41Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "983015350",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T11:04:11Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983049108",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T11:33:36Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983298553",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T14:07:12Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983412041",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T15:06:57Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983428177",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T15:16:37Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983436243",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T15:21:31Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983599689",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:18:37Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983607100",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:24:56Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983612944",
+        "actor": {
+          "id": 22327577,
+          "login": "dgrisonnet",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:35:43Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983644976",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:56:23Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983649810",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:00:29Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983651179",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:01:24Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983655704",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:07:10Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983670482",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:18:13Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "983671371",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:19:03Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "984414402",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T08:25:15Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "984567308",
+        "actor": {
+          "id": 22327577,
+          "login": "dgrisonnet",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T10:15:11Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "985209358",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T17:25:16Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "985240954",
+        "actor": {
+          "id": 22327577,
+          "login": "dgrisonnet",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T17:44:34Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1135276776",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T00:42:53Z"
+      },
+      {
+        "id": "1136066714",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T15:20:36Z"
+      },
+      {
+        "id": "1136385406",
+        "actor": {
+          "id": 71780948,
+          "login": "leilajal",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T20:11:04Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1136946438",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T08:26:07Z"
+      },
+      {
+        "id": "1136946964",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T08:26:36Z"
+      },
+      {
+        "id": "1137612321",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T17:32:31Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "880366718",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T11:04:11Z"
+      },
+      {
+        "id": "880391034",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T11:33:36Z"
+      },
+      {
+        "id": "880559611",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T14:07:11Z"
+      },
+      {
+        "id": "880636430",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T15:06:57Z"
+      },
+      {
+        "id": "880647611",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T15:16:37Z"
+      },
+      {
+        "id": "880653347",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T15:21:31Z"
+      },
+      {
+        "id": "880769513",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:18:37Z"
+      },
+      {
+        "id": "880774991",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:24:56Z"
+      },
+      {
+        "id": "880779292",
+        "actor": {
+          "id": 22327577,
+          "login": "dgrisonnet",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:29:44Z"
+      },
+      {
+        "id": "880781943",
+        "actor": {
+          "id": 22327577,
+          "login": "dgrisonnet",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:32:54Z"
+      },
+      {
+        "id": "880784325",
+        "actor": {
+          "id": 22327577,
+          "login": "dgrisonnet",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:35:38Z"
+      },
+      {
+        "id": "880802600",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T17:56:23Z"
+      },
+      {
+        "id": "880806098",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:00:29Z"
+      },
+      {
+        "id": "880807059",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:01:24Z"
+      },
+      {
+        "id": "880810377",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:05:35Z"
+      },
+      {
+        "id": "880811129",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:06:35Z"
+      },
+      {
+        "id": "880821170",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:18:13Z"
+      },
+      {
+        "id": "880821823",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-24T18:19:03Z"
+      },
+      {
+        "id": "881367515",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T08:25:15Z"
+      },
+      {
+        "id": "881479930",
+        "actor": {
+          "id": 22327577,
+          "login": "dgrisonnet",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T10:15:11Z"
+      },
+      {
+        "id": "881925305",
+        "actor": {
+          "id": 14296719,
+          "login": "MikeSpreitzer",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T17:25:16Z"
+      },
+      {
+        "id": "881948490",
+        "actor": {
+          "id": 22327577,
+          "login": "dgrisonnet",
+          "type": "User"
+        },
+        "occurred_at": "2022-05-25T17:44:34Z"
+      }
+    ]
   }
 }
