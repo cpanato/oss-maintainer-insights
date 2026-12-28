@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 200,
-    "human_authored_prs": 88,
-    "bot_authored_prs": 77,
+    "human_authored_prs": 87,
+    "bot_authored_prs": 79,
     "draft_prs": 3,
     "missing_author_prs": 0,
-    "outside_window_prs": 32,
+    "outside_window_prs": 31,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 28,
-    "reused_prs": 137,
-    "events_checked_since": "2026-12-21T19:26:04Z",
+    "refreshed_prs": 59,
+    "reused_prs": 107,
+    "events_checked_since": "2026-12-22T22:34:41Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-09-28T16:23:15Z",
-    "newest_created_at": "2026-12-26T07:58:03Z"
+    "oldest_created_at": "2026-10-02T18:01:14Z",
+    "newest_created_at": "2026-12-28T16:24:22Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,10 +28,10 @@
       "full_name": "sigstore/cosign"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-27T14:03:55.000Z",
+    "collected_at": "2026-12-28T22:58:40.000Z",
     "window": {
-      "start": "2026-09-28T14:03:55.000Z",
-      "end": "2026-12-27T14:03:55.000Z"
+      "start": "2026-09-29T22:58:40.000Z",
+      "end": "2026-12-28T22:58:40.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
@@ -39,32 +39,32 @@
       "missing_authors": 0,
       "bot_events": 76,
       "missing_event_actors": 0,
-      "self_events": 63
+      "self_events": 57
     },
     "creation_cohort": {
-      "eligible_prs": 165,
+      "eligible_prs": 166,
       "coverage": "complete_for_sample",
       "authors": 34,
       "outcomes": {
-        "open": 21,
-        "closed_unmerged": 35,
-        "merged": 109
+        "open": 20,
+        "closed_unmerged": 36,
+        "merged": 110
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 135,
+        "github_review_units": 136,
         "prow_command_units": 0
       },
-      "eligible_prs": 165,
-      "covered_prs": 165,
+      "eligible_prs": 166,
+      "covered_prs": 166,
       "coverage": "complete_for_sample",
-      "review_units": 135,
+      "review_units": 136,
       "participants": 7,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 59,
+            "github_review_units": 63,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,7 +72,7 @@
             "login": "cmurphy",
             "type": "User"
           },
-          "review_units": 59
+          "review_units": 63
         },
         {
           "sources": {
@@ -88,7 +88,7 @@
         },
         {
           "sources": {
-            "github_review_units": 17,
+            "github_review_units": 16,
             "prow_command_units": 0
           },
           "actor": {
@@ -96,7 +96,7 @@
             "login": "Hayden-IO",
             "type": "User"
           },
-          "review_units": 17
+          "review_units": 16
         },
         {
           "sources": {
@@ -112,7 +112,7 @@
         },
         {
           "sources": {
-            "github_review_units": 12,
+            "github_review_units": 10,
             "prow_command_units": 0
           },
           "actor": {
@@ -120,7 +120,7 @@
             "login": "bobcallaway",
             "type": "User"
           },
-          "review_units": 12
+          "review_units": 10
         },
         {
           "sources": {
@@ -152,34 +152,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.43703703703703706,
+        "value": 0.4632352941176471,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 165,
-      "covered_prs": 165,
+      "eligible_prs": 166,
+      "covered_prs": 166,
       "coverage": "complete_for_sample",
-      "responded_prs": 138,
-      "unanswered_prs": 27,
+      "responded_prs": 140,
+      "unanswered_prs": 26,
       "median_ms": {
-        "value": 92076000,
+        "value": 81397500,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 200,
-    "selected": 165,
-    "eligible_on_page": 165,
+    "selected": 166,
+    "eligible_on_page": 166,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 87,
+  "requests": 180,
   "rate": {
-    "remaining": 3637,
+    "remaining": 4820,
     "limit": 5000,
-    "resetAt": 1798383428000
+    "resetAt": 1798502274000
   },
   "failures": [],
   "complete": true
