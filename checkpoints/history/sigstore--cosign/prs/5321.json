@@ -1,8 +1,8 @@
 {
-  "generation": 8,
-  "observed_at": "2026-12-18T13:05:48Z",
+  "generation": 9,
+  "observed_at": "2026-12-29T21:37:20Z",
   "pr": {
-    "updated_at": "2026-12-17T17:53:04Z",
+    "updated_at": "2026-12-18T19:45:56Z",
     "id": 5842401666,
     "number": 5321,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-12-15T11:39:23Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-12-18T19:45:56Z"
   },
   "state": {
     "tracked_prs": {
       "5321": {
         "id": 5842401666,
-        "updated_at": "2026-12-17T17:53:04Z",
-        "checked_at": "2026-12-18T13:05:48Z",
-        "state": "open"
+        "updated_at": "2026-12-18T19:45:56Z",
+        "checked_at": "2026-12-29T21:37:20Z",
+        "state": "closed"
       }
     },
     "repository_id": 335952417,
@@ -31,7 +31,7 @@
     "repository": "sigstore/cosign",
     "pages": {
       "/repositories/335952417/issues/5321/comments?per_page=100": {
-        "etag": "W/\"9a50c4b92fdb87d9cd8c2c44acf7dc0cd84f1d2a72c1d506009c62da20a635ec\"",
+        "etag": "W/\"ce70c82cfce9fa81e6975aa32a87a1ff2787a06ae51cbce42d5f5738a2ced881\"",
         "next": "",
         "value": [
           {
@@ -46,7 +46,7 @@
         ]
       },
       "/repositories/335952417/pulls/5321/comments?per_page=100": {
-        "etag": "W/\"4d92fb7583e28e49838d90b4c6b6c7adc5f5192514c98b0f3013dcba503b6151\"",
+        "etag": "W/\"935d2a5dd7cbcdcd2ba376efead3188d8da1516ea467cddf9898f5858a7a4434\"",
         "next": "",
         "value": [
           {
@@ -57,11 +57,20 @@
               "type": "User"
             },
             "created_at": "2026-12-17T17:50:14Z"
+          },
+          {
+            "id": 4978814055,
+            "user": {
+              "id": 309327696,
+              "login": "guabanpi",
+              "type": "User"
+            },
+            "created_at": "2026-12-18T14:36:31Z"
           }
         ]
       },
       "/repositories/335952417/pulls/5321/reviews?per_page=100": {
-        "etag": "W/\"b31e8277365db757d0970020e5b57d82dfdf4c5a23b93b6ad645614fe8b9bc84\"",
+        "etag": "W/\"a46db939ec17b335fbce360dc16679c148c1ff97092fc074048fb4a1476e54b8\"",
         "next": "",
         "value": [
           {
@@ -73,6 +82,26 @@
             },
             "submitted_at": "2026-12-17T17:53:03Z",
             "state": "COMMENTED"
+          },
+          {
+            "id": 6412325328,
+            "user": {
+              "id": 309327696,
+              "login": "guabanpi",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-18T14:36:31Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 6417095661,
+            "user": {
+              "id": 1220710,
+              "login": "cmurphy",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-18T19:45:43Z",
+            "state": "APPROVED"
           }
         ]
       }
@@ -87,7 +116,7 @@
     },
     "created_at": "2026-12-15T11:39:23Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
@@ -103,6 +132,26 @@
         },
         "occurred_at": "2026-12-17T17:53:03Z",
         "state": "COMMENTED"
+      },
+      {
+        "id": "6412325328",
+        "actor": {
+          "id": 309327696,
+          "login": "guabanpi",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-18T14:36:31Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "6417095661",
+        "actor": {
+          "id": 1220710,
+          "login": "cmurphy",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-18T19:45:43Z",
+        "state": "APPROVED"
       }
     ],
     "issue_comments": [
@@ -125,6 +174,15 @@
           "type": "User"
         },
         "occurred_at": "2026-12-17T17:50:14Z"
+      },
+      {
+        "id": "4978814055",
+        "actor": {
+          "id": 309327696,
+          "login": "guabanpi",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-18T14:36:31Z"
       }
     ]
   }

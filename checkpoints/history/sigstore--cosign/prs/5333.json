@@ -1,8 +1,8 @@
 {
-  "generation": 8,
-  "observed_at": "2026-12-18T13:05:48Z",
+  "generation": 9,
+  "observed_at": "2026-12-29T21:37:20Z",
   "pr": {
-    "updated_at": "2026-12-17T12:53:56Z",
+    "updated_at": "2026-12-22T22:25:34Z",
     "id": 5886906522,
     "number": 5333,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-12-17T12:53:55Z",
     "draft": false,
-    "state": "open",
+    "state": "closed",
     "merged_at": null
   },
   "state": {
     "tracked_prs": {
       "5333": {
         "id": 5886906522,
-        "updated_at": "2026-12-17T12:53:56Z",
-        "checked_at": "2026-12-18T13:05:48Z",
-        "state": "open"
+        "updated_at": "2026-12-22T22:25:34Z",
+        "checked_at": "2026-12-29T21:37:20Z",
+        "state": "closed"
       }
     },
     "repository_id": 335952417,
@@ -31,17 +31,36 @@
     "repository": "sigstore/cosign",
     "pages": {
       "/repositories/335952417/issues/5333/comments?per_page=100": {
-        "etag": "\"5eef19779cafd534c191338e872a414935c6670177c39a8ddb1d2f5e7c94f50c\"",
+        "etag": "W/\"ee8fca912873542be99ef4d024232ca2bf33ed225f8c4036912b1cd01b9ed85d\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "id": 7851160612,
+            "user": {
+              "id": 167759,
+              "login": "steiza",
+              "type": "User"
+            },
+            "created_at": "2026-12-18T19:30:21Z"
+          },
+          {
+            "id": 7970036498,
+            "user": {
+              "id": 26206832,
+              "login": "DogukanK",
+              "type": "User"
+            },
+            "created_at": "2026-12-22T22:25:33Z"
+          }
+        ]
       },
       "/repositories/335952417/pulls/5333/comments?per_page=100": {
-        "etag": "\"5eef19779cafd534c191338e872a414935c6670177c39a8ddb1d2f5e7c94f50c\"",
+        "etag": "\"7c7699e02a5aeda589a1589b7264a0d8edf43853fc2c4a70169330ce7ec05304\"",
         "next": "",
         "value": []
       },
       "/repositories/335952417/pulls/5333/reviews?per_page=100": {
-        "etag": "\"5eef19779cafd534c191338e872a414935c6670177c39a8ddb1d2f5e7c94f50c\"",
+        "etag": "\"7c7699e02a5aeda589a1589b7264a0d8edf43853fc2c4a70169330ce7ec05304\"",
         "next": "",
         "value": []
       }
@@ -56,14 +75,33 @@
     },
     "created_at": "2026-12-17T12:53:55Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "closed_unmerged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
       "review_comments": true
     },
     "reviews": [],
-    "issue_comments": [],
+    "issue_comments": [
+      {
+        "id": "7851160612",
+        "actor": {
+          "id": 167759,
+          "login": "steiza",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-18T19:30:21Z"
+      },
+      {
+        "id": "7970036498",
+        "actor": {
+          "id": 26206832,
+          "login": "DogukanK",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-22T22:25:33Z"
+      }
+    ],
     "review_comments": []
   }
 }
