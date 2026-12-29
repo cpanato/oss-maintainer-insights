@@ -16,26 +16,200 @@
     "merged_at": "2022-05-04T08:29:30Z"
   },
   "state": {
+    "tracked_prs": {
+      "109551": {
+        "id": 913655185,
+        "updated_at": "2022-06-01T16:45:29Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
-    "pages": {}
+    "pages": {
+      "/repositories/20580498/issues/109551/comments?per_page=100": {
+        "etag": "W/\"fd1785a9921503b1bedd8578ba5274ccb0368654262666a0d37059f2f04a740d\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1103285990,
+            "user": {
+              "id": 9950081,
+              "login": "SergeyKanzhelev",
+              "type": "User"
+            },
+            "created_at": "2022-04-20T00:18:16Z"
+          },
+          {
+            "id": 1103475888,
+            "user": {
+              "id": 9950081,
+              "login": "SergeyKanzhelev",
+              "type": "User"
+            },
+            "created_at": "2022-04-20T05:07:04Z"
+          },
+          {
+            "id": 1104223145,
+            "user": {
+              "id": 1330683,
+              "login": "endocrimes",
+              "type": "User"
+            },
+            "created_at": "2022-04-20T17:33:40Z"
+          },
+          {
+            "id": 1111242965,
+            "user": {
+              "id": 1330683,
+              "login": "endocrimes",
+              "type": "User"
+            },
+            "created_at": "2022-04-27T16:56:25Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1111249758,
+            "user": {
+              "id": 23304,
+              "login": "dims",
+              "type": "User"
+            },
+            "created_at": "2022-04-27T17:04:00Z"
+          },
+          {
+            "id": 1111250030,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-04-27T17:04:16Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/109551/comments?per_page=100": {
+        "etag": "\"4ff5fa0bdff47badb601fb62ec5fe732b1b7849b87717fb9d27195039a14d69e\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/109551/reviews?per_page=100": {
+        "etag": "W/\"39a0992327378ba2de6ee8713a431595a10b162a5eff387595549b7fe098cd27\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 947523026,
+            "user": {
+              "id": 1330683,
+              "login": "endocrimes",
+              "type": "User"
+            },
+            "submitted_at": "2022-04-20T17:33:21Z",
+            "state": "APPROVED"
+          }
+        ]
+      }
+    }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 913655185,
+    "author": {
+      "id": 9950081,
+      "login": "SergeyKanzhelev",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-04-20T00:16:48Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "947523026",
+        "actor": {
+          "id": 1330683,
+          "login": "endocrimes",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-20T17:33:21Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1103285990",
+        "actor": {
+          "id": 9950081,
+          "login": "SergeyKanzhelev",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-20T00:18:16Z"
+      },
+      {
+        "id": "1103475888",
+        "actor": {
+          "id": 9950081,
+          "login": "SergeyKanzhelev",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-20T05:07:04Z"
+      },
+      {
+        "id": "1104223145",
+        "actor": {
+          "id": 1330683,
+          "login": "endocrimes",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-20T17:33:40Z"
+      },
+      {
+        "id": "1111242965",
+        "actor": {
+          "id": 1330683,
+          "login": "endocrimes",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-27T16:56:25Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1111249758",
+        "actor": {
+          "id": 23304,
+          "login": "dims",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-27T17:04:00Z"
+      },
+      {
+        "id": "1111250030",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-27T17:04:16Z"
+      }
+    ],
+    "review_comments": []
   }
 }
