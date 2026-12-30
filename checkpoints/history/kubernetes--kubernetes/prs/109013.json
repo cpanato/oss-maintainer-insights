@@ -1,0 +1,215 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2022-03-25T13:02:00Z",
+    "id": 889257900,
+    "number": 109013,
+    "user": {
+      "id": 22557451,
+      "login": "Argh4k",
+      "type": "User"
+    },
+    "created_at": "2022-03-25T09:11:10Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2022-03-25T13:01:59Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "109013": {
+        "id": 889257900,
+        "updated_at": "2022-03-25T13:02:00Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/109013/comments?per_page=100": {
+        "etag": "W/\"3d063909a68c0dc5681345ed51a9940c68790f62afbbdff41f5b302fb109b10f\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1078808145,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-03-25T09:11:19Z"
+          },
+          {
+            "id": 1078808148,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-03-25T09:11:19Z"
+          },
+          {
+            "id": 1078829326,
+            "user": {
+              "id": 22557451,
+              "login": "Argh4k",
+              "type": "User"
+            },
+            "created_at": "2022-03-25T09:36:44Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1078916182,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "created_at": "2022-03-25T11:12:07Z"
+          },
+          {
+            "id": 1078916443,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-03-25T11:12:25Z"
+          },
+          {
+            "id": 1078980071,
+            "user": {
+              "id": 10743879,
+              "login": "wojtek-t",
+              "type": "User"
+            },
+            "created_at": "2022-03-25T12:25:03Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/109013/comments?per_page=100": {
+        "etag": "\"2ae5e4907b94620bd00307b1c8a71d7db85c792abd243358bcd639c418dcb27e\"",
+        "next": "",
+        "value": []
+      },
+      "/repositories/20580498/pulls/109013/reviews?per_page=100": {
+        "etag": "W/\"4f1a31a559133a9815258df3cc13235af3fba5d40ec829aca3a2fbb1018e092c\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 921608878,
+            "user": {
+              "id": 695473,
+              "login": "saschagrunert",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-25T12:59:25Z",
+            "state": "APPROVED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 889257900,
+    "author": {
+      "id": 22557451,
+      "login": "Argh4k",
+      "type": "User"
+    },
+    "created_at": "2022-03-25T09:11:10Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "921608878",
+        "actor": {
+          "id": 695473,
+          "login": "saschagrunert",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-25T12:59:25Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1078808145",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-25T09:11:19Z"
+      },
+      {
+        "id": "1078808148",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-25T09:11:19Z"
+      },
+      {
+        "id": "1078829326",
+        "actor": {
+          "id": 22557451,
+          "login": "Argh4k",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-25T09:36:44Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1078916182",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-25T11:12:07Z"
+      },
+      {
+        "id": "1078916443",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-25T11:12:25Z"
+      },
+      {
+        "id": "1078980071",
+        "actor": {
+          "id": 10743879,
+          "login": "wojtek-t",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-25T12:25:03Z"
+      }
+    ],
+    "review_comments": []
+  }
+}
