@@ -1,0 +1,927 @@
+{
+  "generation": 2,
+  "observed_at": "2026-10-14T15:12:29Z",
+  "pr": {
+    "updated_at": "2022-11-08T19:03:58Z",
+    "id": 883864091,
+    "number": 108817,
+    "user": {
+      "id": 4789493,
+      "login": "KnVerey",
+      "type": "User"
+    },
+    "created_at": "2022-03-18T23:53:32Z",
+    "draft": false,
+    "state": "closed",
+    "merged_at": "2022-03-24T21:00:53Z"
+  },
+  "state": {
+    "tracked_prs": {
+      "108817": {
+        "id": 883864091,
+        "updated_at": "2022-11-08T19:03:58Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
+    "repository_id": 20580498,
+    "methodology_version": "1.2.0",
+    "version": 3,
+    "policy": "all-pr-review-history-90-days-v1",
+    "repository": "kubernetes/kubernetes",
+    "pages": {
+      "/repositories/20580498/issues/108817/comments?per_page=100": {
+        "etag": "W/\"581cc160e8fec94700d33bfdf1b402dce759a6624ed0a5e841ad540c50972e6f\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1072893102,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-03-18T23:53:40Z"
+          },
+          {
+            "id": 1074151382,
+            "user": {
+              "id": 16629434,
+              "login": "natasha41575",
+              "type": "User"
+            },
+            "created_at": "2022-03-21T16:51:27Z"
+          },
+          {
+            "id": 1074262306,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-21T18:23:47Z"
+          },
+          {
+            "id": 1075380769,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-22T16:44:25Z"
+          },
+          {
+            "id": 1075584348,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-22T20:01:15Z"
+          },
+          {
+            "id": 1075605988,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-22T20:27:24Z"
+          },
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 1075769363,
+            "user": {
+              "id": 16629434,
+              "login": "natasha41575",
+              "type": "User"
+            },
+            "created_at": "2022-03-23T00:06:27Z"
+          },
+          {
+            "id": 1076934145,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T00:03:05Z"
+          },
+          {
+            "id": 1077903726,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T18:10:59Z"
+          },
+          {
+            "id": 1077928073,
+            "user": {
+              "id": 260081,
+              "login": "mikebz",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T18:35:43Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/108817/comments?per_page=100": {
+        "etag": "W/\"b8889cd557da3fe68c2caceb86df987d9600a2470045aca69e7b203b35af5a25\"",
+        "next": "",
+        "value": [
+          {
+            "id": 831325462,
+            "user": {
+              "id": 16629434,
+              "login": "natasha41575",
+              "type": "User"
+            },
+            "created_at": "2022-03-21T16:49:26Z"
+          },
+          {
+            "id": 831350948,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-21T17:14:55Z"
+          },
+          {
+            "id": 831352487,
+            "user": {
+              "id": 16629434,
+              "login": "natasha41575",
+              "type": "User"
+            },
+            "created_at": "2022-03-21T17:16:34Z"
+          },
+          {
+            "id": 832403815,
+            "user": {
+              "id": 16629434,
+              "login": "natasha41575",
+              "type": "User"
+            },
+            "created_at": "2022-03-22T16:49:41Z"
+          },
+          {
+            "id": 833808692,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-23T23:49:36Z"
+          },
+          {
+            "id": 833809128,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-23T23:50:44Z"
+          },
+          {
+            "id": 833819824,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T00:20:19Z"
+          },
+          {
+            "id": 833819963,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T00:20:40Z"
+          },
+          {
+            "id": 833823274,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T00:30:11Z"
+          },
+          {
+            "id": 833866822,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T02:35:05Z"
+          },
+          {
+            "id": 833874517,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T02:56:47Z"
+          },
+          {
+            "id": 834439335,
+            "user": {
+              "id": 576341,
+              "login": "soltysh",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T15:28:38Z"
+          },
+          {
+            "id": 834478249,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T16:05:05Z"
+          },
+          {
+            "id": 834485409,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T16:12:12Z"
+          },
+          {
+            "id": 834517154,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T16:44:16Z"
+          },
+          {
+            "id": 834518969,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T16:46:07Z"
+          },
+          {
+            "id": 834563416,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "created_at": "2022-03-24T17:33:57Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/108817/reviews?per_page=100": {
+        "etag": "W/\"38546e032d3c3cef6eef15a6ed1c42604b44a495eebd97701640954c46b64a95\"",
+        "next": "",
+        "value": [
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 916054047,
+            "user": {
+              "id": 16629434,
+              "login": "natasha41575",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-21T16:50:56Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 916090052,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-21T17:14:56Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 916092117,
+            "user": {
+              "id": 16629434,
+              "login": "natasha41575",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-21T17:16:34Z",
+            "state": "COMMENTED"
+          },
+          {
+            "review_commands": [
+              "lgtm"
+            ],
+            "id": 917561100,
+            "user": {
+              "id": 16629434,
+              "login": "natasha41575",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-22T16:50:03Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 919572107,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-23T23:49:36Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 919572646,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-23T23:50:45Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 919585934,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T00:20:19Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 919586096,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T00:20:40Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 919590087,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T00:30:12Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 919644882,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T02:35:05Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 919654586,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T02:56:48Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 920514375,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T16:05:05Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 920524671,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T16:12:12Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 920569400,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T16:44:16Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 920571913,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T16:46:07Z",
+            "state": "COMMENTED"
+          },
+          {
+            "id": 920633852,
+            "user": {
+              "id": 4789493,
+              "login": "KnVerey",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T17:33:58Z",
+            "state": "COMMENTED"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 920458829,
+            "user": {
+              "id": 576341,
+              "login": "soltysh",
+              "type": "User"
+            },
+            "submitted_at": "2022-03-24T18:09:21Z",
+            "state": "APPROVED"
+          }
+        ]
+      }
+    }
+  },
+  "input": {
+    "id": 883864091,
+    "author": {
+      "id": 4789493,
+      "login": "KnVerey",
+      "type": "User"
+    },
+    "created_at": "2022-03-18T23:53:32Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "916054047",
+        "actor": {
+          "id": 16629434,
+          "login": "natasha41575",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-21T16:50:56Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "916090052",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-21T17:14:56Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "916092117",
+        "actor": {
+          "id": 16629434,
+          "login": "natasha41575",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-21T17:16:34Z",
+        "state": "COMMENTED"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "917561100",
+        "actor": {
+          "id": 16629434,
+          "login": "natasha41575",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-22T16:50:03Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "919572107",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-23T23:49:36Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "919572646",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-23T23:50:45Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "919585934",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T00:20:19Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "919586096",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T00:20:40Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "919590087",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T00:30:12Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "919644882",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T02:35:05Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "919654586",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T02:56:48Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "920514375",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T16:05:05Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "920524671",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T16:12:12Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "920569400",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T16:44:16Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "920571913",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T16:46:07Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "920633852",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T17:33:58Z",
+        "state": "COMMENTED"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "920458829",
+        "actor": {
+          "id": 576341,
+          "login": "soltysh",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T18:09:21Z",
+        "state": "APPROVED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1072893102",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-18T23:53:40Z"
+      },
+      {
+        "id": "1074151382",
+        "actor": {
+          "id": 16629434,
+          "login": "natasha41575",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-21T16:51:27Z"
+      },
+      {
+        "id": "1074262306",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-21T18:23:47Z"
+      },
+      {
+        "id": "1075380769",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-22T16:44:25Z"
+      },
+      {
+        "id": "1075584348",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-22T20:01:15Z"
+      },
+      {
+        "id": "1075605988",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-22T20:27:24Z"
+      },
+      {
+        "review_commands": [
+          "lgtm"
+        ],
+        "id": "1075769363",
+        "actor": {
+          "id": 16629434,
+          "login": "natasha41575",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-23T00:06:27Z"
+      },
+      {
+        "id": "1076934145",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T00:03:05Z"
+      },
+      {
+        "id": "1077903726",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T18:10:59Z"
+      },
+      {
+        "id": "1077928073",
+        "actor": {
+          "id": 260081,
+          "login": "mikebz",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T18:35:43Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "831325462",
+        "actor": {
+          "id": 16629434,
+          "login": "natasha41575",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-21T16:49:26Z"
+      },
+      {
+        "id": "831350948",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-21T17:14:55Z"
+      },
+      {
+        "id": "831352487",
+        "actor": {
+          "id": 16629434,
+          "login": "natasha41575",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-21T17:16:34Z"
+      },
+      {
+        "id": "832403815",
+        "actor": {
+          "id": 16629434,
+          "login": "natasha41575",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-22T16:49:41Z"
+      },
+      {
+        "id": "833808692",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-23T23:49:36Z"
+      },
+      {
+        "id": "833809128",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-23T23:50:44Z"
+      },
+      {
+        "id": "833819824",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T00:20:19Z"
+      },
+      {
+        "id": "833819963",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T00:20:40Z"
+      },
+      {
+        "id": "833823274",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T00:30:11Z"
+      },
+      {
+        "id": "833866822",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T02:35:05Z"
+      },
+      {
+        "id": "833874517",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T02:56:47Z"
+      },
+      {
+        "id": "834439335",
+        "actor": {
+          "id": 576341,
+          "login": "soltysh",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T15:28:38Z"
+      },
+      {
+        "id": "834478249",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T16:05:05Z"
+      },
+      {
+        "id": "834485409",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T16:12:12Z"
+      },
+      {
+        "id": "834517154",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T16:44:16Z"
+      },
+      {
+        "id": "834518969",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T16:46:07Z"
+      },
+      {
+        "id": "834563416",
+        "actor": {
+          "id": 4789493,
+          "login": "KnVerey",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-24T17:33:57Z"
+      }
+    ]
+  }
+}
