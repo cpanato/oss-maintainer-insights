@@ -1,8 +1,8 @@
 {
-  "generation": 13,
-  "observed_at": "2026-12-21T19:46:31Z",
+  "generation": 14,
+  "observed_at": "2026-12-31T00:05:02Z",
   "pr": {
-    "updated_at": "2026-12-21T04:26:17Z",
+    "updated_at": "2026-12-30T13:37:29Z",
     "id": 5943863473,
     "number": 4317,
     "user": {
@@ -12,16 +12,16 @@
     },
     "created_at": "2026-12-21T02:24:46Z",
     "draft": false,
-    "state": "open",
-    "merged_at": null
+    "state": "closed",
+    "merged_at": "2026-12-30T13:37:29Z"
   },
   "state": {
     "tracked_prs": {
       "4317": {
         "id": 5943863473,
-        "updated_at": "2026-12-21T04:26:17Z",
-        "checked_at": "2026-12-21T19:46:31Z",
-        "state": "open"
+        "updated_at": "2026-12-30T13:37:29Z",
+        "checked_at": "2026-12-31T00:05:02Z",
+        "state": "closed"
       }
     },
     "repository_id": 106481151,
@@ -31,19 +31,40 @@
     "repository": "argoproj/argo-helm",
     "pages": {
       "/repositories/106481151/issues/4317/comments?per_page=100": {
-        "etag": "\"43acc8d479e3c4a27492d47979a010d10c5256f890b1a669c4fcc168d9369357\"",
+        "etag": "\"df7c650d1808910b18d832e9b9823feed3ddb62757b2aef37805b07bf2811985\"",
         "next": "",
         "value": []
       },
       "/repositories/106481151/pulls/4317/comments?per_page=100": {
-        "etag": "\"43acc8d479e3c4a27492d47979a010d10c5256f890b1a669c4fcc168d9369357\"",
+        "etag": "\"df7c650d1808910b18d832e9b9823feed3ddb62757b2aef37805b07bf2811985\"",
         "next": "",
         "value": []
       },
       "/repositories/106481151/pulls/4317/reviews?per_page=100": {
-        "etag": "\"43acc8d479e3c4a27492d47979a010d10c5256f890b1a669c4fcc168d9369357\"",
+        "etag": "W/\"18a0f8b84dcbf25f6cfbaa91c51607b888992d7073073e85edbc86f66117cc77\"",
         "next": "",
-        "value": []
+        "value": [
+          {
+            "id": 6550011620,
+            "user": {
+              "id": 45351296,
+              "login": "tico24",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-29T19:11:57Z",
+            "state": "APPROVED"
+          },
+          {
+            "id": 6560974576,
+            "user": {
+              "id": 30188755,
+              "login": "yu-croco",
+              "type": "User"
+            },
+            "submitted_at": "2026-12-30T13:37:25Z",
+            "state": "APPROVED"
+          }
+        ]
       }
     }
   },
@@ -56,13 +77,34 @@
     },
     "created_at": "2026-12-21T02:24:46Z",
     "draft": false,
-    "outcome": "open",
+    "outcome": "merged",
     "coverage": {
       "reviews": true,
       "issue_comments": true,
       "review_comments": true
     },
-    "reviews": [],
+    "reviews": [
+      {
+        "id": "6550011620",
+        "actor": {
+          "id": 45351296,
+          "login": "tico24",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-29T19:11:57Z",
+        "state": "APPROVED"
+      },
+      {
+        "id": "6560974576",
+        "actor": {
+          "id": 30188755,
+          "login": "yu-croco",
+          "type": "User"
+        },
+        "occurred_at": "2026-12-30T13:37:25Z",
+        "state": "APPROVED"
+      }
+    ],
     "issue_comments": [],
     "review_comments": []
   }

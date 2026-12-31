@@ -16,6 +16,14 @@
     "merged_at": "2022-03-16T02:49:48Z"
   },
   "state": {
+    "tracked_prs": {
+      "108639": {
+        "id": 876727652,
+        "updated_at": "2023-09-09T18:38:03Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
@@ -229,6 +237,30 @@
           }
         ]
       },
+      "/repositories/20580498/pulls/108639/comments?per_page=100": {
+        "etag": "W/\"f116d12f6884df3e250b39ad778b46a176d0a36ac7b355807efe73660c30656f\"",
+        "next": "",
+        "value": [
+          {
+            "id": 827231727,
+            "user": {
+              "id": 980082,
+              "login": "liggitt",
+              "type": "User"
+            },
+            "created_at": "2022-03-15T17:19:59Z"
+          },
+          {
+            "id": 827234951,
+            "user": {
+              "id": 3715412,
+              "login": "jiahuif",
+              "type": "User"
+            },
+            "created_at": "2022-03-15T17:23:24Z"
+          }
+        ]
+      },
       "/repositories/20580498/pulls/108639/reviews?per_page=100": {
         "etag": "W/\"9c793c56a8d6516f61c8878d8bf7c2e7eb06b9c7f6dacab8219ec3fe354481f1\"",
         "next": "",
@@ -258,18 +290,264 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 876727652,
+    "author": {
+      "id": 3715412,
+      "login": "jiahuif",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-03-10T18:44:09Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "910569292",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T17:19:59Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "910573803",
+        "actor": {
+          "id": 3715412,
+          "login": "jiahuif",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T17:23:25Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1064416126",
+        "actor": {
+          "id": 53270907,
+          "login": "k8s-triage-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-10T19:29:22Z"
+      },
+      {
+        "id": "1067106452",
+        "actor": {
+          "id": 1929644,
+          "login": "apelisse",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-14T17:40:42Z"
+      },
+      {
+        "id": "1067136766",
+        "actor": {
+          "id": 3715412,
+          "login": "jiahuif",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-14T18:13:33Z"
+      },
+      {
+        "id": "1067220538",
+        "actor": {
+          "id": 1929644,
+          "login": "apelisse",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-14T19:48:38Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1067310314",
+        "actor": {
+          "id": 1929644,
+          "login": "apelisse",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-14T21:24:55Z"
+      },
+      {
+        "id": "1067398430",
+        "actor": {
+          "id": 3715412,
+          "login": "jiahuif",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-14T23:25:06Z"
+      },
+      {
+        "id": "1068243958",
+        "actor": {
+          "id": 3715412,
+          "login": "jiahuif",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T17:15:37Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1068248080",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T17:20:27Z"
+      },
+      {
+        "id": "1068253292",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T17:26:21Z"
+      },
+      {
+        "id": "1068256966",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T17:30:17Z"
+      },
+      {
+        "id": "1068267822",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T17:40:51Z"
+      },
+      {
+        "id": "1068308807",
+        "actor": {
+          "id": 3715412,
+          "login": "jiahuif",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T18:16:46Z"
+      },
+      {
+        "id": "1068360641",
+        "actor": {
+          "id": 3715412,
+          "login": "jiahuif",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T19:09:13Z"
+      },
+      {
+        "id": "1068417634",
+        "actor": {
+          "id": 3715412,
+          "login": "jiahuif",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T20:05:23Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1068645903",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-16T01:46:26Z"
+      },
+      {
+        "id": "1068646015",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-16T01:46:45Z"
+      },
+      {
+        "id": "1068679288",
+        "actor": {
+          "id": 1929644,
+          "login": "apelisse",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-16T02:57:20Z"
+      },
+      {
+        "id": "1071059100",
+        "actor": {
+          "id": 71780948,
+          "login": "leilajal",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-17T16:34:52Z"
+      },
+      {
+        "id": "1098177534",
+        "actor": {
+          "id": 22591623,
+          "login": "sftim",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-13T15:15:54Z"
+      },
+      {
+        "id": "1098180299",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-13T15:18:18Z"
+      },
+      {
+        "id": "1098194962",
+        "actor": {
+          "id": 22591623,
+          "login": "sftim",
+          "type": "User"
+        },
+        "occurred_at": "2022-04-13T15:31:20Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "827231727",
+        "actor": {
+          "id": 980082,
+          "login": "liggitt",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T17:19:59Z"
+      },
+      {
+        "id": "827234951",
+        "actor": {
+          "id": 3715412,
+          "login": "jiahuif",
+          "type": "User"
+        },
+        "occurred_at": "2022-03-15T17:23:24Z"
+      }
+    ]
   }
 }
