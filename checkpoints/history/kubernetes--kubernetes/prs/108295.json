@@ -16,12 +16,108 @@
     "merged_at": "2022-02-25T06:35:51Z"
   },
   "state": {
+    "tracked_prs": {
+      "108295": {
+        "id": 861264602,
+        "updated_at": "2022-04-04T07:26:34Z",
+        "checked_at": "2026-10-14T15:12:29Z",
+        "state": "closed"
+      }
+    },
     "repository_id": 20580498,
     "methodology_version": "1.2.0",
     "version": 3,
     "policy": "all-pr-review-history-90-days-v1",
     "repository": "kubernetes/kubernetes",
     "pages": {
+      "/repositories/20580498/issues/108295/comments?per_page=100": {
+        "etag": "W/\"c75a82535b37300c9dafe4b1c1ec0ae32721e4bdb1ea5728e6f88cca0dca6e5e\"",
+        "next": "",
+        "value": [
+          {
+            "id": 1048647832,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-02-23T10:37:44Z"
+          },
+          {
+            "id": 1048813323,
+            "user": {
+              "id": 7712693,
+              "login": "adisky",
+              "type": "User"
+            },
+            "created_at": "2022-02-23T14:03:19Z"
+          },
+          {
+            "review_commands": [
+              "lgtm",
+              "approve"
+            ],
+            "id": 1050537780,
+            "user": {
+              "id": 23304,
+              "login": "dims",
+              "type": "User"
+            },
+            "created_at": "2022-02-25T05:29:21Z"
+          },
+          {
+            "id": 1050537922,
+            "user": {
+              "id": 20407524,
+              "login": "k8s-ci-robot",
+              "type": "User"
+            },
+            "created_at": "2022-02-25T05:29:39Z"
+          }
+        ]
+      },
+      "/repositories/20580498/pulls/108295/comments?per_page=100": {
+        "etag": "W/\"bd2ba5c8fa2c141d2d0e7efd6ec42b5c5a6b031f2b86e0ecce35e9e6679c3e50\"",
+        "next": "",
+        "value": [
+          {
+            "id": 812808753,
+            "user": {
+              "id": 22591623,
+              "login": "sftim",
+              "type": "User"
+            },
+            "created_at": "2022-02-23T11:45:01Z"
+          },
+          {
+            "id": 812808910,
+            "user": {
+              "id": 22591623,
+              "login": "sftim",
+              "type": "User"
+            },
+            "created_at": "2022-02-23T11:45:16Z"
+          },
+          {
+            "id": 812978446,
+            "user": {
+              "id": 23304,
+              "login": "dims",
+              "type": "User"
+            },
+            "created_at": "2022-02-23T14:55:19Z"
+          },
+          {
+            "id": 813058099,
+            "user": {
+              "id": 7712693,
+              "login": "adisky",
+              "type": "User"
+            },
+            "created_at": "2022-02-23T16:07:38Z"
+          }
+        ]
+      },
       "/repositories/20580498/pulls/108295/reviews?per_page=100": {
         "etag": "W/\"5d3a49ecec73bc6367cbed0c7adb9df527d87e1559e502a593b41a3085a4c9c9\"",
         "next": "",
@@ -71,18 +167,141 @@
     }
   },
   "input": {
-    "id": 0,
-    "author": null,
-    "created_at": "",
-    "draft": false,
-    "outcome": "",
-    "coverage": {
-      "reviews": false,
-      "issue_comments": false,
-      "review_comments": false
+    "id": 861264602,
+    "author": {
+      "id": 7712693,
+      "login": "adisky",
+      "type": "User"
     },
-    "reviews": null,
-    "issue_comments": null,
-    "review_comments": null
+    "created_at": "2022-02-23T10:37:37Z",
+    "draft": false,
+    "outcome": "merged",
+    "coverage": {
+      "reviews": true,
+      "issue_comments": true,
+      "review_comments": true
+    },
+    "reviews": [
+      {
+        "id": "890963034",
+        "actor": {
+          "id": 22591623,
+          "login": "sftim",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T11:45:01Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "890963267",
+        "actor": {
+          "id": 22591623,
+          "login": "sftim",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T11:45:17Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "891203523",
+        "actor": {
+          "id": 23304,
+          "login": "dims",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T14:55:19Z",
+        "state": "COMMENTED"
+      },
+      {
+        "id": "891314774",
+        "actor": {
+          "id": 7712693,
+          "login": "adisky",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T16:07:38Z",
+        "state": "COMMENTED"
+      }
+    ],
+    "issue_comments": [
+      {
+        "id": "1048647832",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T10:37:44Z"
+      },
+      {
+        "id": "1048813323",
+        "actor": {
+          "id": 7712693,
+          "login": "adisky",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T14:03:19Z"
+      },
+      {
+        "review_commands": [
+          "lgtm",
+          "approve"
+        ],
+        "id": "1050537780",
+        "actor": {
+          "id": 23304,
+          "login": "dims",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-25T05:29:21Z"
+      },
+      {
+        "id": "1050537922",
+        "actor": {
+          "id": 20407524,
+          "login": "k8s-ci-robot",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-25T05:29:39Z"
+      }
+    ],
+    "review_comments": [
+      {
+        "id": "812808753",
+        "actor": {
+          "id": 22591623,
+          "login": "sftim",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T11:45:01Z"
+      },
+      {
+        "id": "812808910",
+        "actor": {
+          "id": 22591623,
+          "login": "sftim",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T11:45:16Z"
+      },
+      {
+        "id": "812978446",
+        "actor": {
+          "id": 23304,
+          "login": "dims",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T14:55:19Z"
+      },
+      {
+        "id": "813058099",
+        "actor": {
+          "id": 7712693,
+          "login": "adisky",
+          "type": "User"
+        },
+        "occurred_at": "2022-02-23T16:07:38Z"
+      }
+    ]
   }
 }
