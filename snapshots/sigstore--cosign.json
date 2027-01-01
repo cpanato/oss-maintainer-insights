@@ -1,23 +1,23 @@
 {
   "population": {
     "inspected_prs": 200,
-    "human_authored_prs": 87,
+    "human_authored_prs": 85,
     "bot_authored_prs": 79,
-    "draft_prs": 3,
+    "draft_prs": 4,
     "missing_author_prs": 0,
-    "outside_window_prs": 31,
+    "outside_window_prs": 32,
     "after_observation_prs": 0
   },
   "collection": {
     "mode": "incremental",
-    "refreshed_prs": 45,
-    "reused_prs": 121,
-    "events_checked_since": "2026-12-25T03:29:40Z",
+    "refreshed_prs": 26,
+    "reused_prs": 138,
+    "events_checked_since": "2026-12-26T10:36:31Z",
     "reconciliation_interval_days": 7
   },
   "sample_age": {
-    "oldest_created_at": "2026-10-02T18:01:14Z",
-    "newest_created_at": "2026-12-28T16:24:22Z"
+    "oldest_created_at": "2026-10-04T16:56:05Z",
+    "newest_created_at": "2026-12-31T20:15:18Z"
   },
   "policy": "all-non-draft-prs-created-in-90-days-v2",
   "result": {
@@ -28,43 +28,43 @@
       "full_name": "sigstore/cosign"
     },
     "mode": "live_sample",
-    "collected_at": "2026-12-31T07:22:11.000Z",
+    "collected_at": "2027-01-01T12:05:54.000Z",
     "window": {
-      "start": "2026-10-02T07:22:11.000Z",
-      "end": "2026-12-31T07:22:11.000Z"
+      "start": "2026-10-03T12:05:54.000Z",
+      "end": "2027-01-01T12:05:54.000Z"
     },
     "exclusions": {
       "draft_prs": 0,
       "bot_authors": 0,
       "missing_authors": 0,
-      "bot_events": 76,
+      "bot_events": 74,
       "missing_event_actors": 0,
-      "self_events": 59
+      "self_events": 51
     },
     "creation_cohort": {
-      "eligible_prs": 166,
+      "eligible_prs": 164,
       "coverage": "complete_for_sample",
-      "authors": 34,
+      "authors": 35,
       "outcomes": {
-        "open": 18,
+        "open": 19,
         "closed_unmerged": 37,
-        "merged": 111
+        "merged": 108
       }
     },
     "review_activity": {
       "sources": {
-        "github_review_units": 137,
+        "github_review_units": 130,
         "prow_command_units": 0
       },
-      "eligible_prs": 166,
-      "covered_prs": 166,
+      "eligible_prs": 164,
+      "covered_prs": 164,
       "coverage": "complete_for_sample",
-      "review_units": 137,
-      "participants": 7,
+      "review_units": 130,
+      "participants": 5,
       "distribution": [
         {
           "sources": {
-            "github_review_units": 64,
+            "github_review_units": 62,
             "prow_command_units": 0
           },
           "actor": {
@@ -72,7 +72,7 @@
             "login": "cmurphy",
             "type": "User"
           },
-          "review_units": 64
+          "review_units": 62
         },
         {
           "sources": {
@@ -88,15 +88,15 @@
         },
         {
           "sources": {
-            "github_review_units": 16,
+            "github_review_units": 13,
             "prow_command_units": 0
           },
           "actor": {
-            "id": 8418760,
-            "login": "Hayden-IO",
+            "id": 167759,
+            "login": "steiza",
             "type": "User"
           },
-          "review_units": 16
+          "review_units": 13
         },
         {
           "sources": {
@@ -104,8 +104,8 @@
             "prow_command_units": 0
           },
           "actor": {
-            "id": 167759,
-            "login": "steiza",
+            "id": 8418760,
+            "login": "Hayden-IO",
             "type": "User"
           },
           "review_units": 13
@@ -121,30 +121,6 @@
             "type": "User"
           },
           "review_units": 10
-        },
-        {
-          "sources": {
-            "github_review_units": 1,
-            "prow_command_units": 0
-          },
-          "actor": {
-            "id": 64337293,
-            "login": "aaronlew02",
-            "type": "User"
-          },
-          "review_units": 1
-        },
-        {
-          "sources": {
-            "github_review_units": 1,
-            "prow_command_units": 0
-          },
-          "actor": {
-            "id": 308110121,
-            "login": "graham87lr-creator",
-            "type": "User"
-          },
-          "review_units": 1
         }
       ],
       "concentration_80": {
@@ -152,34 +128,34 @@
         "status": "available"
       },
       "largest_reviewer_share": {
-        "value": 0.46715328467153283,
+        "value": 0.47692307692307695,
         "status": "available"
       }
     },
     "first_response": {
-      "eligible_prs": 166,
-      "covered_prs": 166,
+      "eligible_prs": 164,
+      "covered_prs": 164,
       "coverage": "complete_for_sample",
-      "responded_prs": 140,
-      "unanswered_prs": 26,
+      "responded_prs": 137,
+      "unanswered_prs": 27,
       "median_ms": {
-        "value": 81397500,
+        "value": 79328000,
         "status": "available"
       }
     }
   },
   "selection": {
     "listed": 200,
-    "selected": 166,
-    "eligible_on_page": 166,
+    "selected": 164,
+    "eligible_on_page": 164,
     "truncated": false,
     "list_has_more": false
   },
-  "requests": 138,
+  "requests": 81,
   "rate": {
-    "remaining": 4247,
+    "remaining": 1575,
     "limit": 5000,
-    "resetAt": 1798705160000
+    "resetAt": 1798807742000
   },
   "failures": [],
   "complete": true
