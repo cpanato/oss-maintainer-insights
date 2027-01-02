@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2027-01-01T20:28:53Z",
+  "attempted_at": "2027-01-02T01:38:54Z",
   "entries": [
-    {
-      "repository": "helm/helm",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "cert-manager/cert-manager",
       "status": "fresh",
@@ -14,9 +9,8 @@
     },
     {
       "repository": "argoproj/argo-cd",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 32,
       "progress": {
         "population": {
           "inspected_prs": 1700,
@@ -33,7 +27,7 @@
         },
         "enumerated_prs": 1700,
         "eligible_prs": 1628,
-        "covered_prs": 1617,
+        "covered_prs": 1628,
         "enumeration_complete": true
       }
     },
@@ -64,33 +58,33 @@
     },
     {
       "repository": "kubernetes/kubernetes",
-      "status": "updated",
-      "requests": 266,
+      "status": "pending",
+      "reason": "partial",
+      "requests": 900,
       "progress": {
         "population": {
           "inspected_prs": 2400,
-          "human_authored_prs": 2265,
+          "human_authored_prs": 2272,
           "bot_authored_prs": 0,
-          "draft_prs": 100,
+          "draft_prs": 91,
           "missing_author_prs": 0,
-          "outside_window_prs": 35,
+          "outside_window_prs": 37,
           "after_observation_prs": 0
         },
         "window": {
-          "start": "2026-10-02T15:44:24.000Z",
-          "end": "2026-12-31T15:44:24.000Z"
+          "start": "2026-10-04T01:39:04.000Z",
+          "end": "2027-01-02T01:39:04.000Z"
         },
         "enumerated_prs": 2400,
-        "eligible_prs": 2265,
-        "covered_prs": 2265,
+        "eligible_prs": 2272,
+        "covered_prs": 1285,
         "enumeration_complete": true
       }
     },
     {
       "repository": "prometheus/prometheus",
-      "status": "pending",
-      "reason": "partial",
-      "requests": 900,
+      "status": "updated",
+      "requests": 17,
       "progress": {
         "population": {
           "inspected_prs": 1100,
@@ -107,9 +101,14 @@
         },
         "enumerated_prs": 1100,
         "eligible_prs": 987,
-        "covered_prs": 981,
+        "covered_prs": 987,
         "enumeration_complete": true
       }
+    },
+    {
+      "repository": "helm/helm",
+      "status": "fresh",
+      "requests": 0
     }
   ]
 }
