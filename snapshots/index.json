@@ -1,12 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2027-01-02T09:14:32Z",
+  "attempted_at": "2027-01-02T09:28:44Z",
   "entries": [
-    {
-      "repository": "argoproj/argo-helm",
-      "status": "fresh",
-      "requests": 0
-    },
     {
       "repository": "sigstore/rekor",
       "status": "fresh",
@@ -31,7 +26,7 @@
       "repository": "kubernetes/kubernetes",
       "status": "pending",
       "reason": "partial",
-      "requests": 1,
+      "requests": 900,
       "progress": {
         "population": {
           "inspected_prs": 2400,
@@ -48,7 +43,7 @@
         },
         "enumerated_prs": 2400,
         "eligible_prs": 2272,
-        "covered_prs": 1585,
+        "covered_prs": 1885,
         "enumeration_complete": true
       }
     },
@@ -69,6 +64,11 @@
     },
     {
       "repository": "argoproj/argo-cd",
+      "status": "fresh",
+      "requests": 0
+    },
+    {
+      "repository": "argoproj/argo-helm",
       "status": "fresh",
       "requests": 0
     }
